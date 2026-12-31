@@ -1,93 +1,260 @@
-# PhonoEEG-Verify
+# What Does Resting-State EEG Add to Demographics in Alzheimer's Disease?
+### Incremental Value, Confounding, and Transportability Across Two Cohorts
 
-Trace exported EEG epochs to their source samples. Check event clocks and shared samples across training and test sets. Review ambiguous windows and create a separate event file when an independent log corroborates a timing correction.
+Analysis code for the study above. Everything — from downloading the open dataset to the figures, tables and the
+submission material — runs from thirteen Jupyter notebooks that call a small Python package (`src/eegad`).
 
-[Manuscript](manuscript/article.md) · [Tool guide](docs/tool.md) · [Reproduction](docs/reproduction.md) · [External analyses](docs/extension.md) · [Release notes](CHANGELOG.md)
+**Objective.** To determine whether resting-state EEG adds information about Alzheimer's disease (AD) beyond
+sociodemographic variables, and whether this added information survives confounder control and transfer across cohorts.
 
-## Run a first audit
+| Question | What is estimated | Notebook |
+|---|---|---|
+| **RQ1a** | BrainLat: EEG score beyond age, sex and education (OR per 1 SD; p by a null bootstrap of the whole LOSO) | 03 |
+| **RQ1b** | Greek cohort (ds004504): beyond age and sex; E-value for education, which was not recorded | 03 |
+| RQ1 (independent check) | Score of the model trained on the *other* cohort beyond the demographics | 05 |
+| **RQ1c** | Is the incremental effect the same in both cohorts? (pooled model, cohort × EEG) | 03 |
+| **RQ2a** | BrainLat: education-matched pairs, comparable pairs, overlap weights (age, sex, education) | 04 |
+| **RQ2b** | Greek: overlap weights (age, sex) and comparable pairs (same sex, age ±2 y) | 04 |
+| **RQ3a / RQ3b** | Frozen model moved BrainLat → Greek (primary) and Greek → BrainLat | 05 |
+| Exploratory | Within AD, does the EEG score track cognitive severity (MoCA, MMSE)? | 06 |
+| Sensitivity | 7 spectral features; no gamma; no high-gamma epochs; SVM; XGBoost | 06 |
+| *Post hoc (amendment 1)* | Does a local recalibration, without retraining, fix the probabilities of the transported models? | 09 |
+| *Post hoc (amendment 2)* | Do the results depend on the Random Forest hyperparameters fixed in the plan? (all shown, none chosen) | 10 |
+| *Descriptive (amendment 2)* | Group spectra of the harmonised EEG; angular error of the BrainLat 10-20 correspondence | 11 |
 
-In Windows PowerShell, open the extracted repository root. Run the following commands in order with Python 3.12 installed. Setup creates a local environment, installs the study dependencies and checks the included results. No EEG download is needed.
+**Design in one paragraph.** Two cohorts: BrainLat (Argentina and Chile; BioSemi 128 channels; Prado et al., 2023) and
+the Greek cohort ds004504 (19 channels; Miltiadous et al., 2023); AD and cognitively normal controls only. The same 11
+spectral and connectivity features are computed on the 19 positions of the 10-20 system that exist in both cohorts,
+with a harmonised pipeline. The primary model is a Random Forest trained with leave-one-subject-out (LOSO) inside each
+cohort. The **analysis plan** (`config/analysis_plan.json`) fixes features, model, seeds and the rules used to read each
+result; it is frozen before any Greek label is read, and the notebooks refuse to run if it changes.
 
-~~~powershell
-.\setup.ps1
-$Python = (Resolve-Path '.\.venv312\Scripts\python.exe').Path
-& $Python -m evaluation.examples outputs/examples
-Start-Process '.\outputs\examples\synthetic\audit\report.html'
-~~~
+---
 
-Use a fresh output directory for subsequent runs. The [example report](docs/example/report.html) also ships with the source. Open it locally in a browser. The original report identifies five rows for review in six synthetic epochs. A separately approved timing adjustment leaves a split conflict unresolved.
+## Repository layout
 
-For the lightweight library alone, run **python -m pip install .** in a Python 3.11+ environment and use **phono-review --help**. The distribution adds a review command to the preserved 0.2.0 core. Full study scripts use the repository root and requirements-rq5.txt. Follow the [manual instructions](docs/reproduction.md) if PowerShell does not allow local scripts.
-
-| Notebook | Purpose |
-|---|---|
-| [Tutorial](notebooks/Tutorial.ipynb) | Run a synthetic audit and three public coordinate examples |
-| [MSEEG](notebooks/MSEEG.ipynb) | Inspect five research questions and the paired model analysis |
-| [RQ5](notebooks/RQ5.ipynb) | Check external data, perturbations, exclusions and predictions |
-| [Benchmark](notebooks/Benchmark.ipynb) | Inspect timing and memory, with an optional local rerun |
-
-## What changed when the data changed?
-
-![Summary of paired experiments](docs/figures/Fig13_synthesis.png)
-
-The native MSEEG timing discrepancy affected 944 of 3,393 epochs. The paired estimate for reconstruction was imprecise. In a separate controlled experiment, copying roughly one in ten held-out trials into training increased apparent balanced accuracy by 4.61 percentage points in Kara One (six eligible participants) and 5.40 points in UGR-MINDVOICE (15 participants). We injected these copies. The [full table](results/final/exposure_summary.csv) reports actual counts, bootstrap intervals and protected scores.
-
-## Study findings
-
-PhonoEEG-Verify traces exported EEG epochs back to the continuous recordings and tests how the choice of time reference affects speech decoding. This repository covers the imagined-speech recordings in [MSEEG v1](https://doi.org/10.5281/zenodo.10797879).
-
-Of 3,393 epochs, 944 started earlier than expected. Each discrepancy matched a concatenation boundary in the corresponding recording. Reconstructing the epochs changed mean balanced accuracy by +0.86 percentage points on 714 matched trials (95% CI −4.23 to +6.51). On 764 paired trials, B/F classification across held-out blocks and vowels reached 51.90% (95% CI 48.15–55.08%). The pilot informed the contrast and model choice.
-
-RQ2.3 asks whether this conclusion depends on the representation or classifier. The [comparison of 22 configurations](docs/robustness.md) covers the same 764 epochs. The highest observed balanced accuracy was 54.40% (13–30 Hz covariance). Alpha + beta reached 54.08%, with similar recall for both consonants. All 21 paired intervals for a difference from the reference include zero. [RQ5](docs/validation.md) separates the technical audit from downstream effects. The core recovered 210/210 signed shifts in exact copies across 14 Kara One participants. The original six accounted for 90/90 shifts and the eight additional records for 120/120. Neither a correct coordinate nor a high recovery rate establishes physiological onset.
-
-In the 3M-CPSEED ten-class analysis at 500 Hz (11 participants), using onset × rate instead of the literal sample index changed balanced accuracy from 9.77% to 9.75% (-0.02 percentage points, 95% interval -1.35 to +1.37) when both the session and positions were held out. The two prediction series differed on 1,583/1,767 test rows. Observed disagreement (89.59%) was close to the independence reference (89.28%).
-
-[Use the tool on a new dataset](docs/tool.md) · [Full RQ5 notebook](notebooks/RQ5.ipynb) · [Extended results](results/rq5_extended/)
-
-## Rebuild the study figures
-
-Use Python 3.12. In Windows PowerShell, open the repository root. If the project already has a working `.venv312`, skip setup. For a new installation, run `.\setup.ps1` or follow the [manual setup](docs/reproduction.md).
-
-```powershell
-$Python = (Resolve-Path -LiteralPath '.\.venv312\Scripts\python.exe').Path
-& $Python check_project.py
-& $Python -m rq5plus check
-& $Python -m manuscript.tables
-& $Python -m manuscript.figures
+```
+eeg-ad-demographics/
+├── README.md
+├── config/
+│   ├── analysis_plan.json            # the frozen analysis plan (features, model, seeds, reading rules)
+│   ├── post_hoc_plan.json            # post hoc amendment 1 (notebook 09); does not edit the plan above
+│   ├── post_hoc_plan_2.json          # post hoc amendment 2 (notebooks 10 and 11)
+│   ├── paths.example.yaml            # copy to paths.yaml and set your data folders (paths.yaml is not tracked)
+│   └── ds004504_v1.0.9_manifest.json # size and SHA-256 of every ds004504 file used
+├── notebooks/                        # run in order, 00 -> 12
+├── src/eegad/                        # all analysis functions (the notebooks only call them)
+├── scripts/
+│   ├── run_all.py                    # runs the notebooks without opening Jupyter
+│   └── make_synthetic.py             # synthetic data with the structure of both datasets (for testing)
+├── tests/                            # pytest: unit tests + an end-to-end run on synthetic data
+├── provenance/original_run/          # aggregated outputs of the original analysis (see "Reproducibility")
+├── requirements.txt                  # exact versions of the original run
+└── outputs/                          # created when you run; never committed (subject-level data)
 ```
 
-The checks run locally. The last two commands write a CSV and ten figures to `outputs/manuscript/`. To inspect each research question in VS Code, open [MSEEG.ipynb](notebooks/MSEEG.ipynb), select the same interpreter and run the cells in order. The notebook uses the included tables. It neither downloads recordings nor refits models.
+## Data access
 
-Run `python -m manuscript.supplement` for [Figure S1](docs/figures/FigS1_RQ5_intervals.pdf).
+**Greek cohort — ds004504 v1.0.9 (OpenNeuro, CC0).** Downloaded automatically by notebook 00 (2.95 GB; only
+`participants.tsv` and `derivatives/` are used). Every file is checked by size and SHA-256 against
+`config/ds004504_v1.0.9_manifest.json`. If you already have the dataset, point `ds004504_dir` to it: files that match
+are only checked, not downloaded again. DOI: [10.18112/openneuro.ds004504.v1.0.9](https://doi.org/10.18112/openneuro.ds004504.v1.0.9).
 
-## Input files
+**BrainLat.** Access is granted by the BrainLat consortium under its data-use terms; see
+[Prado et al., 2023](https://doi.org/10.1038/s41597-023-02806-8). Unzip it anywhere and set `brainlat_dir` to the folder
+that contains `1_AD` and `5_HC` (in the distributed repository, `.../2_Version/data/raw/brainlat`). Each recording is a
+`.set` file with its `.fdt` data file; a `.set` without `.fdt` cannot be read and is reported as excluded.
 
-The [consolidated RQ2.3 tables](results/rq23_final/) include all 22 configurations, including the nine additional models fitted locally on 2026-12-30. The manifest links both verified prediction archives; the original [13-configuration snapshot](results/rq23/) remains unchanged. Figure 7 and the notebook read the consolidated snapshot, so the same results appear without access to the recordings or local outputs.
+> **Never commit data.** `outputs/` contains subject-level tables derived from BrainLat and is excluded by
+> `.gitignore`, as are `config/paths.yaml` and any EEG file. To share results with co-authors, send
+> `outputs/share.zip`, which contains aggregated results only.
 
-The reference tables under `results/mseeg/` come from the completed continuous run and a second extraction of the same recordings. Their manifest records SHA-256 digests. The [twelve estimates](results/estimates.csv) use percentages for balanced accuracy and percentage points for contrasts.
+## Installation
 
-A signal-level rerun requires access to the source recordings and the included MSEEG-derived epoch map in annotations/epochs.csv.gz. Historical pilot comparisons also require the local pilot archive. The [reproduction guide](docs/reproduction.md) describes the inputs and commands for each step.
+Python 3.11 is recommended (the original run used 3.11.9; the pinned versions need Python 3.11 or later). In a
+terminal, from the repository folder:
 
-| Path | Contents |
-| --- | --- |
-| `phono_verify/` | Reusable array and file interface, overlap groups and clock checks |
-| `rq5plus/` | External records, paired software checks and decoding sensitivity |
-| `rq5/` | Original benchmark and source readers |
-| `phono/` | MSEEG reader, pairing rules, model fitting, validation splits and simulation |
-| `temporal_audit/` | Sample matching, boundary checks and MSEEG re-extraction |
-| `manuscript/` | Snapshot builder, statistical summaries and figure code |
-| `notebooks/` | Integrated study report and a separate RQ5 audit notebook |
-| `results/` | Original estimates, RQ2.3 summaries and checksums |
-| `docs/` | Methods, findings, vector figures and validation design |
-| `tests/` and `temporal_audit/tests/` | Offline software tests |
-| `data/`, `private/`, `reference/`, `outputs/` | Local inputs, archives and run products excluded from version control |
+**Windows (PowerShell)**
+```powershell
+py -3.11 -m venv .venv            # or: python -m venv .venv
+.\.venv\Scripts\Activate.ps1
+python -m pip install --upgrade pip
+python -m pip install -r requirements.txt
+python -m pip install -e .
+```
 
-## Data and attribution
+**macOS / Linux**
+```bash
+python3 -m venv .venv
+source .venv/bin/activate
+python -m pip install --upgrade pip
+python -m pip install -r requirements.txt
+python -m pip install -e .
+```
 
-MSEEG (2024). *MSEEG: An EEG-based Dataset for Mandarin Imagined Speech BCI*, version 1. [Zenodo record](https://doi.org/10.5281/zenodo.10797879), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The tables and figures report a reanalysis of those data. The original recordings are distributed by the dataset authors. The MIT license applies to the original software. Dataset owners retain their respective terms. [External data sources and restrictions](docs/validation.md#sources-and-terms).
+`requirements.txt` pins the library versions of the original run, so that the numbers can be reproduced exactly.
+If PowerShell refuses to run `Activate.ps1`, run `Set-ExecutionPolicy -Scope CurrentUser RemoteSigned` once.
 
-## Verification
+## Configuration
 
-Run **python check_project.py**, **python -m rq5plus check**, **python -m evaluation.verify** and **python -m evaluation.notebooks** from the root. The final command evaluates trusted project cells using IPython. No recordings, account tokens or third-party archives are required. Run **python -m evaluation.figures** to write the new figures under outputs/final. See [figure legends](docs/figures.md).
+```bash
+cp config/paths.example.yaml config/paths.yaml      # Windows: copy config\paths.example.yaml config\paths.yaml
+```
 
-[Release review and data attribution](docs/release.md)
+Edit `config/paths.yaml`. Use forward slashes, also on Windows:
+
+```yaml
+brainlat_dir: 'C:/Users/you/data/BrainLat_dataset_Alzheimer_EEG-main/2_Version/data/raw/brainlat'
+ds004504_dir: 'C:/Users/you/data/ds004504'
+outputs_dir: 'outputs'
+n_jobs: -1
+download_ds004504: true
+quick_test_mode: false
+```
+
+The code reads the data from wherever these folders are; nothing needs to be copied into the repository. Environment
+variables override the file: `EEGAD_BRAINLAT_DIR`, `EEGAD_DS004504_DIR`, `EEGAD_OUTPUTS_DIR`, `EEGAD_N_JOBS`,
+`EEGAD_DOWNLOAD`, `EEGAD_QUICK`.
+
+## Running
+
+Start Jupyter from the activated environment (`jupyter lab`) and run the notebooks in order, or run them all from the
+terminal:
+
+```bash
+python scripts/run_all.py                # 00 -> 12; executed copies go to outputs/executed_notebooks/
+python scripts/run_all.py --from 03      # resume from a notebook (the earlier ones must have run once)
+python scripts/run_all.py --from 09      # only the post hoc amendments and the article (09 -> 12; about 30-60 min)
+python scripts/run_all.py --from 12      # only the article figures and tables (seconds)
+```
+
+`run_all.py` runs the notebooks in the same Python interpreter that runs the script (the activated environment). In
+Jupyter, choose the kernel of that environment. A complete first run takes about 5–7 hours on a laptop (most of it in
+notebooks 03 and 06); leave it running overnight.
+
+| Notebook | What it does | Time (first run) |
+|---|---|---|
+| `00_setup_and_data` | Freezes the plan; downloads and verifies ds004504; checks BrainLat | download time |
+| `01_cohorts_and_features` | Cohort tables, channel mapping, feature extraction, Table 1, flow diagram, severity, confounding design | 5–15 min |
+| `02_eeg_scores_loso` | LOSO Random Forest in each cohort | 10–20 min |
+| `03_incremental_value` | RQ1a/b/c with the null bootstrap of the whole LOSO | **30 min to 6 h** |
+| `04_confounding_by_design` | RQ2a/b | minutes |
+| `05_transportability` | RQ3a/b, independent incremental tests | minutes |
+| `06_exploratory_sensitivity` | Exploratory, per-feature and sensitivity analyses | 30–60 min |
+| `07_report` | Figures, Table 2, summary, TRIPOD+AI checklist, preprint package | seconds |
+| `08_reproduction_check` | Compares every key number with the original run | seconds |
+| `09_post_hoc_recalibration` | *Post hoc* amendment 1: local recalibration of the transported models (Table S7) | about 1 min |
+| `10_post_hoc_hyperparameters` | *Post hoc* amendment 2A: the pipeline re-run with 10 Random Forest configurations (Table S11, Fig. S5) | 20–40 min |
+| `11_descriptive_spectra_and_montage` | Amendment 2B–C: group spectra (Fig. S2) and the montage error map (Fig. S1); reads the EEG again | 5–20 min |
+| `12_article_figures_and_tables` | Figures of the article at journal size and all its tables in one Word file | seconds |
+
+Each notebook reads what the previous ones wrote in `outputs/`, so any notebook can be re-run on its own once the
+earlier ones have run. Long steps are cached (feature extraction, every LOSO, every null-bootstrap replicate):
+if a run stops, running again continues where it stopped. The null bootstrap takes longest when there *is* an effect,
+because it then cannot stop early.
+
+`quick_test_mode: true` (or `--quick`) uses fewer trees, replicates and epochs to check that the code runs in minutes.
+**Never use its numbers.**
+
+## Outputs
+
+| File | Content |
+|---|---|
+| `results_summary.md` | Readings by the plan's rules, every result with where it goes in the paper, alerts |
+| `tables/T1_participants.csv`, `T1b_severity_by_cohort.csv`, `T1c_greek_mmse_stages.csv` | Participants and cognitive severity |
+| `tables/T2_main_results.csv`, `T2b_confounding_by_design.csv` | Main results |
+| `tables/F0_participant_flow.csv`, `figures/fig0_participant_flow.pdf` | Participant flow (TRIPOD+AI 20a) |
+| `tables/S1`–`S7` | Supplementary tables (channel map, domain shift, balance, exploratory, sensitivity, features, exclusions) |
+| `figures/fig1`–`fig3` | ROC curves, incremental odds ratios, confounding-free discrimination (PDF, fonts embedded) |
+| `tables/TRIPOD_AI_checklist.*` | TRIPOD+AI checklist with where each item is answered |
+| `preprint_package.zip` | Figures, aggregated tables, checklist and draft declarations for medRxiv |
+| `share.zip` | Aggregated results only, safe to share |
+| `reproduction_check.csv` | Comparison with the original run (notebook 08) |
+| `post_hoc/` | Post hoc amendments 1 and 2 (notebooks 09 and 10): frozen amendments, Tables S7 and S11, recalibrated predictions |
+| `descriptive/` | Notebook 11: participant spectra (local only), group spectra (`spectra_by_group.csv`, shareable), montage geometry |
+| `article/Fig1`–`Fig7`, `FigS1`–`FigS5` | Figures of the article (notebook 12): PDF with embedded fonts and PNG at 300 dpi; Fig. 1 also as SVG with editable text |
+| `article/article_tables.docx` | Every table of the article and supplement (Tables 1–5, S1–S12, TRIPOD+AI checklist) and draft figure legends, in one Word file; rewritten at every run |
+| `article/supplementary_files/` | The analysis plan and the two post hoc amendments (JSON), for the supplementary information |
+
+## Reproducibility and provenance
+
+The analysis was first run on 2026-11-20 with an earlier, Portuguese-language notebook. Its analysis plan (hash
+`fcdd59491d8d1aa8`) was frozen at 10:33:16, before the Greek diagnostic labels were read. This repository is a
+refactored English translation of that code. `provenance/original_run/` keeps the original plan, run log, environment,
+aggregated tables, figures, a copy of the original notebook and `key_results.json` (546 numbers extracted from the
+original outputs).
+
+- **Translation, not re-analysis.** `config/analysis_plan.json` is a one-to-one translation of the original plan
+  (keys, feature names and descriptions); all numerical settings, seeds, models and reading rules are unchanged.
+- **Verified equivalence.** On identical synthetic data, run both in quick test mode and with the full settings of the
+  analysis plan (300 trees, null bootstrap up to B = 199 with sequential stopping, 2,000 bootstrap replicates, all
+  epochs), the original notebook and this repository produce bit-for-bit identical features, out-of-fold predictions,
+  null-bootstrap statistics, matched pairs and predictions of all 14 transported models, and the same value for all
+  546 key numbers.
+- **Notebook 08** compares a new run with the original. With the same data and the library versions of
+  `requirements.txt`, every compared value should match. Other versions or operating systems may change the last
+  decimals of the Random Forest results.
+- **Intentional changes** after the original run are listed in [CHANGES.md](CHANGES.md); none affects an inferential
+  result.
+- **Post hoc amendments.** The recalibration of notebook 09 was decided after the transport results were seen, so it is
+  not part of the frozen plan, which is not edited (its hash stays `d694ec84c0e48616`). It has its own plan,
+  `config/post_hoc_plan.json`, which states the hash of the plan it amends and is frozen in
+  `outputs/post_hoc/post_hoc_plan_frozen.json` on its first run (notebook 09 refuses to run if it changes later). It
+  only reads the predictions saved by notebook 05, writes only to `outputs/post_hoc/`, and records no key number, so the
+  readings of RQ1–RQ3 and the comparison of notebook 08 are unchanged. It is labelled *post hoc* wherever it appears.
+  Amendment 2 (`config/post_hoc_plan_2.json`, notebooks 10 and 11) works the same way: a hyperparameter grid that
+  reports every configuration without choosing one (the frozen configuration must reproduce notebooks 02 and 05
+  exactly), the group spectra of the harmonised EEG (the files are read again with the same preprocessing code as the
+  features) and the montage error map. Only group-level spectra go to the shareable file.
+
+## Testing
+
+```bash
+python -m pytest -m "not slow"     # unit tests (seconds)
+python -m pytest -m slow           # notebooks 00-12 on small synthetic data, quick mode (minutes)
+python scripts/make_synthetic.py ../eegad_synthetic --fdt   # synthetic BrainLat- and ds004504-like folders
+```
+
+`make_synthetic.py` prints the environment variables that point the notebooks to the synthetic folders. Keep them
+outside the repository.
+
+## Methods and references
+
+| Choice | Why | Reference |
+|---|---|---|
+| ds004504 `derivatives` (0.5–45 Hz, ASR, ICA), AD and controls | Official description of the dataset | [Miltiadous et al., 2023](https://doi.org/10.3390/data8060095) |
+| BrainLat: BioSemi 128, Butterworth 0.5–40 Hz; Greek data low-passed at 40 Hz to match | Official description of the dataset | [Prado et al., 2023](https://doi.org/10.1038/s41597-023-02806-8) |
+| LOSO, nested pipeline, several metrics | Validity criteria of the ds004504 benchmark | [Miltiadous et al., 2026](https://doi.org/10.1007/s11571-026-10464-w) |
+| Incremental value: logistic demographics vs demographics + score | Testing the new marker's coefficient suffices; testing ΔAUC is redundant | [Vickers et al., 2011](https://doi.org/10.1186/1471-2288-11-13); [Pepe et al., 2013](https://doi.org/10.1002/sim.5727) |
+| ML predictions adjusted for confounders at the prediction level | Test of predictions beyond confounders | [Dinga et al., 2020](https://doi.org/10.1101/2020.08.17.255034) |
+| p-value by a null bootstrap of the whole LOSO | Tests with cross-validated (pre-validated) scores can be biased | [Höfling & Tibshirani, 2008](https://doi.org/10.1214/07-AOAS152); [Shang et al., 2025](https://arxiv.org/abs/2505.14985) |
+| Sequential stopping of the bootstrap | Stops early when p is clearly large | [Besag & Clifford, 1991](https://doi.org/10.1093/biomet/78.2.301) |
+| Firth under separation; profile-likelihood CIs | Standard solution for separation | [Heinze & Schemper, 2002](https://doi.org/10.1002/sim.1047) |
+| E-value for the unmeasured education | Sensitivity to unmeasured confounding | [VanderWeele & Ding, 2017](https://doi.org/10.7326/M16-2607) |
+| One-stage pooled model with cohort-specific terms | Individual-participant data from several studies | [Burke et al., 2017](https://doi.org/10.1002/sim.7141) |
+| Score evaluated where confounder and diagnosis are unrelated, without retraining | Confound-free accuracy | [Chyzhyk et al., 2022](https://doi.org/10.1093/gigascience/giac014) |
+| 1:1 matching with caliper; pair bootstrap | Matching and variance in matched samples | [Stuart, 2010](https://doi.org/10.1214/09-STS313); [Austin & Small, 2014](https://doi.org/10.1002/sim.6276) |
+| Overlap weights | Exact mean balance; focus on the population of overlap | [Li et al., 2018](https://doi.org/10.1080/01621459.2016.1260466) |
+| Covariate-adjusted AUC and comparable-pair concordance | Covariate-adjusted accuracy | [Janes & Pepe, 2008](https://doi.org/10.1093/aje/kwn099); [Janes & Pepe, 2009](https://doi.org/10.1093/biomet/asp002) |
+| Transport: AUC, calibration slope, calibration-in-the-large, Brier | Calibration hierarchy; sample size for external validation | [Van Calster et al., 2016](https://doi.org/10.1016/j.jclinepi.2015.12.005); [Van Calster et al., 2019](https://doi.org/10.1186/s12916-019-1466-7); [Collins et al., 2016](https://doi.org/10.1002/sim.6787) |
+| Reading transport in the light of case-mix differences | Reproducibility vs transportability | [Debray et al., 2015](https://doi.org/10.1016/j.jclinepi.2014.06.018) |
+| *Post hoc:* hyperparameters varied one at a time, every configuration reported | Robustness without selection (no tuning on the evaluation data) | [Varma & Simon, 2006](https://doi.org/10.1186/1471-2105-7-91) |
+| *Post hoc:* recalibration-in-the-large and logistic recalibration, without retraining | Updating a model in a new setting; simple recalibration often suffices | [Cox, 1958](https://doi.org/10.1093/biomet/45.3-4.562); [Janssen et al., 2008](https://doi.org/10.1016/j.jclinepi.2007.04.018); [Vergouwe et al., 2017](https://doi.org/10.1002/sim.7179) |
+| Calibration plot: observed proportion by quintile, Wilson 95% intervals | Interval for a proportion that stays within [0, 1] in small groups | [Wilson, 1927](https://doi.org/10.1080/01621459.1927.10502953) |
+| Per-cohort standardisation (secondary) | Site effects in resting-state EEG features | [Jaramillo-Jimenez et al., 2024](https://doi.org/10.1016/j.clinph.2024.09.019) |
+| Sensitivity without gamma | Scalp EEG above 20 Hz is dominated by EMG | [Whitham et al., 2007](https://doi.org/10.1016/j.clinph.2007.04.027) |
+| The 11 features (relative power, ratios, entropy, synchronisation) | Most consistent resting-state EEG findings in AD | [Babiloni et al., 2021](https://doi.org/10.1002/alz.12311) |
+| MMSE stages | MMSE ranges mapped onto CDR stages | [Perneczky et al., 2006](https://doi.org/10.1097/01.JGP.0000192478.82189.a8) |
+| Reporting | TRIPOD+AI | [Collins et al., 2024](https://doi.org/10.1136/bmj-2023-078378) |
+
+**Known limitations.** The PLV is sensitive to volume conduction and to the reference
+([Stam et al., 2007](https://doi.org/10.1002/hbm.20346)); it was kept to preserve the 11 features of the earlier
+conference paper. LOSO AUCs computed by pooling the predictions of all folds can be pessimistic in small samples
+([Parker et al., 2007](https://doi.org/10.1186/1471-2105-8-326)); the RQ1 inference does not depend on that AUC. With
+35–36 AD per cohort, calibration under transport is imprecise. Differences in equipment, original reference and artefact
+cleaning cannot be removed from the distributed files; Table S2 shows their size.
+
+## Citation and license
+
+Code released under the MIT License (see [LICENSE](LICENSE)). If you use it, please cite the article (and the archived
+code; see [CITATION.cff](CITATION.cff)), together with the two datasets.
