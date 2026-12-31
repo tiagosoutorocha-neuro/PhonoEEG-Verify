@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "Cite this software and the original datasets used in your analysis."
+title: "PhonoEEG-Verify"
+type: software
+version: "0.3.0"
+authors:
+  - family-names: Rocha
+    given-names: Tiago Souto
+keywords:
+  - EEG
+  - imagined speech
+  - provenance
+  - data leakage
+  - reproducibility
+license: MIT

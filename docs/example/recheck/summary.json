@@ -1,0 +1,19 @@
+{
+  "epochs": 6,
+  "states": {
+    "agree": 3,
+    "ambiguous": 1,
+    "unmatched": 1,
+    "boundary_crossing": 1
+  },
+  "provisional_origins": 3,
+  "fs": 500,
+  "split_conflict_rows": 2,
+  "clock_conflicts": 0,
+  "inputs": {
+    "signal": "5cd176d45edac6b04d485576b94082fda5d12ee3d4482444c14d42756de976f2",
+    "epochs": "743287af85c137b5af2d13c091192c6945d89ed87a50b18e75de652658428980",
+    "events": "bedf6f0265185a3d3571e68dc4a5a78320771682c75dd09609215a574de0ff6a",
+    "boundaries": "174557a6ccac3dfb254962e7bbd253c8f62ad3b42718f189f1a58a6868db497c"
+  }
+}

@@ -1,0 +1,15 @@
+participant,signal,indices,format,set_samples,scope,reason
+MM05,1,0,.fdt,,ranges,eligible
+MM08,1,1,.fdt,2332000.0,full,eligible
+MM09,0,1,,,ranges,continuous member unavailable in ranges
+MM10,0,0,,,ranges,continuous member unavailable in ranges
+MM11,1,0,.fdt,,ranges,eligible
+MM12,1,0,.fdt,,ranges,eligible
+MM14,0,0,,,ranges,continuous member unavailable in ranges
+MM15,1,1,.fdt,,ranges,eligible
+MM16,0,0,,,ranges,continuous member unavailable in ranges
+MM18,0,1,,2096400.0,ranges,continuous member unavailable in ranges
+MM19,0,0,,2401700.0,ranges,continuous member unavailable in ranges
+MM20,0,1,,,ranges,continuous member unavailable in ranges
+MM21,1,0,.cnt,,ranges,eligible
+P02,0,0,,,ranges,continuous member unavailable in ranges

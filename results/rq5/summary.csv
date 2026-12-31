@@ -1,0 +1,4 @@
+dataset,participants,complete_pass,lo,hi,all_cases,correct,faults,detected,correct_fault_status_and_offset,intact,false_alarms,duplicate,abstained,coverage,determinate_coverage,sensitivity,specificity,unconditional_detection,displacements,exact,mae_samples,range_flags,equality_flags,count_flags
+3M-CPSEED,19,19,0.823533088192828,1.0,570,570,456,456,456,57,0,57,57,0.9,1.0,1.0,1.0,1.0,285,285,0.0,57,399,0
+Kara One,6,6,0.5407418735600995,1.0,180,180,144,144,144,18,0,18,18,0.9,1.0,1.0,1.0,1.0,90,90,0.0,18,126,0
+UGR-MINDVOICE,15,15,0.7819806390891612,1.0,450,450,360,360,360,45,0,45,45,0.9,1.0,1.0,1.0,1.0,225,225,0.0,45,315,0

@@ -1,0 +1,676 @@
+participant,model,nominal,fold,n_train,n_test,copied,flagged_test,repaired_conflicts
+sub-01,OAS,5,3,16,4,2,2,0
+sub-01,OAS,5,2,16,4,2,2,0
+sub-01,OAS,5,1,16,4,2,2,0
+sub-01,OAS,5,4,16,4,2,2,0
+sub-01,OAS,5,0,16,4,2,2,0
+sub-01,OAS,10,3,16,4,2,2,0
+sub-01,OAS,10,2,16,4,2,2,0
+sub-01,OAS,10,1,16,4,2,2,0
+sub-01,OAS,10,4,16,4,2,2,0
+sub-01,OAS,10,0,16,4,2,2,0
+sub-01,OAS,20,3,16,4,4,4,0
+sub-01,OAS,20,2,16,4,4,4,0
+sub-01,OAS,20,1,16,4,4,4,0
+sub-01,OAS,20,4,16,4,4,4,0
+sub-01,OAS,20,0,16,4,4,4,0
+sub-01,alpha+beta,5,3,16,4,2,2,0
+sub-01,alpha+beta,5,2,16,4,2,2,0
+sub-01,alpha+beta,5,1,16,4,2,2,0
+sub-01,alpha+beta,5,4,16,4,2,2,0
+sub-01,alpha+beta,5,0,16,4,2,2,0
+sub-01,alpha+beta,10,3,16,4,2,2,0
+sub-01,alpha+beta,10,2,16,4,2,2,0
+sub-01,alpha+beta,10,1,16,4,2,2,0
+sub-01,alpha+beta,10,4,16,4,2,2,0
+sub-01,alpha+beta,10,0,16,4,2,2,0
+sub-01,alpha+beta,20,3,16,4,4,4,0
+sub-01,alpha+beta,20,2,16,4,4,4,0
+sub-01,alpha+beta,20,1,16,4,4,4,0
+sub-01,alpha+beta,20,4,16,4,4,4,0
+sub-01,alpha+beta,20,0,16,4,4,4,0
+sub-01,log power,5,3,16,4,2,2,0
+sub-01,log power,5,2,16,4,2,2,0
+sub-01,log power,5,1,16,4,2,2,0
+sub-01,log power,5,4,16,4,2,2,0
+sub-01,log power,5,0,16,4,2,2,0
+sub-01,log power,10,3,16,4,2,2,0
+sub-01,log power,10,2,16,4,2,2,0
+sub-01,log power,10,1,16,4,2,2,0
+sub-01,log power,10,4,16,4,2,2,0
+sub-01,log power,10,0,16,4,2,2,0
+sub-01,log power,20,3,16,4,4,4,0
+sub-01,log power,20,2,16,4,4,4,0
+sub-01,log power,20,1,16,4,4,4,0
+sub-01,log power,20,4,16,4,4,4,0
+sub-01,log power,20,0,16,4,4,4,0
+sub-02,OAS,5,0,16,4,2,2,0
+sub-02,OAS,5,2,16,4,2,2,0
+sub-02,OAS,5,4,16,4,2,2,0
+sub-02,OAS,5,1,16,4,2,2,0
+sub-02,OAS,5,3,16,4,2,2,0
+sub-02,OAS,10,0,16,4,2,2,0
+sub-02,OAS,10,2,16,4,2,2,0
+sub-02,OAS,10,4,16,4,2,2,0
+sub-02,OAS,10,1,16,4,2,2,0
+sub-02,OAS,10,3,16,4,2,2,0
+sub-02,OAS,20,0,16,4,4,4,0
+sub-02,OAS,20,2,16,4,4,4,0
+sub-02,OAS,20,4,16,4,4,4,0
+sub-02,OAS,20,1,16,4,4,4,0
+sub-02,OAS,20,3,16,4,4,4,0
+sub-02,alpha+beta,5,0,16,4,2,2,0
+sub-02,alpha+beta,5,2,16,4,2,2,0
+sub-02,alpha+beta,5,4,16,4,2,2,0
+sub-02,alpha+beta,5,1,16,4,2,2,0
+sub-02,alpha+beta,5,3,16,4,2,2,0
+sub-02,alpha+beta,10,0,16,4,2,2,0
+sub-02,alpha+beta,10,2,16,4,2,2,0
+sub-02,alpha+beta,10,4,16,4,2,2,0
+sub-02,alpha+beta,10,1,16,4,2,2,0
+sub-02,alpha+beta,10,3,16,4,2,2,0
+sub-02,alpha+beta,20,0,16,4,4,4,0
+sub-02,alpha+beta,20,2,16,4,4,4,0
+sub-02,alpha+beta,20,4,16,4,4,4,0
+sub-02,alpha+beta,20,1,16,4,4,4,0
+sub-02,alpha+beta,20,3,16,4,4,4,0
+sub-02,log power,5,0,16,4,2,2,0
+sub-02,log power,5,2,16,4,2,2,0
+sub-02,log power,5,4,16,4,2,2,0
+sub-02,log power,5,1,16,4,2,2,0
+sub-02,log power,5,3,16,4,2,2,0
+sub-02,log power,10,0,16,4,2,2,0
+sub-02,log power,10,2,16,4,2,2,0
+sub-02,log power,10,4,16,4,2,2,0
+sub-02,log power,10,1,16,4,2,2,0
+sub-02,log power,10,3,16,4,2,2,0
+sub-02,log power,20,0,16,4,4,4,0
+sub-02,log power,20,2,16,4,4,4,0
+sub-02,log power,20,4,16,4,4,4,0
+sub-02,log power,20,1,16,4,4,4,0
+sub-02,log power,20,3,16,4,4,4,0
+sub-03,OAS,5,1,16,4,2,2,0
+sub-03,OAS,5,2,16,4,2,2,0
+sub-03,OAS,5,4,16,4,2,2,0
+sub-03,OAS,5,3,16,4,2,2,0
+sub-03,OAS,5,0,16,4,2,2,0
+sub-03,OAS,10,1,16,4,2,2,0
+sub-03,OAS,10,2,16,4,2,2,0
+sub-03,OAS,10,4,16,4,2,2,0
+sub-03,OAS,10,3,16,4,2,2,0
+sub-03,OAS,10,0,16,4,2,2,0
+sub-03,OAS,20,1,16,4,4,4,0
+sub-03,OAS,20,2,16,4,4,4,0
+sub-03,OAS,20,4,16,4,4,4,0
+sub-03,OAS,20,3,16,4,4,4,0
+sub-03,OAS,20,0,16,4,4,4,0
+sub-03,alpha+beta,5,1,16,4,2,2,0
+sub-03,alpha+beta,5,2,16,4,2,2,0
+sub-03,alpha+beta,5,4,16,4,2,2,0
+sub-03,alpha+beta,5,3,16,4,2,2,0
+sub-03,alpha+beta,5,0,16,4,2,2,0
+sub-03,alpha+beta,10,1,16,4,2,2,0
+sub-03,alpha+beta,10,2,16,4,2,2,0
+sub-03,alpha+beta,10,4,16,4,2,2,0
+sub-03,alpha+beta,10,3,16,4,2,2,0
+sub-03,alpha+beta,10,0,16,4,2,2,0
+sub-03,alpha+beta,20,1,16,4,4,4,0
+sub-03,alpha+beta,20,2,16,4,4,4,0
+sub-03,alpha+beta,20,4,16,4,4,4,0
+sub-03,alpha+beta,20,3,16,4,4,4,0
+sub-03,alpha+beta,20,0,16,4,4,4,0
+sub-03,log power,5,1,16,4,2,2,0
+sub-03,log power,5,2,16,4,2,2,0
+sub-03,log power,5,4,16,4,2,2,0
+sub-03,log power,5,3,16,4,2,2,0
+sub-03,log power,5,0,16,4,2,2,0
+sub-03,log power,10,1,16,4,2,2,0
+sub-03,log power,10,2,16,4,2,2,0
+sub-03,log power,10,4,16,4,2,2,0
+sub-03,log power,10,3,16,4,2,2,0
+sub-03,log power,10,0,16,4,2,2,0
+sub-03,log power,20,1,16,4,4,4,0
+sub-03,log power,20,2,16,4,4,4,0
+sub-03,log power,20,4,16,4,4,4,0
+sub-03,log power,20,3,16,4,4,4,0
+sub-03,log power,20,0,16,4,4,4,0
+sub-04,OAS,5,2,16,4,2,2,0
+sub-04,OAS,5,3,16,4,2,2,0
+sub-04,OAS,5,4,16,4,2,2,0
+sub-04,OAS,5,0,16,4,2,2,0
+sub-04,OAS,5,1,16,4,2,2,0
+sub-04,OAS,10,2,16,4,2,2,0
+sub-04,OAS,10,3,16,4,2,2,0
+sub-04,OAS,10,4,16,4,2,2,0
+sub-04,OAS,10,0,16,4,2,2,0
+sub-04,OAS,10,1,16,4,2,2,0
+sub-04,OAS,20,2,16,4,4,4,0
+sub-04,OAS,20,3,16,4,4,4,0
+sub-04,OAS,20,4,16,4,4,4,0
+sub-04,OAS,20,0,16,4,4,4,0
+sub-04,OAS,20,1,16,4,4,4,0
+sub-04,alpha+beta,5,2,16,4,2,2,0
+sub-04,alpha+beta,5,3,16,4,2,2,0
+sub-04,alpha+beta,5,4,16,4,2,2,0
+sub-04,alpha+beta,5,0,16,4,2,2,0
+sub-04,alpha+beta,5,1,16,4,2,2,0
+sub-04,alpha+beta,10,2,16,4,2,2,0
+sub-04,alpha+beta,10,3,16,4,2,2,0
+sub-04,alpha+beta,10,4,16,4,2,2,0
+sub-04,alpha+beta,10,0,16,4,2,2,0
+sub-04,alpha+beta,10,1,16,4,2,2,0
+sub-04,alpha+beta,20,2,16,4,4,4,0
+sub-04,alpha+beta,20,3,16,4,4,4,0
+sub-04,alpha+beta,20,4,16,4,4,4,0
+sub-04,alpha+beta,20,0,16,4,4,4,0
+sub-04,alpha+beta,20,1,16,4,4,4,0
+sub-04,log power,5,2,16,4,2,2,0
+sub-04,log power,5,3,16,4,2,2,0
+sub-04,log power,5,4,16,4,2,2,0
+sub-04,log power,5,0,16,4,2,2,0
+sub-04,log power,5,1,16,4,2,2,0
+sub-04,log power,10,2,16,4,2,2,0
+sub-04,log power,10,3,16,4,2,2,0
+sub-04,log power,10,4,16,4,2,2,0
+sub-04,log power,10,0,16,4,2,2,0
+sub-04,log power,10,1,16,4,2,2,0
+sub-04,log power,20,2,16,4,4,4,0
+sub-04,log power,20,3,16,4,4,4,0
+sub-04,log power,20,4,16,4,4,4,0
+sub-04,log power,20,0,16,4,4,4,0
+sub-04,log power,20,1,16,4,4,4,0
+sub-05,OAS,5,2,16,4,2,2,0
+sub-05,OAS,5,1,16,4,2,2,0
+sub-05,OAS,5,0,16,4,2,2,0
+sub-05,OAS,5,3,16,4,2,2,0
+sub-05,OAS,5,4,16,4,2,2,0
+sub-05,OAS,10,2,16,4,2,2,0
+sub-05,OAS,10,1,16,4,2,2,0
+sub-05,OAS,10,0,16,4,2,2,0
+sub-05,OAS,10,3,16,4,2,2,0
+sub-05,OAS,10,4,16,4,2,2,0
+sub-05,OAS,20,2,16,4,4,4,0
+sub-05,OAS,20,1,16,4,4,4,0
+sub-05,OAS,20,0,16,4,4,4,0
+sub-05,OAS,20,3,16,4,4,4,0
+sub-05,OAS,20,4,16,4,4,4,0
+sub-05,alpha+beta,5,2,16,4,2,2,0
+sub-05,alpha+beta,5,1,16,4,2,2,0
+sub-05,alpha+beta,5,0,16,4,2,2,0
+sub-05,alpha+beta,5,3,16,4,2,2,0
+sub-05,alpha+beta,5,4,16,4,2,2,0
+sub-05,alpha+beta,10,2,16,4,2,2,0
+sub-05,alpha+beta,10,1,16,4,2,2,0
+sub-05,alpha+beta,10,0,16,4,2,2,0
+sub-05,alpha+beta,10,3,16,4,2,2,0
+sub-05,alpha+beta,10,4,16,4,2,2,0
+sub-05,alpha+beta,20,2,16,4,4,4,0
+sub-05,alpha+beta,20,1,16,4,4,4,0
+sub-05,alpha+beta,20,0,16,4,4,4,0
+sub-05,alpha+beta,20,3,16,4,4,4,0
+sub-05,alpha+beta,20,4,16,4,4,4,0
+sub-05,log power,5,2,16,4,2,2,0
+sub-05,log power,5,1,16,4,2,2,0
+sub-05,log power,5,0,16,4,2,2,0
+sub-05,log power,5,3,16,4,2,2,0
+sub-05,log power,5,4,16,4,2,2,0
+sub-05,log power,10,2,16,4,2,2,0
+sub-05,log power,10,1,16,4,2,2,0
+sub-05,log power,10,0,16,4,2,2,0
+sub-05,log power,10,3,16,4,2,2,0
+sub-05,log power,10,4,16,4,2,2,0
+sub-05,log power,20,2,16,4,4,4,0
+sub-05,log power,20,1,16,4,4,4,0
+sub-05,log power,20,0,16,4,4,4,0
+sub-05,log power,20,3,16,4,4,4,0
+sub-05,log power,20,4,16,4,4,4,0
+sub-06,OAS,5,3,16,4,2,2,0
+sub-06,OAS,5,2,16,4,2,2,0
+sub-06,OAS,5,1,16,4,2,2,0
+sub-06,OAS,5,4,16,4,2,2,0
+sub-06,OAS,5,0,16,4,2,2,0
+sub-06,OAS,10,3,16,4,2,2,0
+sub-06,OAS,10,2,16,4,2,2,0
+sub-06,OAS,10,1,16,4,2,2,0
+sub-06,OAS,10,4,16,4,2,2,0
+sub-06,OAS,10,0,16,4,2,2,0
+sub-06,OAS,20,3,16,4,4,4,0
+sub-06,OAS,20,2,16,4,4,4,0
+sub-06,OAS,20,1,16,4,4,4,0
+sub-06,OAS,20,4,16,4,4,4,0
+sub-06,OAS,20,0,16,4,4,4,0
+sub-06,alpha+beta,5,3,16,4,2,2,0
+sub-06,alpha+beta,5,2,16,4,2,2,0
+sub-06,alpha+beta,5,1,16,4,2,2,0
+sub-06,alpha+beta,5,4,16,4,2,2,0
+sub-06,alpha+beta,5,0,16,4,2,2,0
+sub-06,alpha+beta,10,3,16,4,2,2,0
+sub-06,alpha+beta,10,2,16,4,2,2,0
+sub-06,alpha+beta,10,1,16,4,2,2,0
+sub-06,alpha+beta,10,4,16,4,2,2,0
+sub-06,alpha+beta,10,0,16,4,2,2,0
+sub-06,alpha+beta,20,3,16,4,4,4,0
+sub-06,alpha+beta,20,2,16,4,4,4,0
+sub-06,alpha+beta,20,1,16,4,4,4,0
+sub-06,alpha+beta,20,4,16,4,4,4,0
+sub-06,alpha+beta,20,0,16,4,4,4,0
+sub-06,log power,5,3,16,4,2,2,0
+sub-06,log power,5,2,16,4,2,2,0
+sub-06,log power,5,1,16,4,2,2,0
+sub-06,log power,5,4,16,4,2,2,0
+sub-06,log power,5,0,16,4,2,2,0
+sub-06,log power,10,3,16,4,2,2,0
+sub-06,log power,10,2,16,4,2,2,0
+sub-06,log power,10,1,16,4,2,2,0
+sub-06,log power,10,4,16,4,2,2,0
+sub-06,log power,10,0,16,4,2,2,0
+sub-06,log power,20,3,16,4,4,4,0
+sub-06,log power,20,2,16,4,4,4,0
+sub-06,log power,20,1,16,4,4,4,0
+sub-06,log power,20,4,16,4,4,4,0
+sub-06,log power,20,0,16,4,4,4,0
+sub-07,OAS,5,1,16,4,2,2,0
+sub-07,OAS,5,0,16,4,2,2,0
+sub-07,OAS,5,4,16,4,2,2,0
+sub-07,OAS,5,2,16,4,2,2,0
+sub-07,OAS,5,3,16,4,2,2,0
+sub-07,OAS,10,1,16,4,2,2,0
+sub-07,OAS,10,0,16,4,2,2,0
+sub-07,OAS,10,4,16,4,2,2,0
+sub-07,OAS,10,2,16,4,2,2,0
+sub-07,OAS,10,3,16,4,2,2,0
+sub-07,OAS,20,1,16,4,4,4,0
+sub-07,OAS,20,0,16,4,4,4,0
+sub-07,OAS,20,4,16,4,4,4,0
+sub-07,OAS,20,2,16,4,4,4,0
+sub-07,OAS,20,3,16,4,4,4,0
+sub-07,alpha+beta,5,1,16,4,2,2,0
+sub-07,alpha+beta,5,0,16,4,2,2,0
+sub-07,alpha+beta,5,4,16,4,2,2,0
+sub-07,alpha+beta,5,2,16,4,2,2,0
+sub-07,alpha+beta,5,3,16,4,2,2,0
+sub-07,alpha+beta,10,1,16,4,2,2,0
+sub-07,alpha+beta,10,0,16,4,2,2,0
+sub-07,alpha+beta,10,4,16,4,2,2,0
+sub-07,alpha+beta,10,2,16,4,2,2,0
+sub-07,alpha+beta,10,3,16,4,2,2,0
+sub-07,alpha+beta,20,1,16,4,4,4,0
+sub-07,alpha+beta,20,0,16,4,4,4,0
+sub-07,alpha+beta,20,4,16,4,4,4,0
+sub-07,alpha+beta,20,2,16,4,4,4,0
+sub-07,alpha+beta,20,3,16,4,4,4,0
+sub-07,log power,5,1,16,4,2,2,0
+sub-07,log power,5,0,16,4,2,2,0
+sub-07,log power,5,4,16,4,2,2,0
+sub-07,log power,5,2,16,4,2,2,0
+sub-07,log power,5,3,16,4,2,2,0
+sub-07,log power,10,1,16,4,2,2,0
+sub-07,log power,10,0,16,4,2,2,0
+sub-07,log power,10,4,16,4,2,2,0
+sub-07,log power,10,2,16,4,2,2,0
+sub-07,log power,10,3,16,4,2,2,0
+sub-07,log power,20,1,16,4,4,4,0
+sub-07,log power,20,0,16,4,4,4,0
+sub-07,log power,20,4,16,4,4,4,0
+sub-07,log power,20,2,16,4,4,4,0
+sub-07,log power,20,3,16,4,4,4,0
+sub-08,OAS,5,1,16,4,2,2,0
+sub-08,OAS,5,4,16,4,2,2,0
+sub-08,OAS,5,3,16,4,2,2,0
+sub-08,OAS,5,2,16,4,2,2,0
+sub-08,OAS,5,0,16,4,2,2,0
+sub-08,OAS,10,1,16,4,2,2,0
+sub-08,OAS,10,4,16,4,2,2,0
+sub-08,OAS,10,3,16,4,2,2,0
+sub-08,OAS,10,2,16,4,2,2,0
+sub-08,OAS,10,0,16,4,2,2,0
+sub-08,OAS,20,1,16,4,4,4,0
+sub-08,OAS,20,4,16,4,4,4,0
+sub-08,OAS,20,3,16,4,4,4,0
+sub-08,OAS,20,2,16,4,4,4,0
+sub-08,OAS,20,0,16,4,4,4,0
+sub-08,alpha+beta,5,1,16,4,2,2,0
+sub-08,alpha+beta,5,4,16,4,2,2,0
+sub-08,alpha+beta,5,3,16,4,2,2,0
+sub-08,alpha+beta,5,2,16,4,2,2,0
+sub-08,alpha+beta,5,0,16,4,2,2,0
+sub-08,alpha+beta,10,1,16,4,2,2,0
+sub-08,alpha+beta,10,4,16,4,2,2,0
+sub-08,alpha+beta,10,3,16,4,2,2,0
+sub-08,alpha+beta,10,2,16,4,2,2,0
+sub-08,alpha+beta,10,0,16,4,2,2,0
+sub-08,alpha+beta,20,1,16,4,4,4,0
+sub-08,alpha+beta,20,4,16,4,4,4,0
+sub-08,alpha+beta,20,3,16,4,4,4,0
+sub-08,alpha+beta,20,2,16,4,4,4,0
+sub-08,alpha+beta,20,0,16,4,4,4,0
+sub-08,log power,5,1,16,4,2,2,0
+sub-08,log power,5,4,16,4,2,2,0
+sub-08,log power,5,3,16,4,2,2,0
+sub-08,log power,5,2,16,4,2,2,0
+sub-08,log power,5,0,16,4,2,2,0
+sub-08,log power,10,1,16,4,2,2,0
+sub-08,log power,10,4,16,4,2,2,0
+sub-08,log power,10,3,16,4,2,2,0
+sub-08,log power,10,2,16,4,2,2,0
+sub-08,log power,10,0,16,4,2,2,0
+sub-08,log power,20,1,16,4,4,4,0
+sub-08,log power,20,4,16,4,4,4,0
+sub-08,log power,20,3,16,4,4,4,0
+sub-08,log power,20,2,16,4,4,4,0
+sub-08,log power,20,0,16,4,4,4,0
+sub-09,OAS,5,0,16,4,2,2,0
+sub-09,OAS,5,2,16,4,2,2,0
+sub-09,OAS,5,4,16,4,2,2,0
+sub-09,OAS,5,3,16,4,2,2,0
+sub-09,OAS,5,1,16,4,2,2,0
+sub-09,OAS,10,0,16,4,2,2,0
+sub-09,OAS,10,2,16,4,2,2,0
+sub-09,OAS,10,4,16,4,2,2,0
+sub-09,OAS,10,3,16,4,2,2,0
+sub-09,OAS,10,1,16,4,2,2,0
+sub-09,OAS,20,0,16,4,4,4,0
+sub-09,OAS,20,2,16,4,4,4,0
+sub-09,OAS,20,4,16,4,4,4,0
+sub-09,OAS,20,3,16,4,4,4,0
+sub-09,OAS,20,1,16,4,4,4,0
+sub-09,alpha+beta,5,0,16,4,2,2,0
+sub-09,alpha+beta,5,2,16,4,2,2,0
+sub-09,alpha+beta,5,4,16,4,2,2,0
+sub-09,alpha+beta,5,3,16,4,2,2,0
+sub-09,alpha+beta,5,1,16,4,2,2,0
+sub-09,alpha+beta,10,0,16,4,2,2,0
+sub-09,alpha+beta,10,2,16,4,2,2,0
+sub-09,alpha+beta,10,4,16,4,2,2,0
+sub-09,alpha+beta,10,3,16,4,2,2,0
+sub-09,alpha+beta,10,1,16,4,2,2,0
+sub-09,alpha+beta,20,0,16,4,4,4,0
+sub-09,alpha+beta,20,2,16,4,4,4,0
+sub-09,alpha+beta,20,4,16,4,4,4,0
+sub-09,alpha+beta,20,3,16,4,4,4,0
+sub-09,alpha+beta,20,1,16,4,4,4,0
+sub-09,log power,5,0,16,4,2,2,0
+sub-09,log power,5,2,16,4,2,2,0
+sub-09,log power,5,4,16,4,2,2,0
+sub-09,log power,5,3,16,4,2,2,0
+sub-09,log power,5,1,16,4,2,2,0
+sub-09,log power,10,0,16,4,2,2,0
+sub-09,log power,10,2,16,4,2,2,0
+sub-09,log power,10,4,16,4,2,2,0
+sub-09,log power,10,3,16,4,2,2,0
+sub-09,log power,10,1,16,4,2,2,0
+sub-09,log power,20,0,16,4,4,4,0
+sub-09,log power,20,2,16,4,4,4,0
+sub-09,log power,20,4,16,4,4,4,0
+sub-09,log power,20,3,16,4,4,4,0
+sub-09,log power,20,1,16,4,4,4,0
+sub-10,OAS,5,4,16,4,2,2,0
+sub-10,OAS,5,1,16,4,2,2,0
+sub-10,OAS,5,2,16,4,2,2,0
+sub-10,OAS,5,3,16,4,2,2,0
+sub-10,OAS,5,0,16,4,2,2,0
+sub-10,OAS,10,4,16,4,2,2,0
+sub-10,OAS,10,1,16,4,2,2,0
+sub-10,OAS,10,2,16,4,2,2,0
+sub-10,OAS,10,3,16,4,2,2,0
+sub-10,OAS,10,0,16,4,2,2,0
+sub-10,OAS,20,4,16,4,4,4,0
+sub-10,OAS,20,1,16,4,4,4,0
+sub-10,OAS,20,2,16,4,4,4,0
+sub-10,OAS,20,3,16,4,4,4,0
+sub-10,OAS,20,0,16,4,4,4,0
+sub-10,alpha+beta,5,4,16,4,2,2,0
+sub-10,alpha+beta,5,1,16,4,2,2,0
+sub-10,alpha+beta,5,2,16,4,2,2,0
+sub-10,alpha+beta,5,3,16,4,2,2,0
+sub-10,alpha+beta,5,0,16,4,2,2,0
+sub-10,alpha+beta,10,4,16,4,2,2,0
+sub-10,alpha+beta,10,1,16,4,2,2,0
+sub-10,alpha+beta,10,2,16,4,2,2,0
+sub-10,alpha+beta,10,3,16,4,2,2,0
+sub-10,alpha+beta,10,0,16,4,2,2,0
+sub-10,alpha+beta,20,4,16,4,4,4,0
+sub-10,alpha+beta,20,1,16,4,4,4,0
+sub-10,alpha+beta,20,2,16,4,4,4,0
+sub-10,alpha+beta,20,3,16,4,4,4,0
+sub-10,alpha+beta,20,0,16,4,4,4,0
+sub-10,log power,5,4,16,4,2,2,0
+sub-10,log power,5,1,16,4,2,2,0
+sub-10,log power,5,2,16,4,2,2,0
+sub-10,log power,5,3,16,4,2,2,0
+sub-10,log power,5,0,16,4,2,2,0
+sub-10,log power,10,4,16,4,2,2,0
+sub-10,log power,10,1,16,4,2,2,0
+sub-10,log power,10,2,16,4,2,2,0
+sub-10,log power,10,3,16,4,2,2,0
+sub-10,log power,10,0,16,4,2,2,0
+sub-10,log power,20,4,16,4,4,4,0
+sub-10,log power,20,1,16,4,4,4,0
+sub-10,log power,20,2,16,4,4,4,0
+sub-10,log power,20,3,16,4,4,4,0
+sub-10,log power,20,0,16,4,4,4,0
+sub-11,OAS,5,0,16,4,2,2,0
+sub-11,OAS,5,4,16,4,2,2,0
+sub-11,OAS,5,1,16,4,2,2,0
+sub-11,OAS,5,2,16,4,2,2,0
+sub-11,OAS,5,3,16,4,2,2,0
+sub-11,OAS,10,0,16,4,2,2,0
+sub-11,OAS,10,4,16,4,2,2,0
+sub-11,OAS,10,1,16,4,2,2,0
+sub-11,OAS,10,2,16,4,2,2,0
+sub-11,OAS,10,3,16,4,2,2,0
+sub-11,OAS,20,0,16,4,4,4,0
+sub-11,OAS,20,4,16,4,4,4,0
+sub-11,OAS,20,1,16,4,4,4,0
+sub-11,OAS,20,2,16,4,4,4,0
+sub-11,OAS,20,3,16,4,4,4,0
+sub-11,alpha+beta,5,0,16,4,2,2,0
+sub-11,alpha+beta,5,4,16,4,2,2,0
+sub-11,alpha+beta,5,1,16,4,2,2,0
+sub-11,alpha+beta,5,2,16,4,2,2,0
+sub-11,alpha+beta,5,3,16,4,2,2,0
+sub-11,alpha+beta,10,0,16,4,2,2,0
+sub-11,alpha+beta,10,4,16,4,2,2,0
+sub-11,alpha+beta,10,1,16,4,2,2,0
+sub-11,alpha+beta,10,2,16,4,2,2,0
+sub-11,alpha+beta,10,3,16,4,2,2,0
+sub-11,alpha+beta,20,0,16,4,4,4,0
+sub-11,alpha+beta,20,4,16,4,4,4,0
+sub-11,alpha+beta,20,1,16,4,4,4,0
+sub-11,alpha+beta,20,2,16,4,4,4,0
+sub-11,alpha+beta,20,3,16,4,4,4,0
+sub-11,log power,5,0,16,4,2,2,0
+sub-11,log power,5,4,16,4,2,2,0
+sub-11,log power,5,1,16,4,2,2,0
+sub-11,log power,5,2,16,4,2,2,0
+sub-11,log power,5,3,16,4,2,2,0
+sub-11,log power,10,0,16,4,2,2,0
+sub-11,log power,10,4,16,4,2,2,0
+sub-11,log power,10,1,16,4,2,2,0
+sub-11,log power,10,2,16,4,2,2,0
+sub-11,log power,10,3,16,4,2,2,0
+sub-11,log power,20,0,16,4,4,4,0
+sub-11,log power,20,4,16,4,4,4,0
+sub-11,log power,20,1,16,4,4,4,0
+sub-11,log power,20,2,16,4,4,4,0
+sub-11,log power,20,3,16,4,4,4,0
+sub-12,OAS,5,2,16,4,2,2,0
+sub-12,OAS,5,0,16,4,2,2,0
+sub-12,OAS,5,3,16,4,2,2,0
+sub-12,OAS,5,4,16,4,2,2,0
+sub-12,OAS,5,1,16,4,2,2,0
+sub-12,OAS,10,2,16,4,2,2,0
+sub-12,OAS,10,0,16,4,2,2,0
+sub-12,OAS,10,3,16,4,2,2,0
+sub-12,OAS,10,4,16,4,2,2,0
+sub-12,OAS,10,1,16,4,2,2,0
+sub-12,OAS,20,2,16,4,4,4,0
+sub-12,OAS,20,0,16,4,4,4,0
+sub-12,OAS,20,3,16,4,4,4,0
+sub-12,OAS,20,4,16,4,4,4,0
+sub-12,OAS,20,1,16,4,4,4,0
+sub-12,alpha+beta,5,2,16,4,2,2,0
+sub-12,alpha+beta,5,0,16,4,2,2,0
+sub-12,alpha+beta,5,3,16,4,2,2,0
+sub-12,alpha+beta,5,4,16,4,2,2,0
+sub-12,alpha+beta,5,1,16,4,2,2,0
+sub-12,alpha+beta,10,2,16,4,2,2,0
+sub-12,alpha+beta,10,0,16,4,2,2,0
+sub-12,alpha+beta,10,3,16,4,2,2,0
+sub-12,alpha+beta,10,4,16,4,2,2,0
+sub-12,alpha+beta,10,1,16,4,2,2,0
+sub-12,alpha+beta,20,2,16,4,4,4,0
+sub-12,alpha+beta,20,0,16,4,4,4,0
+sub-12,alpha+beta,20,3,16,4,4,4,0
+sub-12,alpha+beta,20,4,16,4,4,4,0
+sub-12,alpha+beta,20,1,16,4,4,4,0
+sub-12,log power,5,2,16,4,2,2,0
+sub-12,log power,5,0,16,4,2,2,0
+sub-12,log power,5,3,16,4,2,2,0
+sub-12,log power,5,4,16,4,2,2,0
+sub-12,log power,5,1,16,4,2,2,0
+sub-12,log power,10,2,16,4,2,2,0
+sub-12,log power,10,0,16,4,2,2,0
+sub-12,log power,10,3,16,4,2,2,0
+sub-12,log power,10,4,16,4,2,2,0
+sub-12,log power,10,1,16,4,2,2,0
+sub-12,log power,20,2,16,4,4,4,0
+sub-12,log power,20,0,16,4,4,4,0
+sub-12,log power,20,3,16,4,4,4,0
+sub-12,log power,20,4,16,4,4,4,0
+sub-12,log power,20,1,16,4,4,4,0
+sub-13,OAS,5,3,16,4,2,2,0
+sub-13,OAS,5,2,16,4,2,2,0
+sub-13,OAS,5,4,16,4,2,2,0
+sub-13,OAS,5,1,16,4,2,2,0
+sub-13,OAS,5,0,16,4,2,2,0
+sub-13,OAS,10,3,16,4,2,2,0
+sub-13,OAS,10,2,16,4,2,2,0
+sub-13,OAS,10,4,16,4,2,2,0
+sub-13,OAS,10,1,16,4,2,2,0
+sub-13,OAS,10,0,16,4,2,2,0
+sub-13,OAS,20,3,16,4,4,4,0
+sub-13,OAS,20,2,16,4,4,4,0
+sub-13,OAS,20,4,16,4,4,4,0
+sub-13,OAS,20,1,16,4,4,4,0
+sub-13,OAS,20,0,16,4,4,4,0
+sub-13,alpha+beta,5,3,16,4,2,2,0
+sub-13,alpha+beta,5,2,16,4,2,2,0
+sub-13,alpha+beta,5,4,16,4,2,2,0
+sub-13,alpha+beta,5,1,16,4,2,2,0
+sub-13,alpha+beta,5,0,16,4,2,2,0
+sub-13,alpha+beta,10,3,16,4,2,2,0
+sub-13,alpha+beta,10,2,16,4,2,2,0
+sub-13,alpha+beta,10,4,16,4,2,2,0
+sub-13,alpha+beta,10,1,16,4,2,2,0
+sub-13,alpha+beta,10,0,16,4,2,2,0
+sub-13,alpha+beta,20,3,16,4,4,4,0
+sub-13,alpha+beta,20,2,16,4,4,4,0
+sub-13,alpha+beta,20,4,16,4,4,4,0
+sub-13,alpha+beta,20,1,16,4,4,4,0
+sub-13,alpha+beta,20,0,16,4,4,4,0
+sub-13,log power,5,3,16,4,2,2,0
+sub-13,log power,5,2,16,4,2,2,0
+sub-13,log power,5,4,16,4,2,2,0
+sub-13,log power,5,1,16,4,2,2,0
+sub-13,log power,5,0,16,4,2,2,0
+sub-13,log power,10,3,16,4,2,2,0
+sub-13,log power,10,2,16,4,2,2,0
+sub-13,log power,10,4,16,4,2,2,0
+sub-13,log power,10,1,16,4,2,2,0
+sub-13,log power,10,0,16,4,2,2,0
+sub-13,log power,20,3,16,4,4,4,0
+sub-13,log power,20,2,16,4,4,4,0
+sub-13,log power,20,4,16,4,4,4,0
+sub-13,log power,20,1,16,4,4,4,0
+sub-13,log power,20,0,16,4,4,4,0
+sub-14,OAS,5,2,16,4,2,2,0
+sub-14,OAS,5,4,16,4,2,2,0
+sub-14,OAS,5,0,16,4,2,2,0
+sub-14,OAS,5,3,16,4,2,2,0
+sub-14,OAS,5,1,16,4,2,2,0
+sub-14,OAS,10,2,16,4,2,2,0
+sub-14,OAS,10,4,16,4,2,2,0
+sub-14,OAS,10,0,16,4,2,2,0
+sub-14,OAS,10,3,16,4,2,2,0
+sub-14,OAS,10,1,16,4,2,2,0
+sub-14,OAS,20,2,16,4,4,4,0
+sub-14,OAS,20,4,16,4,4,4,0
+sub-14,OAS,20,0,16,4,4,4,0
+sub-14,OAS,20,3,16,4,4,4,0
+sub-14,OAS,20,1,16,4,4,4,0
+sub-14,alpha+beta,5,2,16,4,2,2,0
+sub-14,alpha+beta,5,4,16,4,2,2,0
+sub-14,alpha+beta,5,0,16,4,2,2,0
+sub-14,alpha+beta,5,3,16,4,2,2,0
+sub-14,alpha+beta,5,1,16,4,2,2,0
+sub-14,alpha+beta,10,2,16,4,2,2,0
+sub-14,alpha+beta,10,4,16,4,2,2,0
+sub-14,alpha+beta,10,0,16,4,2,2,0
+sub-14,alpha+beta,10,3,16,4,2,2,0
+sub-14,alpha+beta,10,1,16,4,2,2,0
+sub-14,alpha+beta,20,2,16,4,4,4,0
+sub-14,alpha+beta,20,4,16,4,4,4,0
+sub-14,alpha+beta,20,0,16,4,4,4,0
+sub-14,alpha+beta,20,3,16,4,4,4,0
+sub-14,alpha+beta,20,1,16,4,4,4,0
+sub-14,log power,5,2,16,4,2,2,0
+sub-14,log power,5,4,16,4,2,2,0
+sub-14,log power,5,0,16,4,2,2,0
+sub-14,log power,5,3,16,4,2,2,0
+sub-14,log power,5,1,16,4,2,2,0
+sub-14,log power,10,2,16,4,2,2,0
+sub-14,log power,10,4,16,4,2,2,0
+sub-14,log power,10,0,16,4,2,2,0
+sub-14,log power,10,3,16,4,2,2,0
+sub-14,log power,10,1,16,4,2,2,0
+sub-14,log power,20,2,16,4,4,4,0
+sub-14,log power,20,4,16,4,4,4,0
+sub-14,log power,20,0,16,4,4,4,0
+sub-14,log power,20,3,16,4,4,4,0
+sub-14,log power,20,1,16,4,4,4,0
+sub-15,OAS,5,0,16,4,2,2,0
+sub-15,OAS,5,3,16,4,2,2,0
+sub-15,OAS,5,1,16,4,2,2,0
+sub-15,OAS,5,2,16,4,2,2,0
+sub-15,OAS,5,4,16,4,2,2,0
+sub-15,OAS,10,0,16,4,2,2,0
+sub-15,OAS,10,3,16,4,2,2,0
+sub-15,OAS,10,1,16,4,2,2,0
+sub-15,OAS,10,2,16,4,2,2,0
+sub-15,OAS,10,4,16,4,2,2,0
+sub-15,OAS,20,0,16,4,4,4,0
+sub-15,OAS,20,3,16,4,4,4,0
+sub-15,OAS,20,1,16,4,4,4,0
+sub-15,OAS,20,2,16,4,4,4,0
+sub-15,OAS,20,4,16,4,4,4,0
+sub-15,alpha+beta,5,0,16,4,2,2,0
+sub-15,alpha+beta,5,3,16,4,2,2,0
+sub-15,alpha+beta,5,1,16,4,2,2,0
+sub-15,alpha+beta,5,2,16,4,2,2,0
+sub-15,alpha+beta,5,4,16,4,2,2,0
+sub-15,alpha+beta,10,0,16,4,2,2,0
+sub-15,alpha+beta,10,3,16,4,2,2,0
+sub-15,alpha+beta,10,1,16,4,2,2,0
+sub-15,alpha+beta,10,2,16,4,2,2,0
+sub-15,alpha+beta,10,4,16,4,2,2,0
+sub-15,alpha+beta,20,0,16,4,4,4,0
+sub-15,alpha+beta,20,3,16,4,4,4,0
+sub-15,alpha+beta,20,1,16,4,4,4,0
+sub-15,alpha+beta,20,2,16,4,4,4,0
+sub-15,alpha+beta,20,4,16,4,4,4,0
+sub-15,log power,5,0,16,4,2,2,0
+sub-15,log power,5,3,16,4,2,2,0
+sub-15,log power,5,1,16,4,2,2,0
+sub-15,log power,5,2,16,4,2,2,0
+sub-15,log power,5,4,16,4,2,2,0
+sub-15,log power,10,0,16,4,2,2,0
+sub-15,log power,10,3,16,4,2,2,0
+sub-15,log power,10,1,16,4,2,2,0
+sub-15,log power,10,2,16,4,2,2,0
+sub-15,log power,10,4,16,4,2,2,0
+sub-15,log power,20,0,16,4,4,4,0
+sub-15,log power,20,3,16,4,4,4,0
+sub-15,log power,20,1,16,4,4,4,0
+sub-15,log power,20,2,16,4,4,4,0
+sub-15,log power,20,4,16,4,4,4,0

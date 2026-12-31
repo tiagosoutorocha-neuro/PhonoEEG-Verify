@@ -1,0 +1,7 @@
+id,epoch_index,expected_start,expected_length,onset,split
+T01,0,100,100,0.2,train
+T02,1,300,100,0.6,train
+T03,2,360,100,0.72,test
+T04,3,600,100,1.2,test
+T05,4,1100,100,2.2,train
+T06,5,1300,100,2.6,test

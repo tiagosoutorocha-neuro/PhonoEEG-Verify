@@ -1,0 +1,31 @@
+dataset,kind,expected,n,correct,wrong_resolved,unresolved,offset_mae,direct_flags,range_flags,count_flags
+3M-CPSEED,boundary,boundary_crossing,57,57,0,0,,0,0,0
+3M-CPSEED,changed_value,unmatched,57,57,0,0,,57,0,0
+3M-CPSEED,duplicate,ambiguous,57,57,0,57,,0,0,0
+3M-CPSEED,early_100ms,shifted,57,57,0,0,0.0,57,0,0
+3M-CPSEED,early_one,shifted,57,57,0,0,0.0,57,0,0
+3M-CPSEED,intact,agree,57,57,0,0,,0,0,0
+3M-CPSEED,late_100ms,shifted,57,57,0,0,0.0,57,0,0
+3M-CPSEED,late_one,shifted,57,57,0,0,0.0,57,0,0
+3M-CPSEED,origin_reset,shifted,57,57,0,0,0.0,57,0,0
+3M-CPSEED,outside,out_of_range,57,57,0,0,,57,57,0
+Kara One,boundary,boundary_crossing,18,18,0,0,,0,0,0
+Kara One,changed_value,unmatched,18,18,0,0,,18,0,0
+Kara One,duplicate,ambiguous,18,18,0,18,,0,0,0
+Kara One,early_100ms,shifted,18,18,0,0,0.0,18,0,0
+Kara One,early_one,shifted,18,18,0,0,0.0,18,0,0
+Kara One,intact,agree,18,18,0,0,,0,0,0
+Kara One,late_100ms,shifted,18,18,0,0,0.0,18,0,0
+Kara One,late_one,shifted,18,18,0,0,0.0,18,0,0
+Kara One,origin_reset,shifted,18,18,0,0,0.0,18,0,0
+Kara One,outside,out_of_range,18,18,0,0,,18,18,0
+UGR-MINDVOICE,boundary,boundary_crossing,45,45,0,0,,0,0,0
+UGR-MINDVOICE,changed_value,unmatched,45,45,0,0,,45,0,0
+UGR-MINDVOICE,duplicate,ambiguous,45,45,0,45,,0,0,0
+UGR-MINDVOICE,early_100ms,shifted,45,45,0,0,0.0,45,0,0
+UGR-MINDVOICE,early_one,shifted,45,45,0,0,0.0,45,0,0
+UGR-MINDVOICE,intact,agree,45,45,0,0,,0,0,0
+UGR-MINDVOICE,late_100ms,shifted,45,45,0,0,0.0,45,0,0
+UGR-MINDVOICE,late_one,shifted,45,45,0,0,0.0,45,0,0
+UGR-MINDVOICE,origin_reset,shifted,45,45,0,0,0.0,45,0,0
+UGR-MINDVOICE,outside,out_of_range,45,45,0,0,,45,45,0

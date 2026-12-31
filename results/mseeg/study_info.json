@@ -1,0 +1,19 @@
+{
+  "continuous_run": "0e52350bbf8d5025",
+  "participants": 10,
+  "audited": 3393,
+  "concordant": 2449,
+  "divergent": 944,
+  "candidate_bf": 775,
+  "candidate_bf_divergent": 217,
+  "paired_bf": 764,
+  "paired_bf_reconstructed": 212,
+  "matched_bf": 714,
+  "raw_verified": 3393,
+  "corrected_verified": 3393,
+  "sentinels": 35,
+  "unit_confirmed": false,
+  "sampling_rate": 500,
+  "eeg_channels": 62,
+  "analysis_channels": 32
+}

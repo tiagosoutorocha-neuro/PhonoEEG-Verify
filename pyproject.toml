@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "phonoeeg-verify"
+version = "0.3.0"
+description = "Exact provenance and overlap checks for EEG epochs"
+license = "MIT"
+requires-python = ">=3.11"
+dependencies = ["numpy>=1.26", "pandas>=2.2"]
+
+[project.scripts]
+phono-verify = "phono_verify.__main__:main"
+phono-review = "phono_review.__main__:main"
+
+[tool.setuptools]
+packages = ["phono_verify", "temporal_audit", "phono_review"]

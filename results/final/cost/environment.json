@@ -1,0 +1,17 @@
+{
+  "system": "Linux",
+  "arch": "x86_64",
+  "cpu": ": AMD EPYC 9V74 80-Core Processor",
+  "ram_gib": 9.73,
+  "logical_cpus": 9,
+  "python": "3.12.16",
+  "packages": {
+    "numpy": "2.3.5",
+    "scipy": "1.17.0",
+    "pandas": "2.2.3",
+    "psutil": "7.2.2",
+    "mne": "1.11.0",
+    "neo": "0.14.6",
+    "scikit-learn": "1.8.0"
+  }
+}

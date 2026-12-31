@@ -1,0 +1,2304 @@
+{
+  "osf_edf": {
+    "sub-01_ses-01_task-VCV_run-01_eeg.edf": {
+      "sha256": "2cbd856bc6082dae14d021de00de804b97f64560878db489bb362a3f72c20cfb",
+      "size": 809154540
+    },
+    "sub-02_ses-01_task-VCV_run-01_eeg.edf": {
+      "sha256": "aa45524d29f03c8111f60e6f63b60e1d94939f77c64d82a04d41b111d5c47cb6",
+      "size": 829578832
+    },
+    "sub-03_ses-01_task-VCV_run-01_eeg.edf": {
+      "sha256": "57a61e390d6b5ed934aa850ad134db72a391e1d292332d1683ae0651e0545b53",
+      "size": 786227040
+    },
+    "sub-04_ses-01_task-VCV_run-01_eeg.edf": {
+      "sha256": "ca574762d3e1e0e4c8f07a8bef6164c34218ba19fa3e13d528eebf3b226cb9ed",
+      "size": 908252596
+    },
+    "sub-04_ses-02_task-VCV_run-01_eeg.edf": {
+      "sha256": "9be9dfe1fd6cfa961c31c2dd3885642452a648fbbbae058d730dbfa1084e3022",
+      "size": 823831196
+    },
+    "sub-05_ses-01_task-VCV_run-01_eeg.edf": {
+      "sha256": "bacb29dd159cb14bc281df03a2466b08083c5f8b4adf3ecf545b648b37087820",
+      "size": 755318996
+    },
+    "sub-05_ses-02_task-VCV_run-01_eeg.edf": {
+      "sha256": "7df26b87b5177d120d737b411ec9b04b945a5f6d83dacb28e427a095fb3d33ba",
+      "size": 735526398
+    },
+    "sub-06_ses-01_task-VCV_run-01_eeg.edf": {
+      "sha256": "c1ac9be143fb7d681d0a85f9a21e4ae1aca3013e7a5dbc1b539927d172e0bd6f",
+      "size": 847310096
+    },
+    "sub-06_ses-02_task-VCV_run-01_eeg.edf": {
+      "sha256": "8da04377b520a42c4bcf222bce9c6b5fbdf6c922c2c946be30854d4c96aa8328",
+      "size": 773104488
+    },
+    "sub-07_ses-01_task-VCV_run-01_eeg.edf": {
+      "sha256": "9a71c2d9dc842dd6ba309e289994ea2394f101d6f58a6f528c1f7d743b363fb2",
+      "size": 769816896
+    },
+    "sub-08_ses-01_task-VCV_run-01_eeg.edf": {
+      "sha256": "4587811c2a6695d73d7afa9b9acf8b40d60f2cb901c43983c6dea59fd7f937f5",
+      "size": 750315296
+    },
+    "sub-09_ses-01_task-VCV_run-01_eeg.edf": {
+      "sha256": "61bfd44b0ba5056339ef4abcd47f2f93f5fbd8ad0e2af0803ab418cc8e75a0c5",
+      "size": 799069296
+    },
+    "sub-09_ses-02_task-VCV_run-01_eeg.edf": {
+      "sha256": "a299bc3e1ae4f30858113b8dd1ccba1cb22e29d1a0d4624db2d0f65392af25f6",
+      "size": 738511696
+    },
+    "sub-10_ses-01_task-VCV_run-01_eeg.edf": {
+      "sha256": "06e2e5902ecba42ab08340bd967eb0129d08bb4b29eeae4d5d34f43174826549",
+      "size": 792886176
+    },
+    "sub-11_ses-01_task-VCV_run-01_eeg.edf": {
+      "sha256": "0da2d2b7517b2e9ad80dbc4cf137573d735f7b65d63672db24484be11d75ed2f",
+      "size": 776348094
+    },
+    "sub-12_ses-01_task-VCV_run-01_eeg.edf": {
+      "sha256": "04555c38b52678579e7f44f00f949af72f9e7a0e75f0d4a6ece4b406c7ec5312",
+      "size": 896962196
+    },
+    "sub-12_ses-02_task-VCV_run-01_eeg.edf": {
+      "sha256": "f0373e4e2f05ad075121527f1d39e09a95f8eaf1d845654ac0938034d669e09b",
+      "size": 950048776
+    },
+    "sub-13_ses-01_task-VCV_run-01_eeg.edf": {
+      "sha256": "83bd85afa1ed6d8b71363cae07b85e99050d96bd23b2cd43ab1fd7f99b5ec628",
+      "size": 924019092
+    },
+    "sub-13_ses-02_task-VCV_run-01_eeg.edf": {
+      "sha256": "31e62189c654ab60015529342fb8ad72c089613bdca8389b00a9961a864f9e00",
+      "size": 886698196
+    },
+    "sub-14_ses-01_task-VCV_run-01_eeg.edf": {
+      "sha256": "04d70c4cf34622845f9180d1c51d5c7b2fec62e515e07ce41fa86c3ffce25fb7",
+      "size": 1055925896
+    },
+    "sub-15_ses-01_task-VCV_run-01_eeg.edf": {
+      "sha256": "3e8049199a73847b849b932465a1410a967f953708947723fb076df86787486a",
+      "size": 749650424
+    },
+    "sub-15_ses-02_task-VCV_run-01_eeg.edf": {
+      "sha256": "3ac5c2c246ffb719245ea5de209092c5565a8879c5af68155358fa375a63b7f5",
+      "size": 209764506
+    }
+  },
+  "inputs": [
+    {
+      "path": "cp.zip",
+      "url": "https://codeload.github.com/OpenNeuroDatasets/ds006465/zip/refs/tags/2.0.0",
+      "offset": null,
+      "bytes": 524113,
+      "sha256": "455381c764633088619949f408f3eb97f6fc7250277bf610878321740ee68b51",
+      "total": null
+    },
+    {
+      "path": "sub-01_ses-1.edf",
+      "url": "https://s3.amazonaws.com/openneuro.org/ds006465/sub-01/ses-1/eeg/sub-01_ses-1_task-imaginedspeech_eeg.edf",
+      "offset": null,
+      "bytes": 53765704,
+      "sha256": "0d83ff3e175a2fb3f8b7fa30e1a6ea5f1ec06b567b4c4bd929533ce8a7a40321",
+      "total": null
+    },
+    {
+      "path": "cache/sub-01_ses-1.edf",
+      "url": "https://s3.amazonaws.com/openneuro.org/ds006465/sub-01/ses-1/eeg/sub-01_ses-1_task-imaginedspeech_eeg.edf",
+      "offset": 0,
+      "bytes": 1500000,
+      "sha256": "9683394f85b2ffc305f34a9645cc977c0cd7cc71d42a357cde9ac3ac2f41bab1",
+      "total": 53765704
+    },
+    {
+      "path": "cache/sub-01_ses-2.edf",
+      "url": "https://s3.amazonaws.com/openneuro.org/ds006465/sub-01/ses-2/eeg/sub-01_ses-2_task-imaginedspeech_eeg.edf",
+      "offset": 0,
+      "bytes": 1500000,
+      "sha256": "6322d19cfba174cd98fcb3e304e4e29ab2b6ee7ec76b89b758bcd07cac72aa23",
+      "total": 70694704
+    },
+    {
+      "path": "cache/sub-01_ses-3.edf",
+      "url": "https://s3.amazonaws.com/openneuro.org/ds006465/sub-01/ses-3/eeg/sub-01_ses-3_task-imaginedspeech_eeg.edf",
+      "offset": 0,
+      "bytes": 1500000,
+      "sha256": "af256e9850720413568c7d68e9c62494f46c09f900a2886b529653a39ec387b0",
+      "total": 57692704
+    },
+    {
+      "path": "cache/sub-01_ses-4.edf",
+      "url": "https://s3.amazonaws.com/openneuro.org/ds006465/sub-01/ses-4/eeg/sub-01_ses-4_task-imaginedspeech_eeg.edf",
+      "offset": 0,
+      "bytes": 1500000,
+      "sha256": "1e1ac18f37e3004e77a2e6852898a1b187137ae4a4fb82f82dae7d6b2b0ef059",
+      "total": 47396704
+    },
+    {
+      "path": "cache/sub-02_ses-1.edf",
+      "url": "https://s3.amazonaws.com/openneuro.org/ds006465/sub-02/ses-1/eeg/sub-02_ses-1_task-imaginedspeech_eeg.edf",
+      "offset": 0,
+      "bytes": 1500000,
+      "sha256": "6baaa99ee60f2b892d5bb5c187793167d7c9b8cf1f2f09563b798247c680e6db",
+      "total": 45581704
+    },
+    {
+      "path": "cache/sub-02_ses-2.edf",
+      "url": "https://s3.amazonaws.com/openneuro.org/ds006465/sub-02/ses-2/eeg/sub-02_ses-2_task-imaginedspeech_eeg.edf",
+      "offset": 0,
+      "bytes": 1500000,
+      "sha256": "0e2a44ba85b2f6b60768380eca0fcc0538533a03801c8dc6b4a53d47df44f436",
+      "total": 47627704
+    },
+    {
+      "path": "cache/sub-02_ses-3.edf",
+      "url": "https://s3.amazonaws.com/openneuro.org/ds006465/sub-02/ses-3/eeg/sub-02_ses-3_task-imaginedspeech_eeg.edf",
+      "offset": 0,
+      "bytes": 1500000,
+      "sha256": "9dee99e0f99f51bc43bd4373188d9a59c0a46bec2d10adbf3569c48c81eea7e8",
+      "total": 49904704
+    },
+    {
+      "path": "cache/sub-02_ses-4.edf",
+      "url": "https://s3.amazonaws.com/openneuro.org/ds006465/sub-02/ses-4/eeg/sub-02_ses-4_task-imaginedspeech_eeg.edf",
+      "offset": 0,
+      "bytes": 1500000,
+      "sha256": "15bc7d68b0bf5311429396fda17bd30a146b43ace1e7660d72dd986ff0c70571",
+      "total": 46835704
+    },
+    {
+      "path": "cache/sub-03_ses-1.edf",
+      "url": "https://s3.amazonaws.com/openneuro.org/ds006465/sub-03/ses-1/eeg/sub-03_ses-1_task-imaginedspeech_eeg.edf",
+      "offset": 0,
+      "bytes": 1500000,
+      "sha256": "37a802b866be310f2929c8088bf03094a73abf6613d1603f40ead9ec3c837a75",
+      "total": 45812704
+    },
+    {
+      "path": "cache/sub-03_ses-2.edf",
+      "url": "https://s3.amazonaws.com/openneuro.org/ds006465/sub-03/ses-2/eeg/sub-03_ses-2_task-imaginedspeech_eeg.edf",
+      "offset": 0,
+      "bytes": 1500000,
+      "sha256": "0130a7786bd9d9ec89ff44cdee1eb55e88c1f70ebd941af579a94161ba7f96eb",
+      "total": 40334704
+    },
+    {
+      "path": "cache/sub-03_ses-3.edf",
+      "url": "https://s3.amazonaws.com/openneuro.org/ds006465/sub-03/ses-3/eeg/sub-03_ses-3_task-imaginedspeech_eeg.edf",
+      "offset": 0,
+      "bytes": 1500000,
+      "sha256": "acecd09be70081fbb7f6e1719b420e5002730661b5133aafed0738c5be59ef7c",
+      "total": 45185704
+    },
+    {
+      "path": "cache/sub-03_ses-4.edf",
+      "url": "https://s3.amazonaws.com/openneuro.org/ds006465/sub-03/ses-4/eeg/sub-03_ses-4_task-imaginedspeech_eeg.edf",
+      "offset": 0,
+      "bytes": 1500000,
+      "sha256": "e1563d9f2337937c90856c937968ddf89d52a3af2f1740d0e87169e76aa93631",
+      "total": 52181704
+    },
+    {
+      "path": "cache/sub-04_ses-1.edf",
+      "url": "https://s3.amazonaws.com/openneuro.org/ds006465/sub-04/ses-1/eeg/sub-04_ses-1_task-imaginedspeech_eeg.edf",
+      "offset": 0,
+      "bytes": 1500000,
+      "sha256": "444b1454df5a1907a862cfeaf74b633f07c506b66fed855ff1667b853e963530",
+      "total": 52511704
+    },
+    {
+      "path": "cache/sub-04_ses-2.edf",
+      "url": "https://s3.amazonaws.com/openneuro.org/ds006465/sub-04/ses-2/eeg/sub-04_ses-2_task-imaginedspeech_eeg.edf",
+      "offset": 0,
+      "bytes": 1500000,
+      "sha256": "b1fde59f2831292ba08a964d700410fc12a472714bc81a3f7c0a4cfe07b861c7",
+      "total": 44360704
+    },
+    {
+      "path": "cache/sub-04_ses-3.edf",
+      "url": "https://s3.amazonaws.com/openneuro.org/ds006465/sub-04/ses-3/eeg/sub-04_ses-3_task-imaginedspeech_eeg.edf",
+      "offset": 0,
+      "bytes": 1500000,
+      "sha256": "6338546aacd3dea2b7424260f7a8de7895529ebcc52b39a0bba85b170992f4a2",
+      "total": 46142704
+    },
+    {
+      "path": "cache/sub-04_ses-4.edf",
+      "url": "https://s3.amazonaws.com/openneuro.org/ds006465/sub-04/ses-4/eeg/sub-04_ses-4_task-imaginedspeech_eeg.edf",
+      "offset": 0,
+      "bytes": 1500000,
+      "sha256": "d67420de44ddaa0aac8da45b738d481eaa2a42d1f9586b85c7b22cece48eafaf",
+      "total": 49541704
+    },
+    {
+      "path": "cache/sub-05_ses-1.edf",
+      "url": "https://s3.amazonaws.com/openneuro.org/ds006465/sub-05/ses-1/eeg/sub-05_ses-1_task-imaginedspeech_eeg.edf",
+      "offset": 0,
+      "bytes": 1500000,
+      "sha256": "c290ed87d21818a93a8cff368a1550ac040dc402bc5e5b813a9f7ade243a5f1f",
+      "total": 42941704
+    },
+    {
+      "path": "cache/sub-05_ses-2.edf",
+      "url": "https://s3.amazonaws.com/openneuro.org/ds006465/sub-05/ses-2/eeg/sub-05_ses-2_task-imaginedspeech_eeg.edf",
+      "offset": 0,
+      "bytes": 1500000,
+      "sha256": "d39f311beaf5410f8c32343b61fc073d4710fe453075d26b9f166eaccb316fa4",
+      "total": 44228704
+    },
+    {
+      "path": "cache/sub-05_ses-3.edf",
+      "url": "https://s3.amazonaws.com/openneuro.org/ds006465/sub-05/ses-3/eeg/sub-05_ses-3_task-imaginedspeech_eeg.edf",
+      "offset": 0,
+      "bytes": 1500000,
+      "sha256": "ebb67c7993f3efb7824a0632153467d87ac92488b9ac875f441dacdbddf11d73",
+      "total": 48221704
+    },
+    {
+      "path": "cache/sub-05_ses-4.edf",
+      "url": "https://s3.amazonaws.com/openneuro.org/ds006465/sub-05/ses-4/eeg/sub-05_ses-4_task-imaginedspeech_eeg.edf",
+      "offset": 0,
+      "bytes": 1500000,
+      "sha256": "017acf6813e3965d849d7e6c19b222ed4807a779b48d236da0237f7c5f1487df",
+      "total": 56999704
+    },
+    {
+      "path": "cache/sub-06_ses-1.edf",
+      "url": "https://s3.amazonaws.com/openneuro.org/ds006465/sub-06/ses-1/eeg/sub-06_ses-1_task-imaginedspeech_eeg.edf",
+      "offset": 0,
+      "bytes": 1500000,
+      "sha256": "ccab5b1a8667652d29943f65d0ebda0841ee164e3688b19636d059e9cdf47254",
+      "total": 43139704
+    },
+    {
+      "path": "cache/sub-06_ses-2.edf",
+      "url": "https://s3.amazonaws.com/openneuro.org/ds006465/sub-06/ses-2/eeg/sub-06_ses-2_task-imaginedspeech_eeg.edf",
+      "offset": 0,
+      "bytes": 1500000,
+      "sha256": "e34b32b6f1fbbb977ca0026559aaa442031ce2d3df69e865e6fd495248967b84",
+      "total": 41126704
+    },
+    {
+      "path": "cache/sub-06_ses-3.edf",
+      "url": "https://s3.amazonaws.com/openneuro.org/ds006465/sub-06/ses-3/eeg/sub-06_ses-3_task-imaginedspeech_eeg.edf",
+      "offset": 0,
+      "bytes": 1500000,
+      "sha256": "5808002a746fc7b06f01a3154bf3516c24b55a6dfa3f79bfc76c91eb16cfdc65",
+      "total": 41786704
+    },
+    {
+      "path": "cache/sub-06_ses-4.edf",
+      "url": "https://s3.amazonaws.com/openneuro.org/ds006465/sub-06/ses-4/eeg/sub-06_ses-4_task-imaginedspeech_eeg.edf",
+      "offset": 0,
+      "bytes": 1500000,
+      "sha256": "0cc19fe65544f71eeacba4b06ac221d1d8568bae777b78fb7a14489f4d4d3cbe",
+      "total": 41093704
+    },
+    {
+      "path": "cache/sub-07_ses-1.edf",
+      "url": "https://s3.amazonaws.com/openneuro.org/ds006465/sub-07/ses-1/eeg/sub-07_ses-1_task-imaginedspeech_eeg.edf",
+      "offset": 0,
+      "bytes": 1500000,
+      "sha256": "fdb369f04cccd31f7c35340289591e1ab66be4467480bf2fafc7c5a042533b7b",
+      "total": 46175704
+    },
+    {
+      "path": "cache/sub-07_ses-2.edf",
+      "url": "https://s3.amazonaws.com/openneuro.org/ds006465/sub-07/ses-2/eeg/sub-07_ses-2_task-imaginedspeech_eeg.edf",
+      "offset": 0,
+      "bytes": 1500000,
+      "sha256": "e34b32b6f1fbbb977ca0026559aaa442031ce2d3df69e865e6fd495248967b84",
+      "total": 41126704
+    },
+    {
+      "path": "cache/sub-07_ses-3.edf",
+      "url": "https://s3.amazonaws.com/openneuro.org/ds006465/sub-07/ses-3/eeg/sub-07_ses-3_task-imaginedspeech_eeg.edf",
+      "offset": 0,
+      "bytes": 1500000,
+      "sha256": "5808002a746fc7b06f01a3154bf3516c24b55a6dfa3f79bfc76c91eb16cfdc65",
+      "total": 41786704
+    },
+    {
+      "path": "cache/sub-07_ses-4.edf",
+      "url": "https://s3.amazonaws.com/openneuro.org/ds006465/sub-07/ses-4/eeg/sub-07_ses-4_task-imaginedspeech_eeg.edf",
+      "offset": 0,
+      "bytes": 1500000,
+      "sha256": "0cc19fe65544f71eeacba4b06ac221d1d8568bae777b78fb7a14489f4d4d3cbe",
+      "total": 41093704
+    },
+    {
+      "path": "cache/sub-08_ses-1.edf",
+      "url": "https://s3.amazonaws.com/openneuro.org/ds006465/sub-08/ses-1/eeg/sub-08_ses-1_task-imaginedspeech_eeg.edf",
+      "offset": 0,
+      "bytes": 1500000,
+      "sha256": "d2d2b4b7155849df2a068987ec455617947e3399d19134f1d146651c8a666f85",
+      "total": 39245704
+    },
+    {
+      "path": "cache/sub-08_ses-2.edf",
+      "url": "https://s3.amazonaws.com/openneuro.org/ds006465/sub-08/ses-2/eeg/sub-08_ses-2_task-imaginedspeech_eeg.edf",
+      "offset": 0,
+      "bytes": 1500000,
+      "sha256": "648c6e8e134c0b97c24279555ac307f4b198f3e25daff945ba88876f46d83979",
+      "total": 39212704
+    },
+    {
+      "path": "cache/sub-08_ses-3.edf",
+      "url": "https://s3.amazonaws.com/openneuro.org/ds006465/sub-08/ses-3/eeg/sub-08_ses-3_task-imaginedspeech_eeg.edf",
+      "offset": 0,
+      "bytes": 1500000,
+      "sha256": "e13bdd9a69ea7a9ec4ecd09d93a8642e59baeab2df6cd0add5f19160cdbf0c9d",
+      "total": 39245704
+    },
+    {
+      "path": "cache/sub-08_ses-4.edf",
+      "url": "https://s3.amazonaws.com/openneuro.org/ds006465/sub-08/ses-4/eeg/sub-08_ses-4_task-imaginedspeech_eeg.edf",
+      "offset": 0,
+      "bytes": 1500000,
+      "sha256": "9d0ea784dda7dd5ea89cc7f22cb815a348de406923fde7a5b24c073a5b6b191e",
+      "total": 41093704
+    },
+    {
+      "path": "cache/sub-09_ses-1.edf",
+      "url": "https://s3.amazonaws.com/openneuro.org/ds006465/sub-09/ses-1/eeg/sub-09_ses-1_task-imaginedspeech_eeg.edf",
+      "offset": 0,
+      "bytes": 1500000,
+      "sha256": "9078fcd0c71fc954c198e30497e662e02c5f3e3a784aa2d5e4a4f32d273bad6e",
+      "total": 42842704
+    },
+    {
+      "path": "cache/sub-09_ses-2.edf",
+      "url": "https://s3.amazonaws.com/openneuro.org/ds006465/sub-09/ses-2/eeg/sub-09_ses-2_task-imaginedspeech_eeg.edf",
+      "offset": 0,
+      "bytes": 1500000,
+      "sha256": "90c93721df985e9a8e37b85aa5eaa9d3687cddf75640fa61f3828323f748e8ae",
+      "total": 48617704
+    },
+    {
+      "path": "cache/sub-09_ses-3.edf",
+      "url": "https://s3.amazonaws.com/openneuro.org/ds006465/sub-09/ses-3/eeg/sub-09_ses-3_task-imaginedspeech_eeg.edf",
+      "offset": 0,
+      "bytes": 1500000,
+      "sha256": "7a5c04ea983fa38df29bbc95c2b8c98d97934411df574cd3971bdd9538a17e39",
+      "total": 40532704
+    },
+    {
+      "path": "cache/sub-09_ses-4.edf",
+      "url": "https://s3.amazonaws.com/openneuro.org/ds006465/sub-09/ses-4/eeg/sub-09_ses-4_task-imaginedspeech_eeg.edf",
+      "offset": 0,
+      "bytes": 1500000,
+      "sha256": "08ed1af649e195933fd6c0c50f015e4278f0e2ba026873952c569b92b5f2a841",
+      "total": 40004704
+    },
+    {
+      "path": "cache/sub-10_ses-1.edf",
+      "url": "https://s3.amazonaws.com/openneuro.org/ds006465/sub-10/ses-1/eeg/sub-10_ses-1_task-imaginedspeech_eeg.edf",
+      "offset": 0,
+      "bytes": 1500000,
+      "sha256": "cc8aa9d0741fe22b26de36892762f2d64aea87c32e8bcd46f23f2a17cc31b204",
+      "total": 53666704
+    },
+    {
+      "path": "cache/sub-10_ses-2.edf",
+      "url": "https://s3.amazonaws.com/openneuro.org/ds006465/sub-10/ses-2/eeg/sub-10_ses-2_task-imaginedspeech_eeg.edf",
+      "offset": 0,
+      "bytes": 1500000,
+      "sha256": "1b6331cf9fb64ac64109bf460b73959a1b3eaf50f2e14e542fae6fb0ef160ebb",
+      "total": 50894704
+    },
+    {
+      "path": "cache/sub-10_ses-3.edf",
+      "url": "https://s3.amazonaws.com/openneuro.org/ds006465/sub-10/ses-3/eeg/sub-10_ses-3_task-imaginedspeech_eeg.edf",
+      "offset": 0,
+      "bytes": 1500000,
+      "sha256": "9cd0a611062cbc6f6daf641489928fa6cb45621e71cf82c8081b9dd0a0bd596e",
+      "total": 45449704
+    },
+    {
+      "path": "cache/sub-10_ses-4.edf",
+      "url": "https://s3.amazonaws.com/openneuro.org/ds006465/sub-10/ses-4/eeg/sub-10_ses-4_task-imaginedspeech_eeg.edf",
+      "offset": 0,
+      "bytes": 1500000,
+      "sha256": "683458859481149409a4fe52fff578549bb9b245958c5fd407ef45f9e3be40ae",
+      "total": 43469704
+    },
+    {
+      "path": "cache/sub-11_ses-1.edf",
+      "url": "https://s3.amazonaws.com/openneuro.org/ds006465/sub-11/ses-1/eeg/sub-11_ses-1_task-imaginedspeech_eeg.edf",
+      "offset": 0,
+      "bytes": 1500000,
+      "sha256": "d9e558859bc912da23c14e85c505ba3255fbf7928783c6c818f28acddc184fd6",
+      "total": 40301704
+    },
+    {
+      "path": "cache/sub-11_ses-2.edf",
+      "url": "https://s3.amazonaws.com/openneuro.org/ds006465/sub-11/ses-2/eeg/sub-11_ses-2_task-imaginedspeech_eeg.edf",
+      "offset": 0,
+      "bytes": 1500000,
+      "sha256": "6e5c8bda5c377989b5a9305d5169f3727ba653bf56fb17948f9ca0474813e168",
+      "total": 42149704
+    },
+    {
+      "path": "cache/sub-11_ses-3.edf",
+      "url": "https://s3.amazonaws.com/openneuro.org/ds006465/sub-11/ses-3/eeg/sub-11_ses-3_task-imaginedspeech_eeg.edf",
+      "offset": 0,
+      "bytes": 1500000,
+      "sha256": "40da8be48dd471821e6ce3488b0410d4f957ab9fcc2a621294690337f2a71557",
+      "total": 44327704
+    },
+    {
+      "path": "cache/sub-11_ses-4.edf",
+      "url": "https://s3.amazonaws.com/openneuro.org/ds006465/sub-11/ses-4/eeg/sub-11_ses-4_task-imaginedspeech_eeg.edf",
+      "offset": 0,
+      "bytes": 1500000,
+      "sha256": "225b0468361c9ca4de419768d673588eb15c423a6f7907b876a49036d36d9a75",
+      "total": 42248704
+    },
+    {
+      "path": "cache/sub-12_ses-1.edf",
+      "url": "https://s3.amazonaws.com/openneuro.org/ds006465/sub-12/ses-1/eeg/sub-12_ses-1_task-imaginedspeech_eeg.edf",
+      "offset": 0,
+      "bytes": 1500000,
+      "sha256": "8b879c253ad96a0857018c855d8264d3e7574515dfc990f5120ad64b47875869",
+      "total": 43964704
+    },
+    {
+      "path": "cache/sub-12_ses-2.edf",
+      "url": "https://s3.amazonaws.com/openneuro.org/ds006465/sub-12/ses-2/eeg/sub-12_ses-2_task-imaginedspeech_eeg.edf",
+      "offset": 0,
+      "bytes": 1500000,
+      "sha256": "3b0bd3bd97ac9e742d15ecff78347f2f8e844626390ea29d61c57c60e1033934",
+      "total": 40103704
+    },
+    {
+      "path": "cache/sub-12_ses-3.edf",
+      "url": "https://s3.amazonaws.com/openneuro.org/ds006465/sub-12/ses-3/eeg/sub-12_ses-3_task-imaginedspeech_eeg.edf",
+      "offset": 0,
+      "bytes": 1500000,
+      "sha256": "632603c0dd607df38041a96204ca7f54b58054eb9ae2b61fb995bd1de598546f",
+      "total": 44525704
+    },
+    {
+      "path": "cache/sub-12_ses-4.edf",
+      "url": "https://s3.amazonaws.com/openneuro.org/ds006465/sub-12/ses-4/eeg/sub-12_ses-4_task-imaginedspeech_eeg.edf",
+      "offset": 0,
+      "bytes": 1500000,
+      "sha256": "7ae69ed9c67f050073fe339e9378e5cd4d06a8873fb25bd21775d64a8948ab46",
+      "total": 42545704
+    },
+    {
+      "path": "cache/sub-13_ses-1.edf",
+      "url": "https://s3.amazonaws.com/openneuro.org/ds006465/sub-13/ses-1/eeg/sub-13_ses-1_task-imaginedspeech_eeg.edf",
+      "offset": 0,
+      "bytes": 1500000,
+      "sha256": "6834b0f1d30093865fe116aa8555aba02722696b252d12acdbc3c557e27a6a76",
+      "total": 41060704
+    },
+    {
+      "path": "cache/sub-13_ses-2.edf",
+      "url": "https://s3.amazonaws.com/openneuro.org/ds006465/sub-13/ses-2/eeg/sub-13_ses-2_task-imaginedspeech_eeg.edf",
+      "offset": 0,
+      "bytes": 1500000,
+      "sha256": "eee735f34b813afd86aed173befe3d4572f7da68ca3c4c55dd4da70d4b20f241",
+      "total": 41456704
+    },
+    {
+      "path": "cache/sub-13_ses-3.edf",
+      "url": "https://s3.amazonaws.com/openneuro.org/ds006465/sub-13/ses-3/eeg/sub-13_ses-3_task-imaginedspeech_eeg.edf",
+      "offset": 0,
+      "bytes": 1500000,
+      "sha256": "a959fb39a904053861a93c65385556910f7c07fed687740b82e0b59d7489ba7e",
+      "total": 43436704
+    },
+    {
+      "path": "cache/sub-13_ses-4.edf",
+      "url": "https://s3.amazonaws.com/openneuro.org/ds006465/sub-13/ses-4/eeg/sub-13_ses-4_task-imaginedspeech_eeg.edf",
+      "offset": 0,
+      "bytes": 1500000,
+      "sha256": "c50359ad474a7d385fd998c02749b8da69eb94ecf52b613deec182102ee1de5c",
+      "total": 43568704
+    },
+    {
+      "path": "cache/sub-14_ses-1.edf",
+      "url": "https://s3.amazonaws.com/openneuro.org/ds006465/sub-14/ses-1/eeg/sub-14_ses-1_task-imaginedspeech_eeg.edf",
+      "offset": 0,
+      "bytes": 1500000,
+      "sha256": "725aa32a4df4014e7d8701d488f448f7b9021f3175b68f138a6bdc640d893e2b",
+      "total": 40763704
+    },
+    {
+      "path": "cache/sub-14_ses-2.edf",
+      "url": "https://s3.amazonaws.com/openneuro.org/ds006465/sub-14/ses-2/eeg/sub-14_ses-2_task-imaginedspeech_eeg.edf",
+      "offset": 0,
+      "bytes": 1500000,
+      "sha256": "be9f70287b206b90014382128a3e3dc9836d07a84d1956e466efc4d560e20c40",
+      "total": 40697704
+    },
+    {
+      "path": "cache/sub-14_ses-3.edf",
+      "url": "https://s3.amazonaws.com/openneuro.org/ds006465/sub-14/ses-3/eeg/sub-14_ses-3_task-imaginedspeech_eeg.edf",
+      "offset": 0,
+      "bytes": 1500000,
+      "sha256": "512ebf1bcfb856bffbadd8db9d537b8c856feaaef559ea8007877508e037a227",
+      "total": 41423704
+    },
+    {
+      "path": "cache/sub-14_ses-4.edf",
+      "url": "https://s3.amazonaws.com/openneuro.org/ds006465/sub-14/ses-4/eeg/sub-14_ses-4_task-imaginedspeech_eeg.edf",
+      "offset": 0,
+      "bytes": 1500000,
+      "sha256": "c5c41aca3a30793d127a81305ae5d6558da54d59be4bd99233517522097d5fa7",
+      "total": 41159704
+    },
+    {
+      "path": "cache/sub-15_ses-1.edf",
+      "url": "https://s3.amazonaws.com/openneuro.org/ds006465/sub-15/ses-1/eeg/sub-15_ses-1_task-imaginedspeech_eeg.edf",
+      "offset": 0,
+      "bytes": 1500000,
+      "sha256": "cc8aa9d0741fe22b26de36892762f2d64aea87c32e8bcd46f23f2a17cc31b204",
+      "total": 53666704
+    },
+    {
+      "path": "cache/sub-15_ses-2.edf",
+      "url": "https://s3.amazonaws.com/openneuro.org/ds006465/sub-15/ses-2/eeg/sub-15_ses-2_task-imaginedspeech_eeg.edf",
+      "offset": 0,
+      "bytes": 1500000,
+      "sha256": "1b6331cf9fb64ac64109bf460b73959a1b3eaf50f2e14e542fae6fb0ef160ebb",
+      "total": 50894704
+    },
+    {
+      "path": "cache/sub-15_ses-3.edf",
+      "url": "https://s3.amazonaws.com/openneuro.org/ds006465/sub-15/ses-3/eeg/sub-15_ses-3_task-imaginedspeech_eeg.edf",
+      "offset": 0,
+      "bytes": 1500000,
+      "sha256": "9cd0a611062cbc6f6daf641489928fa6cb45621e71cf82c8081b9dd0a0bd596e",
+      "total": 45449704
+    },
+    {
+      "path": "cache/sub-15_ses-4.edf",
+      "url": "https://s3.amazonaws.com/openneuro.org/ds006465/sub-15/ses-4/eeg/sub-15_ses-4_task-imaginedspeech_eeg.edf",
+      "offset": 0,
+      "bytes": 1500000,
+      "sha256": "683458859481149409a4fe52fff578549bb9b245958c5fd407ef45f9e3be40ae",
+      "total": 43469704
+    },
+    {
+      "path": "cache/sub-16_ses-1.edf",
+      "url": "https://s3.amazonaws.com/openneuro.org/ds006465/sub-16/ses-1/eeg/sub-16_ses-1_task-imaginedspeech_eeg.edf",
+      "offset": 0,
+      "bytes": 2300000,
+      "sha256": "2cce184795af3b1123ef1144bafbe1677246ea6494418978aa61756fa9a9dcf8",
+      "total": 344284816
+    },
+    {
+      "path": "cache/sub-16_ses-2.edf",
+      "url": "https://s3.amazonaws.com/openneuro.org/ds006465/sub-16/ses-2/eeg/sub-16_ses-2_task-imaginedspeech_eeg.edf",
+      "offset": 0,
+      "bytes": 1500000,
+      "sha256": "2f8197af11b354843bfc16f6c923e27254aeb22116a63f24f2af1c9e6e809bab",
+      "total": 339964816
+    },
+    {
+      "path": "cache/sub-16_ses-3.edf",
+      "url": "https://s3.amazonaws.com/openneuro.org/ds006465/sub-16/ses-3/eeg/sub-16_ses-3_task-imaginedspeech_eeg.edf",
+      "offset": 0,
+      "bytes": 1500000,
+      "sha256": "9ed4baf1289e71aea1d742e53ff0632879bd37fbb18c07ea6e244aaf48c82db5",
+      "total": 340234816
+    },
+    {
+      "path": "cache/sub-16_ses-4.edf",
+      "url": "https://s3.amazonaws.com/openneuro.org/ds006465/sub-16/ses-4/eeg/sub-16_ses-4_task-imaginedspeech_eeg.edf",
+      "offset": 0,
+      "bytes": 1500000,
+      "sha256": "f2beb5b5d3a0b0e2f8290aa221fcbcb7a2564d15852431ea811fc3acf8f51711",
+      "total": 328624816
+    },
+    {
+      "path": "cache/sub-17_ses-1.edf",
+      "url": "https://s3.amazonaws.com/openneuro.org/ds006465/sub-17/ses-1/eeg/sub-17_ses-1_task-imaginedspeech_eeg.edf",
+      "offset": 0,
+      "bytes": 2300000,
+      "sha256": "087c1a3b6c1d38a123d6bb1e5c1ec287f4c732b029dcea37b578965e05d2fec2",
+      "total": 315246768
+    },
+    {
+      "path": "cache/sub-17_ses-2.edf",
+      "url": "https://s3.amazonaws.com/openneuro.org/ds006465/sub-17/ses-2/eeg/sub-17_ses-2_task-imaginedspeech_eeg.edf",
+      "offset": 0,
+      "bytes": 1500000,
+      "sha256": "96f0fa528ecf8182983e77d0e43d4cd921a6d74ba7bfbca42fd18e8741155bcf",
+      "total": 314230768
+    },
+    {
+      "path": "cache/sub-17_ses-3.edf",
+      "url": "https://s3.amazonaws.com/openneuro.org/ds006465/sub-17/ses-3/eeg/sub-17_ses-3_task-imaginedspeech_eeg.edf",
+      "offset": 0,
+      "bytes": 1500000,
+      "sha256": "2ac6f9a587ab53bca251c4808b66b63ab6e266d99c6b2d72fe8f52561564a148",
+      "total": 310928768
+    },
+    {
+      "path": "cache/sub-17_ses-4.edf",
+      "url": "https://s3.amazonaws.com/openneuro.org/ds006465/sub-17/ses-4/eeg/sub-17_ses-4_task-imaginedspeech_eeg.edf",
+      "offset": 0,
+      "bytes": 1500000,
+      "sha256": "f8d92d555daff9e8b4090448980eed9552eb12135246c7ff57ee892f9d83a31e",
+      "total": 309150768
+    },
+    {
+      "path": "cache/sub-18_ses-1.edf",
+      "url": "https://s3.amazonaws.com/openneuro.org/ds006465/sub-18/ses-1/eeg/sub-18_ses-1_task-imaginedspeech_eeg.edf",
+      "offset": 0,
+      "bytes": 2300000,
+      "sha256": "7e7b5f92adf6e44d301e0bf50bb579fed829597c91ea33deb574b4c7a753448c",
+      "total": 308134768
+    },
+    {
+      "path": "cache/sub-18_ses-2.edf",
+      "url": "https://s3.amazonaws.com/openneuro.org/ds006465/sub-18/ses-2/eeg/sub-18_ses-2_task-imaginedspeech_eeg.edf",
+      "offset": 0,
+      "bytes": 1500000,
+      "sha256": "6152ef59a7fb474162fd158a6574e13dce2512c97d1c188b4d7dac20725c9ebc",
+      "total": 305848768
+    },
+    {
+      "path": "cache/sub-18_ses-3.edf",
+      "url": "https://s3.amazonaws.com/openneuro.org/ds006465/sub-18/ses-3/eeg/sub-18_ses-3_task-imaginedspeech_eeg.edf",
+      "offset": 0,
+      "bytes": 1500000,
+      "sha256": "b74f36dcea8e2d5ef5e49536a1a045c327bbca0cc038e7aaf2c97fb3f29bf9eb",
+      "total": 80550768
+    },
+    {
+      "path": "cache/sub-18_ses-4.edf",
+      "url": "https://s3.amazonaws.com/openneuro.org/ds006465/sub-18/ses-4/eeg/sub-18_ses-4_task-imaginedspeech_eeg.edf",
+      "offset": 0,
+      "bytes": 1500000,
+      "sha256": "528f6f10b279a114db2258eb6608164d45bc5fb4463e6da5984600e18e7f4e53",
+      "total": 239046768
+    },
+    {
+      "path": "cache/sub-19_ses-1.edf",
+      "url": "https://s3.amazonaws.com/openneuro.org/ds006465/sub-19/ses-1/eeg/sub-19_ses-1_task-imaginedspeech_eeg.edf",
+      "offset": 0,
+      "bytes": 2300000,
+      "sha256": "03ce84b37ee65ebebedc9999b20b246cea0a7e4041e5ddfcb94686c71844e32f",
+      "total": 316770768
+    },
+    {
+      "path": "cache/sub-19_ses-2.edf",
+      "url": "https://s3.amazonaws.com/openneuro.org/ds006465/sub-19/ses-2/eeg/sub-19_ses-2_task-imaginedspeech_eeg.edf",
+      "offset": 0,
+      "bytes": 1500000,
+      "sha256": "6355908d26db4aad8937184c58d30132d1e53e6d663322f501556407efda2492",
+      "total": 336328768
+    },
+    {
+      "path": "cache/sub-19_ses-3.edf",
+      "url": "https://s3.amazonaws.com/openneuro.org/ds006465/sub-19/ses-3/eeg/sub-19_ses-3_task-imaginedspeech_eeg.edf",
+      "offset": 0,
+      "bytes": 1500000,
+      "sha256": "b1ba14cc91ae3a9a69bebf17abcaa9b7b3ede285da7326b2af8bfc0243b6b0d6",
+      "total": 307118768
+    },
+    {
+      "path": "cache/sub-19_ses-4.edf",
+      "url": "https://s3.amazonaws.com/openneuro.org/ds006465/sub-19/ses-4/eeg/sub-19_ses-4_task-imaginedspeech_eeg.edf",
+      "offset": 0,
+      "bytes": 1500000,
+      "sha256": "38b9da2a3927baa55b67002213cfbf0e2e0a0a09d29167276b4cadf8a3f5fbae",
+      "total": 305340768
+    },
+    {
+      "path": "cache/sub-20_ses-1.edf",
+      "url": "https://s3.amazonaws.com/openneuro.org/ds006465/sub-20/ses-1/eeg/sub-20_ses-1_task-imaginedspeech_eeg.edf",
+      "offset": 0,
+      "bytes": 2300000,
+      "sha256": "83e0031f1ce6868ed8fba0290cc29101e8327f7b943db21e2ac5ff471c9f0333",
+      "total": 312198768
+    },
+    {
+      "path": "cache/sub-20_ses-2.edf",
+      "url": "https://s3.amazonaws.com/openneuro.org/ds006465/sub-20/ses-2/eeg/sub-20_ses-2_task-imaginedspeech_eeg.edf",
+      "offset": 0,
+      "bytes": 1500000,
+      "sha256": "b1bd9e73a553c2328f2d4d23e101bd95fa5f9cef5d6aeac3d8403834807f0629",
+      "total": 312706768
+    },
+    {
+      "path": "cache/sub-20_ses-3.edf",
+      "url": "https://s3.amazonaws.com/openneuro.org/ds006465/sub-20/ses-3/eeg/sub-20_ses-3_task-imaginedspeech_eeg.edf",
+      "offset": 0,
+      "bytes": 1500000,
+      "sha256": "a4e190791457d5078f49a930bd3067b9c41c862c6acaa36e42cfb4bb3a8e8446",
+      "total": 311944768
+    },
+    {
+      "path": "cache/sub-20_ses-4.edf",
+      "url": "https://s3.amazonaws.com/openneuro.org/ds006465/sub-20/ses-4/eeg/sub-20_ses-4_task-imaginedspeech_eeg.edf",
+      "offset": 0,
+      "bytes": 1500000,
+      "sha256": "c003aefb90bbcdd8d040a253c4e653277f9990f18f11cb49d361f0dac8052485",
+      "total": 312452768
+    },
+    {
+      "path": "cache/sub-01_ses-01_task-VCV_run-01_eeg.edf",
+      "url": "https://osf.io/download/nfpm2/",
+      "offset": 0,
+      "bytes": 1500000,
+      "sha256": "66ac5d0500f067c1591a4356d18798fdec37f0ae10b5a384fcce7088562c7ecd",
+      "total": 809154540
+    },
+    {
+      "path": "cache/sub-01_ses-01_task-VCV_run-01_eeg.annot",
+      "url": "https://osf.io/download/nfpm2/",
+      "offset": 12589220,
+      "bytes": 292,
+      "sha256": "85efc87dd0cb179154e5dafd70e6087894f407d792aa8317197f58dc7f8c5335",
+      "total": 809154540
+    },
+    {
+      "path": "cache/sub-01_ses-01_task-VCV_run-01_eeg.json",
+      "url": "https://osf.io/download/ba35t/",
+      "offset": null,
+      "bytes": 463,
+      "sha256": "2d721e9570f4953ee21d3032a71ce8b2d1fbb92afe12f7d36e36d1c9550a913f",
+      "total": null
+    },
+    {
+      "path": "cache/sub-01_ses-01_task-VCV_run-01_events.tsv",
+      "url": "https://osf.io/download/zhwj3/",
+      "offset": null,
+      "bytes": 653645,
+      "sha256": "91d2e856463254b424ea87cc7722780191bce514f85fbe87583aa04e416ab3aa",
+      "total": null
+    },
+    {
+      "path": "cache/sub-02_ses-01_task-VCV_run-01_eeg.edf",
+      "url": "https://osf.io/download/7dra4/",
+      "offset": 0,
+      "bytes": 1500000,
+      "sha256": "42ba5138931342c0fc9ddb5f2381945d630af2331f6ea9ee459e30f62537ad24",
+      "total": 829578832
+    },
+    {
+      "path": "cache/sub-02_ses-01_task-VCV_run-01_eeg.annot",
+      "url": "https://osf.io/download/7dra4/",
+      "offset": 14770640,
+      "bytes": 296,
+      "sha256": "c12b3d16246f2ff16d85e3a89e5da31259e13c1f11b5889fef0e545d27b74f4f",
+      "total": 829578832
+    },
+    {
+      "path": "cache/sub-02_ses-01_task-VCV_run-01_eeg.json",
+      "url": "https://osf.io/download/dvn4j/",
+      "offset": null,
+      "bytes": 465,
+      "sha256": "93a65bc0266df66292ec5386b3f11072305feb0c5e61d59de016a78838bc3c63",
+      "total": null
+    },
+    {
+      "path": "cache/sub-02_ses-01_task-VCV_run-01_events.tsv",
+      "url": "https://osf.io/download/jqkx5/",
+      "offset": null,
+      "bytes": 653673,
+      "sha256": "dbbf9f5f5a1bb8e42502e4f459e73e7e1a97c02e7928dfb8b5f0697963f08fab",
+      "total": null
+    },
+    {
+      "path": "cache/sub-03_ses-01_task-VCV_run-01_eeg.edf",
+      "url": "https://osf.io/download/8twxc/",
+      "offset": 0,
+      "bytes": 1500000,
+      "sha256": "a76db9cc20c9b60aec711a6f29f2ce317fc23e7807d737c95059c4304d6f7417",
+      "total": 786227040
+    },
+    {
+      "path": "cache/sub-03_ses-01_task-VCV_run-01_eeg.annot",
+      "url": "https://osf.io/download/8twxc/",
+      "offset": 12718100,
+      "bytes": 298,
+      "sha256": "085c5471109d2902ee1c63da86a9bc4421d2f61de0109dfe36792f40215f56a8",
+      "total": 786227040
+    },
+    {
+      "path": "cache/sub-03_ses-01_task-VCV_run-01_eeg.json",
+      "url": "https://osf.io/download/f4ysv/",
+      "offset": null,
+      "bytes": 465,
+      "sha256": "b44f03ba63a16a0b7fb5570ed9a5f4d47c7ca650d073c245c0e51ece53fbc5fd",
+      "total": null
+    },
+    {
+      "path": "cache/sub-03_ses-01_task-VCV_run-01_events.tsv",
+      "url": "https://osf.io/download/94uwr/",
+      "offset": null,
+      "bytes": 653473,
+      "sha256": "70ce4adba76dc1c9714d6e11d70e955f6ad840992e50ecb47eb3dca8f291d49a",
+      "total": null
+    },
+    {
+      "path": "cache/sub-04_ses-01_task-VCV_run-01_eeg.edf",
+      "url": "https://osf.io/download/9h56y/",
+      "offset": 0,
+      "bytes": 1500000,
+      "sha256": "05c690e1ae6f8131ea3b2f2f44fc25df5a4940d11b90b0934c41349f2f0c0cc8",
+      "total": 908252596
+    },
+    {
+      "path": "cache/sub-04_ses-01_task-VCV_run-01_eeg.annot",
+      "url": "https://osf.io/download/9h56y/",
+      "offset": 14642796,
+      "bytes": 300,
+      "sha256": "d4d8b6f68cdb96df9b6fd6edfeb37db273106b37065b5f699dd303d376dad3bb",
+      "total": 908252596
+    },
+    {
+      "path": "cache/sub-04_ses-01_task-VCV_run-01_eeg.json",
+      "url": "https://osf.io/download/j8wvu/",
+      "offset": null,
+      "bytes": 464,
+      "sha256": "69ef4d92c2f4ed98d0084f842f32ff36536bbc0c884df5db41e8a256fee985d8",
+      "total": null
+    },
+    {
+      "path": "cache/sub-04_ses-01_task-VCV_run-01_events.tsv",
+      "url": "https://osf.io/download/hsqnx/",
+      "offset": null,
+      "bytes": 654104,
+      "sha256": "dd1fbdfd505d7bdedf5b4524e1d99622bd086712cbb9acf8da830ff0e7e8201e",
+      "total": null
+    },
+    {
+      "path": "cache/sub-04_ses-02_task-VCV_run-01_eeg.edf",
+      "url": "https://osf.io/download/hp9d5/",
+      "offset": 0,
+      "bytes": 1500000,
+      "sha256": "63e1bc174063226cf4ba5e611e4b0268c175438037dfb382a0038f86d1a87ed0",
+      "total": 823831196
+    },
+    {
+      "path": "cache/sub-04_ses-02_task-VCV_run-01_eeg.annot",
+      "url": "https://osf.io/download/hp9d5/",
+      "offset": 3865596,
+      "bytes": 300,
+      "sha256": "0192680071fb9afbff10bdb673d787891f98614a5bcd30bc1ff7e32f0fdf705e",
+      "total": 823831196
+    },
+    {
+      "path": "cache/sub-04_ses-02_task-VCV_run-01_eeg.json",
+      "url": "https://osf.io/download/xvwne/",
+      "offset": null,
+      "bytes": 463,
+      "sha256": "f207c183ae299701f899b68ffef90dc2480e79e04046a01a30714566ddcc280f",
+      "total": null
+    },
+    {
+      "path": "cache/sub-04_ses-02_task-VCV_run-01_events.tsv",
+      "url": "https://osf.io/download/d5nh3/",
+      "offset": null,
+      "bytes": 633435,
+      "sha256": "c46b84a22e2ae056afdb0d5a1a5c21806ecdbd860bb9b6e9359213fb6266a53c",
+      "total": null
+    },
+    {
+      "path": "cache/sub-05_ses-01_task-VCV_run-01_eeg.edf",
+      "url": "https://osf.io/download/xhw37/",
+      "offset": 0,
+      "bytes": 1500000,
+      "sha256": "5469a409972018863ae9aaa0f24f628d4b27b58d191668e34aaaa632d1e890c9",
+      "total": 755318996
+    },
+    {
+      "path": "cache/sub-05_ses-01_task-VCV_run-01_eeg.annot",
+      "url": "https://osf.io/download/xhw37/",
+      "offset": 14386196,
+      "bytes": 300,
+      "sha256": "00d23630eed843f7eea20943c44d5fcb90ed692b95d46d49885db37436c6bdd9",
+      "total": 755318996
+    },
+    {
+      "path": "cache/sub-05_ses-01_task-VCV_run-01_eeg.json",
+      "url": "https://osf.io/download/ygpj2/",
+      "offset": null,
+      "bytes": 464,
+      "sha256": "74a99dd48b962639ea3dee5c339a0d7b4422f44cc1515475bfa2703f0898579f",
+      "total": null
+    },
+    {
+      "path": "cache/sub-05_ses-01_task-VCV_run-01_events.tsv",
+      "url": "https://osf.io/download/69401729cf86d906103d7af4/",
+      "offset": null,
+      "bytes": 652796,
+      "sha256": "5e2cd35a26d6e59057cfcdef37fef75e1913512c34660b272691d7a43dfab79b",
+      "total": null
+    },
+    {
+      "path": "cache/sub-05_ses-02_task-VCV_run-01_eeg.edf",
+      "url": "https://osf.io/download/xvpsg/",
+      "offset": 0,
+      "bytes": 1500000,
+      "sha256": "6da40926c2c35f27d240b2ffbf2afd82646f2eae5d5c77e70a81fe859376cd86",
+      "total": 735526398
+    },
+    {
+      "path": "cache/sub-05_ses-02_task-VCV_run-01_eeg.annot",
+      "url": "https://osf.io/download/xvpsg/",
+      "offset": 3223952,
+      "bytes": 294,
+      "sha256": "37be22efdd9bf3368bae15b4384ca8431e2a81ca446f9962221f488653b403bd",
+      "total": 735526398
+    },
+    {
+      "path": "cache/sub-05_ses-02_task-VCV_run-01_eeg.json",
+      "url": "https://osf.io/download/gwchk/",
+      "offset": null,
+      "bytes": 465,
+      "sha256": "b87cd772a93f226c1f27a0f801ba2031f29e0d26f89c8a650b429a6a32702ad5",
+      "total": null
+    },
+    {
+      "path": "cache/sub-05_ses-02_task-VCV_run-01_events.tsv",
+      "url": "https://osf.io/download/dyjes/",
+      "offset": null,
+      "bytes": 632465,
+      "sha256": "ae09704c04e0c8edd4359034f31344f7f6b674ad5f11e2d9b823dbece2870e93",
+      "total": null
+    },
+    {
+      "path": "cache/sub-06_ses-01_task-VCV_run-01_eeg.edf",
+      "url": "https://osf.io/download/e94ym/",
+      "offset": 0,
+      "bytes": 1500000,
+      "sha256": "4f15ea1c671be4b8bca79051e7e0f65d7b9178e450140a68a5504c548c0b90d4",
+      "total": 847310096
+    },
+    {
+      "path": "cache/sub-06_ses-01_task-VCV_run-01_eeg.annot",
+      "url": "https://osf.io/download/e94ym/",
+      "offset": 17978596,
+      "bytes": 300,
+      "sha256": "0c32775cab86a4824621b6cc3aa9b682a4ddb4247b8bdf8e12597a36f6dc7f80",
+      "total": 847310096
+    },
+    {
+      "path": "cache/sub-06_ses-01_task-VCV_run-01_eeg.json",
+      "url": "https://osf.io/download/9utc5/",
+      "offset": null,
+      "bytes": 465,
+      "sha256": "24f4e2c4ac337b4d264c7d8d24678516f4d92a2a01845ea77a44fbf8c678bb61",
+      "total": null
+    },
+    {
+      "path": "cache/sub-06_ses-01_task-VCV_run-01_events.tsv",
+      "url": "https://osf.io/download/vb726/",
+      "offset": null,
+      "bytes": 654170,
+      "sha256": "9b0ccfdcffe1eaf1b1eb52fd164cb50a2b95b60d2662d3563d0e61133f3909f0",
+      "total": null
+    },
+    {
+      "path": "cache/sub-06_ses-02_task-VCV_run-01_eeg.edf",
+      "url": "https://osf.io/download/694401aa0c594b09226a484e/",
+      "offset": 0,
+      "bytes": 1500000,
+      "sha256": "98d61a599e9ddba75d1f8b8d10ef69224f3688348b19756d18a81853a07eccf1",
+      "total": 773104488
+    },
+    {
+      "path": "cache/sub-06_ses-02_task-VCV_run-01_eeg.annot",
+      "url": "https://osf.io/download/694401aa0c594b09226a484e/",
+      "offset": 3480488,
+      "bytes": 292,
+      "sha256": "aa5d68ebba0c544722ee9d8e50096bd6b984326149d40155a43dd914b4070e7e",
+      "total": 773104488
+    },
+    {
+      "path": "cache/sub-06_ses-02_task-VCV_run-01_eeg.json",
+      "url": "https://osf.io/download/sbfkd/",
+      "offset": null,
+      "bytes": 465,
+      "sha256": "eb230322a778e5a7d1d9e84f09d64dd2c9abef71eccfb37062dc420f200a4b04",
+      "total": null
+    },
+    {
+      "path": "cache/sub-06_ses-02_task-VCV_run-01_events.tsv",
+      "url": "https://osf.io/download/4zrv9/",
+      "offset": null,
+      "bytes": 632798,
+      "sha256": "3e9286ea6c02885f25edd530b0ba8370a69974d568958098c4d58dacffb2c5fe",
+      "total": null
+    },
+    {
+      "path": "cache/sub-07_ses-01_task-VCV_run-01_eeg.edf",
+      "url": "https://osf.io/download/48vk9/",
+      "offset": 0,
+      "bytes": 1500000,
+      "sha256": "100010ad971647caf879355dd36e748463112f93c4279c7cf722619792a30067",
+      "total": 769816896
+    },
+    {
+      "path": "cache/sub-07_ses-01_task-VCV_run-01_eeg.annot",
+      "url": "https://osf.io/download/48vk9/",
+      "offset": 7201396,
+      "bytes": 300,
+      "sha256": "653bc335cc6e64558b02ad3f338119db08e6de5299b13c093165938f9dfbe6a0",
+      "total": 769816896
+    },
+    {
+      "path": "cache/sub-07_ses-01_task-VCV_run-01_eeg.json",
+      "url": "https://osf.io/download/7pknu/",
+      "offset": null,
+      "bytes": 465,
+      "sha256": "cd8426412323be88873fbac2fbaab1c0f2a942ace4e5abf9ca9210c9c533993d",
+      "total": null
+    },
+    {
+      "path": "cache/sub-07_ses-01_task-VCV_run-01_events.tsv",
+      "url": "https://osf.io/download/jysqh/",
+      "offset": null,
+      "bytes": 646594,
+      "sha256": "bb21067e602a2b167056811e3620a39869512660a0b21d1f199a847f2e62c4e2",
+      "total": null
+    },
+    {
+      "path": "cache/sub-08_ses-01_task-VCV_run-01_eeg.edf",
+      "url": "https://osf.io/download/mwb2f/",
+      "offset": 0,
+      "bytes": 1500000,
+      "sha256": "02746a2d5b02248c4fd58da6af3427172a9f93c4248718caf5514c26e583406d",
+      "total": 750315296
+    },
+    {
+      "path": "cache/sub-08_ses-01_task-VCV_run-01_eeg.annot",
+      "url": "https://osf.io/download/mwb2f/",
+      "offset": 17850296,
+      "bytes": 300,
+      "sha256": "31ee27c75e99fb47dd824323887325c2de98c719e21f26bc8086210a98a40fda",
+      "total": 750315296
+    },
+    {
+      "path": "cache/sub-08_ses-01_task-VCV_run-01_eeg.json",
+      "url": "https://osf.io/download/xtbjw/",
+      "offset": null,
+      "bytes": 465,
+      "sha256": "0b2784e7b8ac551a22be00acecec205a08f3d34c282565be2239c69e5dda487c",
+      "total": null
+    },
+    {
+      "path": "cache/sub-08_ses-01_task-VCV_run-01_events.tsv",
+      "url": "https://osf.io/download/jhsut/",
+      "offset": null,
+      "bytes": 653866,
+      "sha256": "25fed9ab07f53ce01ab172183ee41d0b07185eddbe4e9796f340d04e05258b64",
+      "total": null
+    },
+    {
+      "path": "cache/sub-09_ses-01_task-VCV_run-01_eeg.edf",
+      "url": "https://osf.io/download/wmcgh/",
+      "offset": 0,
+      "bytes": 1500000,
+      "sha256": "6af95176f45db13a8d768b75488112c018a2c925dfd8506be817733da305a9f1",
+      "total": 799069296
+    },
+    {
+      "path": "cache/sub-09_ses-01_task-VCV_run-01_eeg.annot",
+      "url": "https://osf.io/download/wmcgh/",
+      "offset": 17465396,
+      "bytes": 300,
+      "sha256": "7318ae9a7b4a2ff3c926b91e95756e3aed9bfa7db5c06a1ed98bb019ad340a62",
+      "total": 799069296
+    },
+    {
+      "path": "cache/sub-09_ses-01_task-VCV_run-01_eeg.json",
+      "url": "https://osf.io/download/7pz5r/",
+      "offset": null,
+      "bytes": 465,
+      "sha256": "45f7071450f88f03b3de336ab56c70548ef245c20059256d540e13bd618e1000",
+      "total": null
+    },
+    {
+      "path": "cache/sub-09_ses-01_task-VCV_run-01_events.tsv",
+      "url": "https://osf.io/download/bnmgt/",
+      "offset": null,
+      "bytes": 653754,
+      "sha256": "fb8218eb0d993e7a1f98360c9e3f3adcdea0c615c23f68ae2fdb77dbaba3a88e",
+      "total": null
+    },
+    {
+      "path": "cache/sub-09_ses-02_task-VCV_run-01_eeg.edf",
+      "url": "https://osf.io/download/kz2x3/",
+      "offset": 0,
+      "bytes": 1500000,
+      "sha256": "f52afdaaca9c0fc1f107f3cf630fdd02859e58a45df08997d6c21406ded7db96",
+      "total": 738511696
+    },
+    {
+      "path": "cache/sub-09_ses-02_task-VCV_run-01_eeg.annot",
+      "url": "https://osf.io/download/kz2x3/",
+      "offset": 9254196,
+      "bytes": 300,
+      "sha256": "f26e822f4351e09fb40db914694fadc9959ed022c40c70c30ee44c360ee5f0fb",
+      "total": 738511696
+    },
+    {
+      "path": "cache/sub-09_ses-02_task-VCV_run-01_eeg.json",
+      "url": "https://osf.io/download/69441468692ff31243d1860f/",
+      "offset": null,
+      "bytes": 465,
+      "sha256": "1e68e72399544317b8a87f930bdd847e76a2262433e6c7d335a113ddde91be0f",
+      "total": null
+    },
+    {
+      "path": "cache/sub-09_ses-02_task-VCV_run-01_events.tsv",
+      "url": "https://osf.io/download/69441465a5477512c1d18538/",
+      "offset": null,
+      "bytes": 633003,
+      "sha256": "aec85691ce05b8ae2ae2fc984b450ba6031e0cfa6f6871e997a6b2bda773a602",
+      "total": null
+    },
+    {
+      "path": "cache/sub-10_ses-01_task-VCV_run-01_eeg.edf",
+      "url": "https://osf.io/download/7teuw/",
+      "offset": 0,
+      "bytes": 1500000,
+      "sha256": "2b7db5a50b1d3f3154b8bcdd5b2febf036b10c6ff84bd687b67c1d328e866d12",
+      "total": 792886176
+    },
+    {
+      "path": "cache/sub-10_ses-01_task-VCV_run-01_eeg.annot",
+      "url": "https://osf.io/download/7teuw/",
+      "offset": 26317280,
+      "bytes": 296,
+      "sha256": "be52af609979caf67a35be50f8e68b38ba0a07765d9d4c19077c2a907cbf18ae",
+      "total": 792886176
+    },
+    {
+      "path": "cache/sub-10_ses-01_task-VCV_run-01_eeg.json",
+      "url": "https://osf.io/download/vjrmc/",
+      "offset": null,
+      "bytes": 465,
+      "sha256": "541c82e021ca01a692998268c3d2c8dfb46e156f47240c0d47f3da7e1f138936",
+      "total": null
+    },
+    {
+      "path": "cache/sub-10_ses-01_task-VCV_run-01_events.tsv",
+      "url": "https://osf.io/download/9tsyd/",
+      "offset": null,
+      "bytes": 654077,
+      "sha256": "abcd39213c8b5227cfcc3564a8579d79837c3437dd7a8903db6eb84d169961cc",
+      "total": null
+    },
+    {
+      "path": "cache/sub-11_ses-01_task-VCV_run-01_eeg.edf",
+      "url": "https://osf.io/download/m9tsr/",
+      "offset": 0,
+      "bytes": 1500000,
+      "sha256": "522cdeb2a28db09880c0904933d55053eb90e7867710c51bed9c3c0fa815bd0f",
+      "total": 776348094
+    },
+    {
+      "path": "cache/sub-11_ses-01_task-VCV_run-01_eeg.annot",
+      "url": "https://osf.io/download/m9tsr/",
+      "offset": 11563418,
+      "bytes": 298,
+      "sha256": "aa968e3988d8f7161c43cfa6a9a797fcb2357370437dfbe187c9254eec087cdb",
+      "total": 776348094
+    },
+    {
+      "path": "cache/sub-11_ses-01_task-VCV_run-01_eeg.json",
+      "url": "https://osf.io/download/254j3/",
+      "offset": null,
+      "bytes": 465,
+      "sha256": "319b8f3d7d54251e9418985205a25d649b4ea46af60b2e2a02d8b32d577368e6",
+      "total": null
+    },
+    {
+      "path": "cache/sub-11_ses-01_task-VCV_run-01_events.tsv",
+      "url": "https://osf.io/download/5ubxw/",
+      "offset": null,
+      "bytes": 653546,
+      "sha256": "9e3c841fd653ca63d8ce003c09c36f0c951a447505633bf930189a00ccb43ef1",
+      "total": null
+    },
+    {
+      "path": "cache/sub-12_ses-01_task-VCV_run-01_eeg.edf",
+      "url": "https://osf.io/download/2qn5r/",
+      "offset": 0,
+      "bytes": 1500000,
+      "sha256": "748fd2dfc71b6b0c064daace862ab11f1180ef12763bf1657350c2370683e88c",
+      "total": 896962196
+    },
+    {
+      "path": "cache/sub-12_ses-01_task-VCV_run-01_eeg.annot",
+      "url": "https://osf.io/download/2qn5r/",
+      "offset": 14257896,
+      "bytes": 300,
+      "sha256": "ac328ded1c26ff0ba6d54e4f37f263246dea856d6030efa47de7ae2ac535cbda",
+      "total": 896962196
+    },
+    {
+      "path": "cache/sub-12_ses-01_task-VCV_run-01_eeg.json",
+      "url": "https://osf.io/download/q72m8/",
+      "offset": null,
+      "bytes": 465,
+      "sha256": "8af023fc0796eb5a5a1c603352299438f51fea0e8a86ba98a5162c9b5f7bcbc9",
+      "total": null
+    },
+    {
+      "path": "cache/sub-12_ses-01_task-VCV_run-01_events.tsv",
+      "url": "https://osf.io/download/cyg76/",
+      "offset": null,
+      "bytes": 653751,
+      "sha256": "da2577a33a1a1f72594d9610cb09424a78818ede115ff0340c43abf2482ebe8c",
+      "total": null
+    },
+    {
+      "path": "cache/sub-12_ses-02_task-VCV_run-01_eeg.edf",
+      "url": "https://osf.io/download/chv46/",
+      "offset": 0,
+      "bytes": 1500000,
+      "sha256": "5466085cc1ba4d2b3fa571143a73e458d75398a81593f8a20d5c12d9ede8bd0c",
+      "total": 950048776
+    },
+    {
+      "path": "cache/sub-12_ses-02_task-VCV_run-01_eeg.annot",
+      "url": "https://osf.io/download/chv46/",
+      "offset": 5276736,
+      "bytes": 296,
+      "sha256": "d5c194f33889cc3fb3e2d6d75ce8ab9275b6497200eeb6ab5a5171afe555ed07",
+      "total": 950048776
+    },
+    {
+      "path": "cache/sub-12_ses-02_task-VCV_run-01_eeg.json",
+      "url": "https://osf.io/download/zcf87/",
+      "offset": null,
+      "bytes": 465,
+      "sha256": "69141d167ab48b774653409ef9a5fb487891dfd3d8cd700fc67e301f1aedcb0a",
+      "total": null
+    },
+    {
+      "path": "cache/sub-12_ses-02_task-VCV_run-01_events.tsv",
+      "url": "https://osf.io/download/tywbs/",
+      "offset": null,
+      "bytes": 633708,
+      "sha256": "786e46891f3f152e2643360686880ce210c55e9636a4f2ada802f0b5798d93cf",
+      "total": null
+    },
+    {
+      "path": "cache/sub-13_ses-01_task-VCV_run-01_eeg.edf",
+      "url": "https://osf.io/download/6rft9/",
+      "offset": 0,
+      "bytes": 1500000,
+      "sha256": "48c7570a15accc9d8997bef2a97d58d3f186191b7df6d629cb170177aea4d2fc",
+      "total": 924019092
+    },
+    {
+      "path": "cache/sub-13_ses-01_task-VCV_run-01_eeg.annot",
+      "url": "https://osf.io/download/6rft9/",
+      "offset": 22340450,
+      "bytes": 298,
+      "sha256": "851f3fcad6d568deb854cbdba003909932ef3e259e0791245fd494df2e5e0ff8",
+      "total": 924019092
+    },
+    {
+      "path": "cache/sub-13_ses-01_task-VCV_run-01_eeg.json",
+      "url": "https://osf.io/download/th8pb/",
+      "offset": null,
+      "bytes": 496,
+      "sha256": "5d2d661c3e87fa2dca3b68f2cd4cd3351731f4ff1a85a1913eca5e3e0007d81f",
+      "total": null
+    },
+    {
+      "path": "cache/sub-13_ses-01_task-VCV_run-01_events.tsv",
+      "url": "https://osf.io/download/wdq6g/",
+      "offset": null,
+      "bytes": 654183,
+      "sha256": "dd67f467d186466e8e6bea45cbb93ba94904352b72b413af8d8ec0969b170395",
+      "total": null
+    },
+    {
+      "path": "cache/sub-13_ses-02_task-VCV_run-01_eeg.edf",
+      "url": "https://osf.io/download/cp8n9/",
+      "offset": 0,
+      "bytes": 1500000,
+      "sha256": "99f88563cc814ad3d40bdc92abd60acb71239be6fa4799782ee811ab92d708ae",
+      "total": 886698196
+    },
+    {
+      "path": "cache/sub-13_ses-02_task-VCV_run-01_eeg.annot",
+      "url": "https://osf.io/download/cp8n9/",
+      "offset": 13103196,
+      "bytes": 300,
+      "sha256": "c90d73bca45bd75105c5444c6f13c49dc205631107747fa16cf22cb76a198cac",
+      "total": 886698196
+    },
+    {
+      "path": "cache/sub-13_ses-02_task-VCV_run-01_eeg.json",
+      "url": "https://osf.io/download/7tjwh/",
+      "offset": null,
+      "bytes": 465,
+      "sha256": "beb9be4550500c950a5d823b3b977a96e1b9a8fb2bfacb4b4e574476994f5e5d",
+      "total": null
+    },
+    {
+      "path": "cache/sub-13_ses-02_task-VCV_run-01_events.tsv",
+      "url": "https://osf.io/download/nt7ch/",
+      "offset": null,
+      "bytes": 633426,
+      "sha256": "af5344e1119746a2b8580b09cf38d923a03b81ae31ce74efc28c621b85f367b3",
+      "total": null
+    },
+    {
+      "path": "cache/sub-14_ses-01_task-VCV_run-01_eeg.edf",
+      "url": "https://osf.io/download/2sme3/",
+      "offset": 0,
+      "bytes": 1500000,
+      "sha256": "25c1ad1d59ed692065138fead3ab946400bdfd12eac451d2b7639f108a9fef00",
+      "total": 1055925896
+    },
+    {
+      "path": "cache/sub-14_ses-01_task-VCV_run-01_eeg.annot",
+      "url": "https://osf.io/download/2sme3/",
+      "offset": 69683496,
+      "bytes": 300,
+      "sha256": "c162c77c3cf628bdfaff1f43c4cd92ed2b49531349f4da759e8b367c89b0da81",
+      "total": 1055925896
+    },
+    {
+      "path": "cache/sub-14_ses-01_task-VCV_run-01_eeg.json",
+      "url": "https://osf.io/download/4b5ye/",
+      "offset": null,
+      "bytes": 465,
+      "sha256": "5039dff50f794309de9c0b010e3a5ea73aa4c71cc0038a8b64d82bce92a5ec9b",
+      "total": null
+    },
+    {
+      "path": "cache/sub-14_ses-01_task-VCV_run-01_events.tsv",
+      "url": "https://osf.io/download/h9erq/",
+      "offset": null,
+      "bytes": 655351,
+      "sha256": "39672a4db023b77abf5943d2e156982e755fd5b74a7165a77883ca400a915209",
+      "total": null
+    },
+    {
+      "path": "cache/sub-15_ses-01_task-VCV_run-01_eeg.edf",
+      "url": "https://osf.io/download/gd62k/",
+      "offset": 0,
+      "bytes": 1500000,
+      "sha256": "2e11379473ad625f3bbb1f59e7fe67cb0a6b6ccef5ba21f1ea9ac37b5cf847eb",
+      "total": 749650424
+    },
+    {
+      "path": "cache/sub-15_ses-01_task-VCV_run-01_eeg.annot",
+      "url": "https://osf.io/download/gd62k/",
+      "offset": 27728536,
+      "bytes": 296,
+      "sha256": "0749bf01e25df41af1e2e62f7fb608f2f6bc19972e01b78aacd653dc6fc2719a",
+      "total": 749650424
+    },
+    {
+      "path": "cache/sub-15_ses-01_task-VCV_run-01_eeg.json",
+      "url": "https://osf.io/download/wkfcz/",
+      "offset": null,
+      "bytes": 465,
+      "sha256": "cc8235aed0519db4244ae2fe2ded39618321337a2d6f5654dc725eeeab8f19aa",
+      "total": null
+    },
+    {
+      "path": "cache/sub-15_ses-01_task-VCV_run-01_events.tsv",
+      "url": "https://osf.io/download/7pfbk/",
+      "offset": null,
+      "bytes": 654148,
+      "sha256": "130068c908a6ff78e68ee585f4cdc093dd32a5e4a69c9e4c6c08abf23bfeba0d",
+      "total": null
+    },
+    {
+      "path": "cache/sub-15_ses-02_task-VCV_run-01_eeg.edf",
+      "url": "https://osf.io/download/57cwy/",
+      "offset": 0,
+      "bytes": 1500000,
+      "sha256": "6448edbfb0aee6a64ddae0b2351633aaa9b9007dfefdf878f887c72b6d705bfb",
+      "total": 209764506
+    },
+    {
+      "path": "cache/sub-15_ses-02_task-VCV_run-01_eeg.annot",
+      "url": "https://osf.io/download/57cwy/",
+      "offset": 273182,
+      "bytes": 286,
+      "sha256": "6963cded54e87b9c57d29e3d0d914d3c2c78a923f34fb5f0369d83ffb4bdef70",
+      "total": 209764506
+    },
+    {
+      "path": "cache/sub-15_ses-02_task-VCV_run-01_eeg.json",
+      "url": "https://osf.io/download/syeku/",
+      "offset": null,
+      "bytes": 465,
+      "sha256": "4ef4ad5f018d3a13710fb6fb75a75afafc9877864f7ce9d6dfd42fd45108bdbb",
+      "total": null
+    },
+    {
+      "path": "cache/sub-15_ses-02_task-VCV_run-01_events.tsv",
+      "url": "https://osf.io/download/ydbjv/",
+      "offset": null,
+      "bytes": 180704,
+      "sha256": "23f147f13b1bc7161db674b25f2e4df60e25895a037f62fee0f6e19a69f5d8ea",
+      "total": null
+    },
+    {
+      "path": "cache/MM05.bz2",
+      "url": "https://www.cs.toronto.edu/~complingweb/data/karaOne/MM05.tar.bz2",
+      "offset": 0,
+      "bytes": 4800000,
+      "sha256": "d6e2b2195d0fb76471764405318de8e77c6a7c906a1cab4abfa64d1e386086af",
+      "total": 2185187287
+    },
+    {
+      "path": "cache/tailMM05.bz2",
+      "url": "https://www.cs.toronto.edu/~complingweb/data/karaOne/MM05.tar.bz2",
+      "offset": 2180987287,
+      "bytes": 4200000,
+      "sha256": "49069eb0822a41fa0a4762abf5c33e2d8a97caf44b79672feb25796023d09cc4",
+      "total": 2185187287
+    },
+    {
+      "path": "cache/MM08.bz2",
+      "url": "https://www.cs.toronto.edu/~complingweb/data/karaOne/MM08.tar.bz2",
+      "offset": 0,
+      "bytes": 4800000,
+      "sha256": "0c098f7897e50783a9eaf939280f92b46f5aec6262f806c43d3c3e50c0a20a56",
+      "total": 2406099915
+    },
+    {
+      "path": "cache/tailMM08.bz2",
+      "url": "https://www.cs.toronto.edu/~complingweb/data/karaOne/MM08.tar.bz2",
+      "offset": 2401899915,
+      "bytes": 4200000,
+      "sha256": "cdd0f3172338ce4fbfc04d2785f92559f90bd0a3c1b85464b4e8d5b42385ba82",
+      "total": 2406099915
+    },
+    {
+      "path": "MM08/000000000",
+      "url": "https://www.cs.toronto.edu/~complingweb/data/karaOne/MM08.tar.bz2",
+      "offset": 0,
+      "bytes": 67108864,
+      "sha256": "9270460dd232e2de8c861055be01cdefff7f55f5217494a632ead7233c72e6d1",
+      "total": 2406099915
+    },
+    {
+      "path": "MM08/067108864",
+      "url": "https://www.cs.toronto.edu/~complingweb/data/karaOne/MM08.tar.bz2",
+      "offset": 67108864,
+      "bytes": 67108864,
+      "sha256": "87d9382285cab498b4657d474c8cbfe34fc72870ae3945da672e6f706a35f264",
+      "total": 2406099915
+    },
+    {
+      "path": "MM08/134217728",
+      "url": "https://www.cs.toronto.edu/~complingweb/data/karaOne/MM08.tar.bz2",
+      "offset": 134217728,
+      "bytes": 67108864,
+      "sha256": "cdc52e19a874c6e187175d551db4a88441a23456f5ac2e31a1b0862d0b029b66",
+      "total": 2406099915
+    },
+    {
+      "path": "MM08/201326592",
+      "url": "https://www.cs.toronto.edu/~complingweb/data/karaOne/MM08.tar.bz2",
+      "offset": 201326592,
+      "bytes": 67108864,
+      "sha256": "2e3799e88e6d7d090b63488457d2902cae9e0a5c2ad18834edb83749b42382c9",
+      "total": 2406099915
+    },
+    {
+      "path": "MM08/268435456",
+      "url": "https://www.cs.toronto.edu/~complingweb/data/karaOne/MM08.tar.bz2",
+      "offset": 268435456,
+      "bytes": 67108864,
+      "sha256": "e60e4b445e73c1481e7d59f68431529a547a92b105253a09d03534e74e2bab68",
+      "total": 2406099915
+    },
+    {
+      "path": "MM08/335544320",
+      "url": "https://www.cs.toronto.edu/~complingweb/data/karaOne/MM08.tar.bz2",
+      "offset": 335544320,
+      "bytes": 67108864,
+      "sha256": "2ab5dca22840d3ed1a4e28dd9cfd99cf1b6c4b3c4e5c51e5c539f8eb81dcabc7",
+      "total": 2406099915
+    },
+    {
+      "path": "MM08/402653184",
+      "url": "https://www.cs.toronto.edu/~complingweb/data/karaOne/MM08.tar.bz2",
+      "offset": 402653184,
+      "bytes": 67108864,
+      "sha256": "fcfc1944eabdc8dbd4e25c43e3c7c5ff68784cb08aac800ecd752e6c793c9567",
+      "total": 2406099915
+    },
+    {
+      "path": "MM08/469762048",
+      "url": "https://www.cs.toronto.edu/~complingweb/data/karaOne/MM08.tar.bz2",
+      "offset": 469762048,
+      "bytes": 67108864,
+      "sha256": "48292d07be10d8e7ccf40de8df9e1b28533985e1154f4b009f667d54d1f1945c",
+      "total": 2406099915
+    },
+    {
+      "path": "MM08/536870912",
+      "url": "https://www.cs.toronto.edu/~complingweb/data/karaOne/MM08.tar.bz2",
+      "offset": 536870912,
+      "bytes": 67108864,
+      "sha256": "7d076df36633cfcc37934bd8b2db6bd2ddf15f24acec31a102f1bbfd2b39695b",
+      "total": 2406099915
+    },
+    {
+      "path": "MM08/603979776",
+      "url": "https://www.cs.toronto.edu/~complingweb/data/karaOne/MM08.tar.bz2",
+      "offset": 603979776,
+      "bytes": 67108864,
+      "sha256": "61f78e36082eed689a22b3ce6dff0f5ae4f01d01fcb98cb32c6932a411acffb8",
+      "total": 2406099915
+    },
+    {
+      "path": "MM08/671088640",
+      "url": "https://www.cs.toronto.edu/~complingweb/data/karaOne/MM08.tar.bz2",
+      "offset": 671088640,
+      "bytes": 67108864,
+      "sha256": "8426f5093fddc80ccb84749fa1c97c632c3d57b8426e3d096dfe849995f24626",
+      "total": 2406099915
+    },
+    {
+      "path": "MM08/738197504",
+      "url": "https://www.cs.toronto.edu/~complingweb/data/karaOne/MM08.tar.bz2",
+      "offset": 738197504,
+      "bytes": 67108864,
+      "sha256": "0296596eb9087202051ab05382a7faa152d62f01615bf3c157a6efe466a0bf36",
+      "total": 2406099915
+    },
+    {
+      "path": "MM08/805306368",
+      "url": "https://www.cs.toronto.edu/~complingweb/data/karaOne/MM08.tar.bz2",
+      "offset": 805306368,
+      "bytes": 67108864,
+      "sha256": "e9c59f3d9db1637783cf176e8e5371a0088b417627b4396c86721f01003b6e67",
+      "total": 2406099915
+    },
+    {
+      "path": "MM08/872415232",
+      "url": "https://www.cs.toronto.edu/~complingweb/data/karaOne/MM08.tar.bz2",
+      "offset": 872415232,
+      "bytes": 67108864,
+      "sha256": "bcf5a0a7894339e017941fbe38eaa8870c983ae1baa8534a51d781772c436ea5",
+      "total": 2406099915
+    },
+    {
+      "path": "MM08/939524096",
+      "url": "https://www.cs.toronto.edu/~complingweb/data/karaOne/MM08.tar.bz2",
+      "offset": 939524096,
+      "bytes": 67108864,
+      "sha256": "a0f6f11d441196abd907db4c26bd1410ef73f04429b2d242cc0ad16cd29e6c2d",
+      "total": 2406099915
+    },
+    {
+      "path": "MM08/1006632960",
+      "url": "https://www.cs.toronto.edu/~complingweb/data/karaOne/MM08.tar.bz2",
+      "offset": 1006632960,
+      "bytes": 67108864,
+      "sha256": "ab1b6aebf45df12070acd2ba1c350e0a15502d954a7bd2147a7a783bc56e8ae9",
+      "total": 2406099915
+    },
+    {
+      "path": "MM08/1073741824",
+      "url": "https://www.cs.toronto.edu/~complingweb/data/karaOne/MM08.tar.bz2",
+      "offset": 1073741824,
+      "bytes": 67108864,
+      "sha256": "519e3082bcbf575c487fbcce765ae22b0b115fcbed0bf911997db09420a414f4",
+      "total": 2406099915
+    },
+    {
+      "path": "MM08/1140850688",
+      "url": "https://www.cs.toronto.edu/~complingweb/data/karaOne/MM08.tar.bz2",
+      "offset": 1140850688,
+      "bytes": 67108864,
+      "sha256": "c97240542aea432069510e31a6e0b6b51ffcdff40422786d47d91d1ddc305553",
+      "total": 2406099915
+    },
+    {
+      "path": "MM08/1207959552",
+      "url": "https://www.cs.toronto.edu/~complingweb/data/karaOne/MM08.tar.bz2",
+      "offset": 1207959552,
+      "bytes": 67108864,
+      "sha256": "28069fc443ca0850d40861c40b8d0f4b87bc71cd1ec54f674857d49ba98d6795",
+      "total": 2406099915
+    },
+    {
+      "path": "MM08/1275068416",
+      "url": "https://www.cs.toronto.edu/~complingweb/data/karaOne/MM08.tar.bz2",
+      "offset": 1275068416,
+      "bytes": 67108864,
+      "sha256": "ad26af8f247d0fd5af16a1b636fc9d4a75ca624df52fc09560e90ef50769f1a6",
+      "total": 2406099915
+    },
+    {
+      "path": "MM08/1342177280",
+      "url": "https://www.cs.toronto.edu/~complingweb/data/karaOne/MM08.tar.bz2",
+      "offset": 1342177280,
+      "bytes": 67108864,
+      "sha256": "5057e197337e410d09956bd97dcd1f0e313de2e7de753c9ad735192b3b113ce0",
+      "total": 2406099915
+    },
+    {
+      "path": "MM08/1409286144",
+      "url": "https://www.cs.toronto.edu/~complingweb/data/karaOne/MM08.tar.bz2",
+      "offset": 1409286144,
+      "bytes": 67108864,
+      "sha256": "4a71c5189aac2ad50ede10e4491a6727c490594fc01c77588019d719ab4b7c75",
+      "total": 2406099915
+    },
+    {
+      "path": "MM08/1476395008",
+      "url": "https://www.cs.toronto.edu/~complingweb/data/karaOne/MM08.tar.bz2",
+      "offset": 1476395008,
+      "bytes": 67108864,
+      "sha256": "17002369846c430c82a7fd297e4c893c36b676d9dccd52cc1db7f52610ff2588",
+      "total": 2406099915
+    },
+    {
+      "path": "MM08/1543503872",
+      "url": "https://www.cs.toronto.edu/~complingweb/data/karaOne/MM08.tar.bz2",
+      "offset": 1543503872,
+      "bytes": 67108864,
+      "sha256": "38aa369d976dece2474449a2980f28ce2c7b1dcf35cea5ecbcb07384f45f0abd",
+      "total": 2406099915
+    },
+    {
+      "path": "MM08/1610612736",
+      "url": "https://www.cs.toronto.edu/~complingweb/data/karaOne/MM08.tar.bz2",
+      "offset": 1610612736,
+      "bytes": 67108864,
+      "sha256": "67df809717fbe207c80a09c369297df308268cc2a902fe16362ee1a39ae43815",
+      "total": 2406099915
+    },
+    {
+      "path": "MM08/1677721600",
+      "url": "https://www.cs.toronto.edu/~complingweb/data/karaOne/MM08.tar.bz2",
+      "offset": 1677721600,
+      "bytes": 67108864,
+      "sha256": "c5c5b81860a4ee62fc39ac631f9209d38171d0bfb471eecdbad296529f70ac15",
+      "total": 2406099915
+    },
+    {
+      "path": "MM08/1744830464",
+      "url": "https://www.cs.toronto.edu/~complingweb/data/karaOne/MM08.tar.bz2",
+      "offset": 1744830464,
+      "bytes": 67108864,
+      "sha256": "9249d7807f9eee9542545fa3b9d3575fbc204984e266442b9bf5f14fc967c88c",
+      "total": 2406099915
+    },
+    {
+      "path": "MM08/1811939328",
+      "url": "https://www.cs.toronto.edu/~complingweb/data/karaOne/MM08.tar.bz2",
+      "offset": 1811939328,
+      "bytes": 67108864,
+      "sha256": "33acb8e46d89d5af3e95fa730ab783a40e3425640b7cadbe0d5ae7726e6dd970",
+      "total": 2406099915
+    },
+    {
+      "path": "MM08/1879048192",
+      "url": "https://www.cs.toronto.edu/~complingweb/data/karaOne/MM08.tar.bz2",
+      "offset": 1879048192,
+      "bytes": 67108864,
+      "sha256": "584fdf094fe63ee870939221afb7db315e1a2f748c4604bb4b5b04e2a84ba07b",
+      "total": 2406099915
+    },
+    {
+      "path": "MM08/1946157056",
+      "url": "https://www.cs.toronto.edu/~complingweb/data/karaOne/MM08.tar.bz2",
+      "offset": 1946157056,
+      "bytes": 67108864,
+      "sha256": "dfa4bb59aad088ea273f62b61f950880f64ef32361892bb87de6a89418bbaff7",
+      "total": 2406099915
+    },
+    {
+      "path": "MM08/2013265920",
+      "url": "https://www.cs.toronto.edu/~complingweb/data/karaOne/MM08.tar.bz2",
+      "offset": 2013265920,
+      "bytes": 67108864,
+      "sha256": "8bbd1e3f9d4b38fb470e7439c7802da62085e8926b110a4792eb9401a9900861",
+      "total": 2406099915
+    },
+    {
+      "path": "MM08/2080374784",
+      "url": "https://www.cs.toronto.edu/~complingweb/data/karaOne/MM08.tar.bz2",
+      "offset": 2080374784,
+      "bytes": 67108864,
+      "sha256": "08017a8364c69f2ff44bab5b15fb2941b2b6bf18909b0313e497a0a25d6f3306",
+      "total": 2406099915
+    },
+    {
+      "path": "MM08/2147483648",
+      "url": "https://www.cs.toronto.edu/~complingweb/data/karaOne/MM08.tar.bz2",
+      "offset": 2147483648,
+      "bytes": 67108864,
+      "sha256": "5826b814ee0ccb0b2840e066b69739e3aada835fe1212e8415c694059ab4ea34",
+      "total": 2406099915
+    },
+    {
+      "path": "MM08/2214592512",
+      "url": "https://www.cs.toronto.edu/~complingweb/data/karaOne/MM08.tar.bz2",
+      "offset": 2214592512,
+      "bytes": 67108864,
+      "sha256": "1a6e9196ac0723f3a719f742523f7cae18021848941158313683964729752367",
+      "total": 2406099915
+    },
+    {
+      "path": "MM08/2281701376",
+      "url": "https://www.cs.toronto.edu/~complingweb/data/karaOne/MM08.tar.bz2",
+      "offset": 2281701376,
+      "bytes": 67108864,
+      "sha256": "0a43899a52c1fb06675151b7e0747a9397f6cd47ae2794b3bd324130e6e8e8ac",
+      "total": 2406099915
+    },
+    {
+      "path": "MM08/2348810240",
+      "url": "https://www.cs.toronto.edu/~complingweb/data/karaOne/MM08.tar.bz2",
+      "offset": 2348810240,
+      "bytes": 57289675,
+      "sha256": "466ed861ad326045dbd372cd88b560de4f143972f588ebf86fa183a5b0dca321",
+      "total": 2406099915
+    },
+    {
+      "path": "cache/MM09.bz2",
+      "url": "https://www.cs.toronto.edu/~complingweb/data/karaOne/MM09.tar.bz2",
+      "offset": 0,
+      "bytes": 4800000,
+      "sha256": "223f75c330537fe1ebcdaf5500e434bd94ec05acf4939cc30666306544036634",
+      "total": 1680491378
+    },
+    {
+      "path": "cache/tailMM09.bz2",
+      "url": "https://www.cs.toronto.edu/~complingweb/data/karaOne/MM09.tar.bz2",
+      "offset": 1676291378,
+      "bytes": 4200000,
+      "sha256": "5c06f5602c13c6e39878fa7f4e1d6d9260c0ad14fb36c8250129e325c5146081",
+      "total": 1680491378
+    },
+    {
+      "path": "cache/MM10.bz2",
+      "url": "https://www.cs.toronto.edu/~complingweb/data/karaOne/MM10.tar.bz2",
+      "offset": 0,
+      "bytes": 4800000,
+      "sha256": "63d5be32e7897b2fc082bd10ecf11dee4f37b3f6c601cd97e24e5ea73f933c67",
+      "total": 1795507310
+    },
+    {
+      "path": "cache/tailMM10.bz2",
+      "url": "https://www.cs.toronto.edu/~complingweb/data/karaOne/MM10.tar.bz2",
+      "offset": 1791307310,
+      "bytes": 4200000,
+      "sha256": "e3aec1afe834a0a2795ae4e0ff5e210681bd46a27f37007890a0ba73b4a7dbe3",
+      "total": 1795507310
+    },
+    {
+      "path": "cache/MM11.bz2",
+      "url": "https://www.cs.toronto.edu/~complingweb/data/karaOne/MM11.tar.bz2",
+      "offset": 0,
+      "bytes": 4800000,
+      "sha256": "cfbe31c0c31960b07510e8a29aed75f9cde0765a0b30d7123c6b05467a2ff8c8",
+      "total": 1965955198
+    },
+    {
+      "path": "cache/tailMM11.bz2",
+      "url": "https://www.cs.toronto.edu/~complingweb/data/karaOne/MM11.tar.bz2",
+      "offset": 1961755198,
+      "bytes": 4200000,
+      "sha256": "a93d65b5a18e2932445a6e8a520016aefc8abd24c6394a5b0555ac48bbc29cf3",
+      "total": 1965955198
+    },
+    {
+      "path": "cache/MM12.bz2",
+      "url": "https://www.cs.toronto.edu/~complingweb/data/karaOne/MM12.tar.bz2",
+      "offset": 0,
+      "bytes": 4800000,
+      "sha256": "947d6110f27680501b057b89e7a2ffede3fb644d7e535642322e3a85016e3fab",
+      "total": 2267226428
+    },
+    {
+      "path": "cache/tailMM12.bz2",
+      "url": "https://www.cs.toronto.edu/~complingweb/data/karaOne/MM12.tar.bz2",
+      "offset": 2263026428,
+      "bytes": 4200000,
+      "sha256": "6bbb3d2e031f4bd93b4ccd8d96322e6a2b21ce98027a4c1cd0f0eb7e59e46c37",
+      "total": 2267226428
+    },
+    {
+      "path": "cache/MM14.bz2",
+      "url": "https://www.cs.toronto.edu/~complingweb/data/karaOne/MM14.tar.bz2",
+      "offset": 0,
+      "bytes": 4800000,
+      "sha256": "784fcf320e964a6981da9b4a3b60148117401fd74a3b8159a1c04241160fafb9",
+      "total": 2235746733
+    },
+    {
+      "path": "cache/tailMM14.bz2",
+      "url": "https://www.cs.toronto.edu/~complingweb/data/karaOne/MM14.tar.bz2",
+      "offset": 2231546733,
+      "bytes": 4200000,
+      "sha256": "62901fd03aaffe290ee3e9456421d6ab2f31a0659342b478020ea13ca8a1741c",
+      "total": 2235746733
+    },
+    {
+      "path": "cache/MM15.bz2",
+      "url": "https://www.cs.toronto.edu/~complingweb/data/karaOne/MM15.tar.bz2",
+      "offset": 0,
+      "bytes": 4800000,
+      "sha256": "d27eb7415bd4608feb1347dd809a75b375b286a9d40198d4d2191d91681471d6",
+      "total": 1267824862
+    },
+    {
+      "path": "cache/tailMM15.bz2",
+      "url": "https://www.cs.toronto.edu/~complingweb/data/karaOne/MM15.tar.bz2",
+      "offset": 1263624862,
+      "bytes": 4200000,
+      "sha256": "3ec2c53548fe7adcda37d4b32c22f97d1cb281ef9b36467f7a6b340b2150d5ce",
+      "total": 1267824862
+    },
+    {
+      "path": "cache/MM16.bz2",
+      "url": "https://www.cs.toronto.edu/~complingweb/data/karaOne/MM16.tar.bz2",
+      "offset": 0,
+      "bytes": 4800000,
+      "sha256": "67ffb9bed4f10b388b0b3b5661d05bb55e650d78afef3ee37767edec7fb2d5cb",
+      "total": 1294645285
+    },
+    {
+      "path": "cache/tailMM16.bz2",
+      "url": "https://www.cs.toronto.edu/~complingweb/data/karaOne/MM16.tar.bz2",
+      "offset": 1290445285,
+      "bytes": 4200000,
+      "sha256": "ba22a5e1cbb9bbd5d4ed7e2c969159673996a8dbe275f093f84db7d607a7aedd",
+      "total": 1294645285
+    },
+    {
+      "path": "cache/MM18.bz2",
+      "url": "https://www.cs.toronto.edu/~complingweb/data/karaOne/MM18.tar.bz2",
+      "offset": 0,
+      "bytes": 4800000,
+      "sha256": "0ec7bd33ca802298f87e6c11f3ca02cc5521e3a752406809edf7999b8e65fbf1",
+      "total": 1312049275
+    },
+    {
+      "path": "cache/tailMM18.bz2",
+      "url": "https://www.cs.toronto.edu/~complingweb/data/karaOne/MM18.tar.bz2",
+      "offset": 1307849275,
+      "bytes": 4200000,
+      "sha256": "01f70d1a91140e185eab0d55578974aa7cfc501576b2679a6ce7da5d5b798f00",
+      "total": 1312049275
+    },
+    {
+      "path": "cache/MM19.bz2",
+      "url": "https://www.cs.toronto.edu/~complingweb/data/karaOne/MM19.tar.bz2",
+      "offset": 0,
+      "bytes": 4800000,
+      "sha256": "69e1a0cdce9391fcdb86b3f02ef79ca192b98997a0e288dc950c7ad7b7fb6cd3",
+      "total": 1441329114
+    },
+    {
+      "path": "cache/tailMM19.bz2",
+      "url": "https://www.cs.toronto.edu/~complingweb/data/karaOne/MM19.tar.bz2",
+      "offset": 1437129114,
+      "bytes": 4200000,
+      "sha256": "8ddcc32020be4bb694d37545c24e1fae873c85683c8790cd6a6cbdf90312a7d6",
+      "total": 1441329114
+    },
+    {
+      "path": "cache/MM20.bz2",
+      "url": "https://www.cs.toronto.edu/~complingweb/data/karaOne/MM20.tar.bz2",
+      "offset": 0,
+      "bytes": 4800000,
+      "sha256": "cd71b12dc07c8eefd17b765483e63e198a0a16153d4f48a51b7a89167f226270",
+      "total": 1353503916
+    },
+    {
+      "path": "cache/tailMM20.bz2",
+      "url": "https://www.cs.toronto.edu/~complingweb/data/karaOne/MM20.tar.bz2",
+      "offset": 1349303916,
+      "bytes": 4200000,
+      "sha256": "2a34731fdcc0828e8ee01f86afcbb9d6ad2c09852c3af31b627fb5502d613d93",
+      "total": 1353503916
+    },
+    {
+      "path": "cache/MM21.bz2",
+      "url": "https://www.cs.toronto.edu/~complingweb/data/karaOne/MM21.tar.bz2",
+      "offset": 0,
+      "bytes": 4800000,
+      "sha256": "e907744c65d89c2f160eacfd0a83c4f1b0ae3dfb0ea132b94b67c52e4529e1ad",
+      "total": 1269040318
+    },
+    {
+      "path": "cache/tailMM21.bz2",
+      "url": "https://www.cs.toronto.edu/~complingweb/data/karaOne/MM21.tar.bz2",
+      "offset": 1264840318,
+      "bytes": 4200000,
+      "sha256": "a6f92a211f29f0276e82899726999ddd1555e7acf8568696033128de125388dc",
+      "total": 1269040318
+    },
+    {
+      "path": "cache/P02.bz2",
+      "url": "https://www.cs.toronto.edu/~complingweb/data/karaOne/P02.tar.bz2",
+      "offset": 0,
+      "bytes": 4800000,
+      "sha256": "563958f1c3b15b6e3e0bbf2fa393b85679075130c75ef11c81dbe4a8ceb75fd2",
+      "total": 2349558720
+    },
+    {
+      "path": "cache/tailP02.bz2",
+      "url": "https://www.cs.toronto.edu/~complingweb/data/karaOne/P02.tar.bz2",
+      "offset": 2345358720,
+      "bytes": 4200000,
+      "sha256": "dbc254688a51b4e3f7d6e2891b43b7541b6027402cded6419c019f8e67b7503b",
+      "total": 2349558720
+    },
+    {
+      "path": "MM15/000000000",
+      "url": "https://www.cs.toronto.edu/~complingweb/data/karaOne/MM15.tar.bz2",
+      "offset": 0,
+      "bytes": 67108864,
+      "sha256": "274719aa75aab568e76a477cf5dc1cc9e115e89708c93002eca0c1429d0c018b",
+      "total": 1267824862
+    },
+    {
+      "path": "MM15/067108864",
+      "url": "https://www.cs.toronto.edu/~complingweb/data/karaOne/MM15.tar.bz2",
+      "offset": 67108864,
+      "bytes": 67108864,
+      "sha256": "de558cf08306a08a9747d484b3c5ccc21ccff147dc1b74c654f542ba30cc3b2f",
+      "total": 1267824862
+    },
+    {
+      "path": "MM15/134217728",
+      "url": "https://www.cs.toronto.edu/~complingweb/data/karaOne/MM15.tar.bz2",
+      "offset": 134217728,
+      "bytes": 67108864,
+      "sha256": "0603312e626442f290bfd1c52f19287b15d70eeb0d23297ba4794f6927c105e6",
+      "total": 1267824862
+    },
+    {
+      "path": "MM15/201326592",
+      "url": "https://www.cs.toronto.edu/~complingweb/data/karaOne/MM15.tar.bz2",
+      "offset": 201326592,
+      "bytes": 67108864,
+      "sha256": "6b2fd40c160fe18d6cdb68c372080bc402870187f4736296c8400d7ac2b27233",
+      "total": 1267824862
+    },
+    {
+      "path": "MM15/268435456",
+      "url": "https://www.cs.toronto.edu/~complingweb/data/karaOne/MM15.tar.bz2",
+      "offset": 268435456,
+      "bytes": 67108864,
+      "sha256": "11a6092ab16ac19372c88860fe9b3057dca72839e94be9cbadec9446b72aeb13",
+      "total": 1267824862
+    },
+    {
+      "path": "MM15/335544320",
+      "url": "https://www.cs.toronto.edu/~complingweb/data/karaOne/MM15.tar.bz2",
+      "offset": 335544320,
+      "bytes": 67108864,
+      "sha256": "3d5aa2f6d30950c4d1a7201347d77fcd6835b8c20783ed7c554cd3091b88b46c",
+      "total": 1267824862
+    },
+    {
+      "path": "MM15/402653184",
+      "url": "https://www.cs.toronto.edu/~complingweb/data/karaOne/MM15.tar.bz2",
+      "offset": 402653184,
+      "bytes": 67108864,
+      "sha256": "63e9fb7e9a2d7937fdb12623fc7fb36b0df1f3f1e2097064cae2e3485b01862d",
+      "total": 1267824862
+    },
+    {
+      "path": "MM15/469762048",
+      "url": "https://www.cs.toronto.edu/~complingweb/data/karaOne/MM15.tar.bz2",
+      "offset": 469762048,
+      "bytes": 67108864,
+      "sha256": "e736839254066447a0e84c62e10a9590eae79cc562d2965e78f1cc6b0e601378",
+      "total": 1267824862
+    },
+    {
+      "path": "MM15/536870912",
+      "url": "https://www.cs.toronto.edu/~complingweb/data/karaOne/MM15.tar.bz2",
+      "offset": 536870912,
+      "bytes": 67108864,
+      "sha256": "dca14de249eda3168f49f0f1f7a58eef17b8e617b5f313c2e22ed5afb19a8446",
+      "total": 1267824862
+    },
+    {
+      "path": "MM15/603979776",
+      "url": "https://www.cs.toronto.edu/~complingweb/data/karaOne/MM15.tar.bz2",
+      "offset": 603979776,
+      "bytes": 67108864,
+      "sha256": "b4019fa8f20dbf36376dc3c936ff318616994f033f22ade3f7e1a8552adb90b6",
+      "total": 1267824862
+    },
+    {
+      "path": "MM15/671088640",
+      "url": "https://www.cs.toronto.edu/~complingweb/data/karaOne/MM15.tar.bz2",
+      "offset": 671088640,
+      "bytes": 67108864,
+      "sha256": "b78fe0d89c7f8e328b65c10e6152c24cece10c6755032b26317efd2fe8949652",
+      "total": 1267824862
+    },
+    {
+      "path": "MM15/738197504",
+      "url": "https://www.cs.toronto.edu/~complingweb/data/karaOne/MM15.tar.bz2",
+      "offset": 738197504,
+      "bytes": 67108864,
+      "sha256": "4673eb15aa5341e9c9a2354ae7e7b9fdbea63e67392aa6be763148970affe88b",
+      "total": 1267824862
+    },
+    {
+      "path": "MM15/805306368",
+      "url": "https://www.cs.toronto.edu/~complingweb/data/karaOne/MM15.tar.bz2",
+      "offset": 805306368,
+      "bytes": 67108864,
+      "sha256": "11f2ffd24f18f42d1c8cefb8e07be32f4b548916fcc9363987dd2a3fee071090",
+      "total": 1267824862
+    },
+    {
+      "path": "MM15/872415232",
+      "url": "https://www.cs.toronto.edu/~complingweb/data/karaOne/MM15.tar.bz2",
+      "offset": 872415232,
+      "bytes": 67108864,
+      "sha256": "ec7042a49ceb35f2798b2ee5bd85c584b96af2b00363b28834fd9971d37e72ba",
+      "total": 1267824862
+    },
+    {
+      "path": "MM15/939524096",
+      "url": "https://www.cs.toronto.edu/~complingweb/data/karaOne/MM15.tar.bz2",
+      "offset": 939524096,
+      "bytes": 67108864,
+      "sha256": "0c446b1d73ba5a4be0045ba4fdf5f1bdadd7443965b9a5af16081c8afa11b5f9",
+      "total": 1267824862
+    },
+    {
+      "path": "MM15/1006632960",
+      "url": "https://www.cs.toronto.edu/~complingweb/data/karaOne/MM15.tar.bz2",
+      "offset": 1006632960,
+      "bytes": 67108864,
+      "sha256": "ccbeba13d68fbaccbe51fdecec212b78ac3604dcf1b82e8cfd8fc280d28c4886",
+      "total": 1267824862
+    },
+    {
+      "path": "MM15/1073741824",
+      "url": "https://www.cs.toronto.edu/~complingweb/data/karaOne/MM15.tar.bz2",
+      "offset": 1073741824,
+      "bytes": 67108864,
+      "sha256": "0ef7d966b662f35bb134eb2933f4ed0da5f39548e31e477dc6fdc86616d5bad2",
+      "total": 1267824862
+    },
+    {
+      "path": "MM15/1140850688",
+      "url": "https://www.cs.toronto.edu/~complingweb/data/karaOne/MM15.tar.bz2",
+      "offset": 1140850688,
+      "bytes": 67108864,
+      "sha256": "7a7b81a2a13a64b73ef3be047f7b640e3de60d537fbf1c93f13417a05b1196de",
+      "total": 1267824862
+    },
+    {
+      "path": "MM15/1207959552",
+      "url": "https://www.cs.toronto.edu/~complingweb/data/karaOne/MM15.tar.bz2",
+      "offset": 1207959552,
+      "bytes": 59865310,
+      "sha256": "42af1f01329afc96b90279efed49e9c10a7a1603fdf2a9fa3fcf79cb70eeb5c6",
+      "total": 1267824862
+    },
+    {
+      "path": "MM20/000000000",
+      "url": "https://www.cs.toronto.edu/~complingweb/data/karaOne/MM20.tar.bz2",
+      "offset": 0,
+      "bytes": 67108864,
+      "sha256": "c4e7705878f44790f4673ba760a8972717cdf1cc3a5f3a19f22d372368d2f267",
+      "total": 1353503916
+    },
+    {
+      "path": "MM20/067108864",
+      "url": "https://www.cs.toronto.edu/~complingweb/data/karaOne/MM20.tar.bz2",
+      "offset": 67108864,
+      "bytes": 67108864,
+      "sha256": "135844b0a9a64a36b52211307aab52980df0ab58e928859ebd9706addd713fba",
+      "total": 1353503916
+    },
+    {
+      "path": "MM20/134217728",
+      "url": "https://www.cs.toronto.edu/~complingweb/data/karaOne/MM20.tar.bz2",
+      "offset": 134217728,
+      "bytes": 67108864,
+      "sha256": "b92a4ef6880820420a8cbb118174e2a675e2d5e5122d9d8f663432704e515a5f",
+      "total": 1353503916
+    },
+    {
+      "path": "MM20/201326592",
+      "url": "https://www.cs.toronto.edu/~complingweb/data/karaOne/MM20.tar.bz2",
+      "offset": 201326592,
+      "bytes": 67108864,
+      "sha256": "0d5ab28a1fcb44b51455bba91b245a45cd849424c869eaeac94e54e92b9ca47b",
+      "total": 1353503916
+    },
+    {
+      "path": "MM20/268435456",
+      "url": "https://www.cs.toronto.edu/~complingweb/data/karaOne/MM20.tar.bz2",
+      "offset": 268435456,
+      "bytes": 67108864,
+      "sha256": "d5e64e56b9a0c62056ee606bac93fa7a5080624b9a8fd2a17b0b98c078878a60",
+      "total": 1353503916
+    },
+    {
+      "path": "MM20/335544320",
+      "url": "https://www.cs.toronto.edu/~complingweb/data/karaOne/MM20.tar.bz2",
+      "offset": 335544320,
+      "bytes": 67108864,
+      "sha256": "0121afdd055e1ffe522e1b2ad2f89392408f5a25f79e6dc1a011612eca753b82",
+      "total": 1353503916
+    },
+    {
+      "path": "MM20/402653184",
+      "url": "https://www.cs.toronto.edu/~complingweb/data/karaOne/MM20.tar.bz2",
+      "offset": 402653184,
+      "bytes": 67108864,
+      "sha256": "bef6acd807623856a7b451ab199c5431c0155a7fed158de91427e6f46b8b280b",
+      "total": 1353503916
+    },
+    {
+      "path": "MM20/469762048",
+      "url": "https://www.cs.toronto.edu/~complingweb/data/karaOne/MM20.tar.bz2",
+      "offset": 469762048,
+      "bytes": 67108864,
+      "sha256": "6b265122040c6006734772be0d972c3d4869995e737b8c2ec5db2ef2f73d80d5",
+      "total": 1353503916
+    },
+    {
+      "path": "MM20/536870912",
+      "url": "https://www.cs.toronto.edu/~complingweb/data/karaOne/MM20.tar.bz2",
+      "offset": 536870912,
+      "bytes": 67108864,
+      "sha256": "768f2a24d0c8799afd00a25a576ab148a975f773773da663c43f4b3760f80694",
+      "total": 1353503916
+    },
+    {
+      "path": "MM20/603979776",
+      "url": "https://www.cs.toronto.edu/~complingweb/data/karaOne/MM20.tar.bz2",
+      "offset": 603979776,
+      "bytes": 67108864,
+      "sha256": "f6a3f205d1ebfcb73f1bcc0ab270f37e77b36445266e70dc4a41827c4fdb67b6",
+      "total": 1353503916
+    },
+    {
+      "path": "MM20/671088640",
+      "url": "https://www.cs.toronto.edu/~complingweb/data/karaOne/MM20.tar.bz2",
+      "offset": 671088640,
+      "bytes": 67108864,
+      "sha256": "a68fc5d5cad433fe3d82d1c31334583d05f679238c90d2d2d2b998cbbe97edc5",
+      "total": 1353503916
+    },
+    {
+      "path": "MM20/738197504",
+      "url": "https://www.cs.toronto.edu/~complingweb/data/karaOne/MM20.tar.bz2",
+      "offset": 738197504,
+      "bytes": 67108864,
+      "sha256": "928637b06f2003d51a98a52ef05ecfeb6d7a1a7e1dc410858464c16423975246",
+      "total": 1353503916
+    },
+    {
+      "path": "MM20/805306368",
+      "url": "https://www.cs.toronto.edu/~complingweb/data/karaOne/MM20.tar.bz2",
+      "offset": 805306368,
+      "bytes": 67108864,
+      "sha256": "7eb2823fe5cbb774a9c9ec46cae13d3fff0719b7161d5b4c8bf27ef793b17a05",
+      "total": 1353503916
+    },
+    {
+      "path": "MM20/872415232",
+      "url": "https://www.cs.toronto.edu/~complingweb/data/karaOne/MM20.tar.bz2",
+      "offset": 872415232,
+      "bytes": 67108864,
+      "sha256": "b5c9f8a4ca6ff92dd363d432dac7f7c5edec1f9ffcbfc38cdbf4ad6ac44b83c0",
+      "total": 1353503916
+    },
+    {
+      "path": "MM20/939524096",
+      "url": "https://www.cs.toronto.edu/~complingweb/data/karaOne/MM20.tar.bz2",
+      "offset": 939524096,
+      "bytes": 67108864,
+      "sha256": "082ff2726dd54882b6058cd9a3a68f540138467aa0025bdd2faf578cccfde518",
+      "total": 1353503916
+    },
+    {
+      "path": "MM20/1006632960",
+      "url": "https://www.cs.toronto.edu/~complingweb/data/karaOne/MM20.tar.bz2",
+      "offset": 1006632960,
+      "bytes": 67108864,
+      "sha256": "edd4d6ce6f5468e1cfb5d43992d8541c651c67956398e0690864fcf394b3ecf9",
+      "total": 1353503916
+    },
+    {
+      "path": "MM20/1073741824",
+      "url": "https://www.cs.toronto.edu/~complingweb/data/karaOne/MM20.tar.bz2",
+      "offset": 1073741824,
+      "bytes": 67108864,
+      "sha256": "3a40edc9450c884d0e406e5f3b536fa389ff65b2bb58cd20144948b0fe70fe5c",
+      "total": 1353503916
+    },
+    {
+      "path": "MM20/1140850688",
+      "url": "https://www.cs.toronto.edu/~complingweb/data/karaOne/MM20.tar.bz2",
+      "offset": 1140850688,
+      "bytes": 67108864,
+      "sha256": "5b756b2d303c65f779962880940fc46dbfbc3c487ada6d62bd77ad470e863407",
+      "total": 1353503916
+    },
+    {
+      "path": "MM20/1207959552",
+      "url": "https://www.cs.toronto.edu/~complingweb/data/karaOne/MM20.tar.bz2",
+      "offset": 1207959552,
+      "bytes": 67108864,
+      "sha256": "3220fe0f7fcc5d7e3ab44b91d9e9dd7ae03e24912818f621fdd36766ee58cb99",
+      "total": 1353503916
+    },
+    {
+      "path": "MM20/1275068416",
+      "url": "https://www.cs.toronto.edu/~complingweb/data/karaOne/MM20.tar.bz2",
+      "offset": 1275068416,
+      "bytes": 67108864,
+      "sha256": "c2db4a3f96f7d3b2ce6099fa073e550277704385e2ef779823a8b7ab6d860587",
+      "total": 1353503916
+    },
+    {
+      "path": "MM20/1342177280",
+      "url": "https://www.cs.toronto.edu/~complingweb/data/karaOne/MM20.tar.bz2",
+      "offset": 1342177280,
+      "bytes": 11326636,
+      "sha256": "5ebcfa5c9dfc0e6d320fa312a7012a044e0e1b3ff45bc18c289a9d43aa823291",
+      "total": 1353503916
+    }
+  ],
+  "members": {
+    "MM08": {
+      "Acquisition 261 Data.fdt": "9362d35a8e84aa29ef1d14794370689e79c289d1e868e12850e4a1c85b896bb7",
+      "Acquisition 261 Data.set": "3cf4817e947e85d78cd7e299e3fec510a372f9fa99e7afd631682cecb2cf3f82",
+      "epoch_data.mat": "53e68fd0e0d6081ac33fcab584b8c7d95f83843660c55c25ee1b8f82e12de1a8",
+      "epoch_inds.mat": "462af6bbfdfc7ee614479c90581935ee38c45ef4a1f30481d4bdb54bbb9c4b9d"
+    },
+    "MM15": {
+      "Acquisition 283 Data.fdt": "c9771d18ec2e2f9f806810b042d6fcfc4bbc4e6cf4b97c29f946fb11e110cd5c",
+      "Acquisition 283 Data.set": "6365779b233ac68207794293854d82524fd0918869772e5107aa240009920327",
+      "epoch_inds.mat": "97e549bd3a4515f84d7d417eaeefdc2cd11ca623a4da755d2c4901f884c2dfa2"
+    },
+    "MM20": {
+      "Acquisition 283 Data.fdt": "55dfc49958ed6574b5cd922deb6893e95176ffd87db344c02f1de7922d4cf8c2",
+      "Acquisition 283 Data.set": "2cbc6799c655e1c82c91d8710459ff922d8f18ea2a3a2f2e7766b5b3735f98c2",
+      "epoch_inds.mat": "30a26595343059f296b6d05990de4b03bd0643ac91a946046407b8361067bfa2"
+    }
+  }
+}

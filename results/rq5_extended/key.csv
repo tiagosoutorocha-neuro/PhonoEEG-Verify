@@ -1,0 +1,1441 @@
+case,dataset,participant,kind,expected,true_offset
+5b83009e48bc88323f,3M-CPSEED,sub-01,duplicate,ambiguous,
+3afab573c73572663a,3M-CPSEED,sub-01,boundary,boundary_crossing,
+8103582dd2c7b18455,3M-CPSEED,sub-01,origin_reset,shifted,250.0
+081cce243c9c0472f8,3M-CPSEED,sub-01,origin_reset,shifted,250.0
+1fa97547e8cac5bc85,3M-CPSEED,sub-01,late_100ms,shifted,50.0
+a3f9c79e5332f3df90,3M-CPSEED,sub-01,intact,agree,0.0
+b747cd585cadc6a7fb,3M-CPSEED,sub-01,duplicate,ambiguous,
+440649e9a75dcc0adb,3M-CPSEED,sub-01,early_100ms,shifted,-50.0
+1e3406938f60fb71e7,3M-CPSEED,sub-01,early_100ms,shifted,-50.0
+1209ccffc4b932b7b6,3M-CPSEED,sub-01,late_one,shifted,1.0
+96dee2168a16d94e08,3M-CPSEED,sub-01,boundary,boundary_crossing,
+7d804bbd66ff25ce36,3M-CPSEED,sub-01,late_one,shifted,1.0
+f04acb420fda0bb6e0,3M-CPSEED,sub-01,duplicate,ambiguous,
+96ccec2a9e5b74d8e2,3M-CPSEED,sub-01,early_one,shifted,-1.0
+70e4943ce57365a1e8,3M-CPSEED,sub-01,intact,agree,0.0
+c8db625210b74ea095,3M-CPSEED,sub-01,intact,agree,0.0
+4afd3faf48fb3b2037,3M-CPSEED,sub-01,changed_value,unmatched,
+6df38bd1c37ac285a7,3M-CPSEED,sub-01,outside,out_of_range,
+bf1be68092cdea4eee,3M-CPSEED,sub-01,late_100ms,shifted,50.0
+c43e3797790b15cff4,3M-CPSEED,sub-01,changed_value,unmatched,
+a1584edd264fa1d6a9,3M-CPSEED,sub-01,late_100ms,shifted,50.0
+10231953bddaaa2b4f,3M-CPSEED,sub-01,early_100ms,shifted,-50.0
+5e634b9575b1f820cd,3M-CPSEED,sub-01,outside,out_of_range,
+57da9989de92c46ff9,3M-CPSEED,sub-01,outside,out_of_range,
+c54cd972fed7dfc20d,3M-CPSEED,sub-01,changed_value,unmatched,
+b1be4c19d8c0c16bbd,3M-CPSEED,sub-01,early_one,shifted,-1.0
+f079b4bcae8877e8a4,3M-CPSEED,sub-01,late_one,shifted,1.0
+d8c1bd478cb1ca8469,3M-CPSEED,sub-01,boundary,boundary_crossing,
+23c33fcd5c4bcb82a9,3M-CPSEED,sub-01,early_one,shifted,-1.0
+2e107514483238c904,3M-CPSEED,sub-01,origin_reset,shifted,250.0
+67be18e14473b94d2a,3M-CPSEED,sub-02,outside,out_of_range,
+a42290ece70197af0f,3M-CPSEED,sub-02,early_100ms,shifted,-50.0
+c42df74e0e8bcd150c,3M-CPSEED,sub-02,outside,out_of_range,
+6b3dc70df939ea1774,3M-CPSEED,sub-02,early_one,shifted,-1.0
+54b8ebc1ad83f214f1,3M-CPSEED,sub-02,early_100ms,shifted,-50.0
+16b389f29fd1db37a1,3M-CPSEED,sub-02,intact,agree,0.0
+2a6f924dd75e1af164,3M-CPSEED,sub-02,duplicate,ambiguous,
+2a5c3ab1ea9d5abc69,3M-CPSEED,sub-02,late_one,shifted,1.0
+317eba7d5469a715b5,3M-CPSEED,sub-02,late_one,shifted,1.0
+eaa6dce650fe8ff283,3M-CPSEED,sub-02,late_100ms,shifted,50.0
+7c813c00fe4fa2023f,3M-CPSEED,sub-02,boundary,boundary_crossing,
+1c6b35a9440ebc202e,3M-CPSEED,sub-02,origin_reset,shifted,250.0
+97ec75a91d48f79634,3M-CPSEED,sub-02,duplicate,ambiguous,
+c5566ace95f189815c,3M-CPSEED,sub-02,duplicate,ambiguous,
+245b68452b34fa15a4,3M-CPSEED,sub-02,early_one,shifted,-1.0
+0821d2898dd7371da8,3M-CPSEED,sub-02,early_one,shifted,-1.0
+35a5e3f60ec820325f,3M-CPSEED,sub-02,early_100ms,shifted,-50.0
+d27d891148a42115de,3M-CPSEED,sub-02,origin_reset,shifted,250.0
+47beaafb3f1227eae9,3M-CPSEED,sub-02,changed_value,unmatched,
+67d49fbf30f9fb21c1,3M-CPSEED,sub-02,late_100ms,shifted,50.0
+a3620e34881f4856c8,3M-CPSEED,sub-02,boundary,boundary_crossing,
+272618764aebaaef1a,3M-CPSEED,sub-02,late_one,shifted,1.0
+c4ebccb47a9db7aaf7,3M-CPSEED,sub-02,late_100ms,shifted,50.0
+4e6ca52543ae63a9b0,3M-CPSEED,sub-02,intact,agree,0.0
+6e27c475f5e04552d9,3M-CPSEED,sub-02,changed_value,unmatched,
+0de79fe26f01c0d1ab,3M-CPSEED,sub-02,intact,agree,0.0
+ae378380634b1d5626,3M-CPSEED,sub-02,changed_value,unmatched,
+d0881fbfabc396dc02,3M-CPSEED,sub-02,outside,out_of_range,
+1fc4d77e6681327fa2,3M-CPSEED,sub-02,boundary,boundary_crossing,
+1988db0822c5020b09,3M-CPSEED,sub-02,origin_reset,shifted,250.0
+79444f674807d2db1b,3M-CPSEED,sub-03,late_one,shifted,1.0
+a7bfb13cbb245ead93,3M-CPSEED,sub-03,early_one,shifted,-1.0
+6887440b2dd5a13d34,3M-CPSEED,sub-03,early_100ms,shifted,-50.0
+72ba329befe4500e54,3M-CPSEED,sub-03,origin_reset,shifted,250.0
+eed611486bf44a3c56,3M-CPSEED,sub-03,late_100ms,shifted,50.0
+979e876bd1543ed3d6,3M-CPSEED,sub-03,boundary,boundary_crossing,
+094b93d608140b7eca,3M-CPSEED,sub-03,changed_value,unmatched,
+224d9961acca85b57a,3M-CPSEED,sub-03,outside,out_of_range,
+7b48dcbd512ca2a901,3M-CPSEED,sub-03,changed_value,unmatched,
+0c71e17138fbf0858c,3M-CPSEED,sub-03,late_one,shifted,1.0
+f560cffdbc6a32cf3d,3M-CPSEED,sub-03,duplicate,ambiguous,
+3493cf8962acec0d7b,3M-CPSEED,sub-03,early_one,shifted,-1.0
+a3e1df2f1deaca63bd,3M-CPSEED,sub-03,outside,out_of_range,
+d47a5ec9d9df4a3e4c,3M-CPSEED,sub-03,intact,agree,0.0
+d20f16568ff0dd7d44,3M-CPSEED,sub-03,early_100ms,shifted,-50.0
+b30b01398b4d9d9577,3M-CPSEED,sub-03,late_one,shifted,1.0
+f564f9a64b20f61d0a,3M-CPSEED,sub-03,early_100ms,shifted,-50.0
+230fe6907fd1c46152,3M-CPSEED,sub-03,boundary,boundary_crossing,
+2fa4d0c96afb3b8a14,3M-CPSEED,sub-03,early_one,shifted,-1.0
+f315fa1b84d0f05e96,3M-CPSEED,sub-03,origin_reset,shifted,250.0
+e624787392161e84c3,3M-CPSEED,sub-03,changed_value,unmatched,
+686ea6c3c88ee0deba,3M-CPSEED,sub-03,duplicate,ambiguous,
+1d320f624e3f43477a,3M-CPSEED,sub-03,boundary,boundary_crossing,
+0d2376169706c8df4b,3M-CPSEED,sub-03,duplicate,ambiguous,
+d92f3bda57a74038fc,3M-CPSEED,sub-03,intact,agree,0.0
+1837d6b8d8dc580954,3M-CPSEED,sub-03,origin_reset,shifted,250.0
+f73d13d9e575919e75,3M-CPSEED,sub-03,intact,agree,0.0
+4a26ae527592a95757,3M-CPSEED,sub-03,outside,out_of_range,
+c3c5faff3f2ebb688b,3M-CPSEED,sub-03,late_100ms,shifted,50.0
+6f842d8524b14304b1,3M-CPSEED,sub-03,late_100ms,shifted,50.0
+57a9db4d8e2e88e24e,3M-CPSEED,sub-04,boundary,boundary_crossing,
+3f0726fbc8dd47f1ae,3M-CPSEED,sub-04,late_100ms,shifted,50.0
+37ae939552139c6764,3M-CPSEED,sub-04,changed_value,unmatched,
+ad15eb7212d70fa4e7,3M-CPSEED,sub-04,intact,agree,0.0
+955659d43ffbcb0c54,3M-CPSEED,sub-04,boundary,boundary_crossing,
+b3b818a5c89c56dbe1,3M-CPSEED,sub-04,outside,out_of_range,
+3053cdc66b3d10607b,3M-CPSEED,sub-04,early_100ms,shifted,-50.0
+9ff985890c2b1a1925,3M-CPSEED,sub-04,duplicate,ambiguous,
+e4dc0a5a2043fcbc25,3M-CPSEED,sub-04,origin_reset,shifted,250.0
+96cab2da04f1db7b97,3M-CPSEED,sub-04,early_one,shifted,-1.0
+4b3a5597e95aed7777,3M-CPSEED,sub-04,late_one,shifted,1.0
+bfa5b9b2e403b6ccc4,3M-CPSEED,sub-04,outside,out_of_range,
+6620ecde0d45c2b04d,3M-CPSEED,sub-04,late_one,shifted,1.0
+4709a331348991f8f6,3M-CPSEED,sub-04,duplicate,ambiguous,
+d1d3aae3680589a22b,3M-CPSEED,sub-04,origin_reset,shifted,250.0
+f4a08253b9030a46b5,3M-CPSEED,sub-04,early_100ms,shifted,-50.0
+65173c31b592ac7cd6,3M-CPSEED,sub-04,early_one,shifted,-1.0
+5d2570e0319a51b53d,3M-CPSEED,sub-04,duplicate,ambiguous,
+122ee3a1214df782ad,3M-CPSEED,sub-04,late_100ms,shifted,50.0
+6ea5e5f9edb5b3bbb4,3M-CPSEED,sub-04,outside,out_of_range,
+86ea748586105941e3,3M-CPSEED,sub-04,intact,agree,0.0
+ecb64a17243b5898c9,3M-CPSEED,sub-04,late_one,shifted,1.0
+31789feee45e04f27c,3M-CPSEED,sub-04,early_100ms,shifted,-50.0
+9feaf5db5a0de3937f,3M-CPSEED,sub-04,changed_value,unmatched,
+5d6ce6d747e636eee6,3M-CPSEED,sub-04,changed_value,unmatched,
+89c4d1886f15bfe239,3M-CPSEED,sub-04,late_100ms,shifted,50.0
+1ef88831b4579d0498,3M-CPSEED,sub-04,early_one,shifted,-1.0
+02b8c4277ed5ba6168,3M-CPSEED,sub-04,origin_reset,shifted,250.0
+044ddc851844f68a4d,3M-CPSEED,sub-04,intact,agree,0.0
+de9e0772d77d2abcbb,3M-CPSEED,sub-04,boundary,boundary_crossing,
+4d2a0e990d4bafcb6c,3M-CPSEED,sub-05,late_100ms,shifted,50.0
+aca81f8a1b51ec957c,3M-CPSEED,sub-05,origin_reset,shifted,250.0
+a548a6d7ad4943cb40,3M-CPSEED,sub-05,outside,out_of_range,
+44cf604a736c20d934,3M-CPSEED,sub-05,early_100ms,shifted,-50.0
+ba8e2b99cf2fe79929,3M-CPSEED,sub-05,intact,agree,0.0
+7104804e29257cda8a,3M-CPSEED,sub-05,boundary,boundary_crossing,
+539c387ab236e24dcb,3M-CPSEED,sub-05,intact,agree,0.0
+ee23883e46b2475629,3M-CPSEED,sub-05,late_100ms,shifted,50.0
+27ef33be93d03bfffd,3M-CPSEED,sub-05,early_one,shifted,-1.0
+0d0c053b7f54b04921,3M-CPSEED,sub-05,early_one,shifted,-1.0
+b644d05cf210fae561,3M-CPSEED,sub-05,duplicate,ambiguous,
+3e72b80edf418d325d,3M-CPSEED,sub-05,changed_value,unmatched,
+1fb734a138715c6dd6,3M-CPSEED,sub-05,boundary,boundary_crossing,
+11a6df0170e2c3ddf2,3M-CPSEED,sub-05,changed_value,unmatched,
+89a4f6d81900ddf76e,3M-CPSEED,sub-05,outside,out_of_range,
+b26129e39822837c63,3M-CPSEED,sub-05,duplicate,ambiguous,
+74c14a5fc32f97fc26,3M-CPSEED,sub-05,outside,out_of_range,
+96a1be64636ac389f5,3M-CPSEED,sub-05,early_one,shifted,-1.0
+c68cb2ce1ef2a3058c,3M-CPSEED,sub-05,late_one,shifted,1.0
+a8da1cad29802543f0,3M-CPSEED,sub-05,late_100ms,shifted,50.0
+7fd5790b41c7487063,3M-CPSEED,sub-05,early_100ms,shifted,-50.0
+9100eecace701515cb,3M-CPSEED,sub-05,boundary,boundary_crossing,
+d5b7bbefeee035fb70,3M-CPSEED,sub-05,late_one,shifted,1.0
+b047397072659d8611,3M-CPSEED,sub-05,late_one,shifted,1.0
+115198a982a0434fdc,3M-CPSEED,sub-05,changed_value,unmatched,
+17e91cbfa4d443fb98,3M-CPSEED,sub-05,intact,agree,0.0
+701d14876fa7d6793f,3M-CPSEED,sub-05,origin_reset,shifted,250.0
+3bb6847d689fb74118,3M-CPSEED,sub-05,duplicate,ambiguous,
+1f1fee21bcd11c67d9,3M-CPSEED,sub-05,origin_reset,shifted,250.0
+59a9009ea442380150,3M-CPSEED,sub-05,early_100ms,shifted,-50.0
+155dac98239ded80ae,3M-CPSEED,sub-06,late_100ms,shifted,50.0
+6f41bddc5c64df273c,3M-CPSEED,sub-06,duplicate,ambiguous,
+bb35c5379b66d98a65,3M-CPSEED,sub-06,changed_value,unmatched,
+12183e9ab69d61cc51,3M-CPSEED,sub-06,early_one,shifted,-1.0
+87db23a52bef1aadd5,3M-CPSEED,sub-06,late_100ms,shifted,50.0
+739001621d25824724,3M-CPSEED,sub-06,early_one,shifted,-1.0
+4af5650c7c7d7fdbb1,3M-CPSEED,sub-06,intact,agree,0.0
+ff60ff7ba873ced73f,3M-CPSEED,sub-06,late_one,shifted,1.0
+a104fcc7a288800f70,3M-CPSEED,sub-06,late_one,shifted,1.0
+3da4254102473f2155,3M-CPSEED,sub-06,origin_reset,shifted,250.0
+b517c1f94238804d4d,3M-CPSEED,sub-06,boundary,boundary_crossing,
+c8deb84b28772cf265,3M-CPSEED,sub-06,intact,agree,0.0
+4376e91bf4edccf401,3M-CPSEED,sub-06,changed_value,unmatched,
+d1b9f428b8b7ba0f44,3M-CPSEED,sub-06,outside,out_of_range,
+07dff0cb3a604ecfdd,3M-CPSEED,sub-06,boundary,boundary_crossing,
+1701080b7c1da9b10d,3M-CPSEED,sub-06,changed_value,unmatched,
+a81384377db90791e5,3M-CPSEED,sub-06,outside,out_of_range,
+764f99bb91808e7149,3M-CPSEED,sub-06,late_100ms,shifted,50.0
+315063c63b7df8ae4e,3M-CPSEED,sub-06,duplicate,ambiguous,
+99ff41fb5b13bdcb09,3M-CPSEED,sub-06,duplicate,ambiguous,
+0cd0d74308e58fa506,3M-CPSEED,sub-06,origin_reset,shifted,250.0
+b00f7df2ac7b136869,3M-CPSEED,sub-06,early_100ms,shifted,-50.0
+d6ad0a5eb06a8e46dd,3M-CPSEED,sub-06,late_one,shifted,1.0
+459cce36f8d4be222a,3M-CPSEED,sub-06,boundary,boundary_crossing,
+5050f402449490740b,3M-CPSEED,sub-06,outside,out_of_range,
+88a9e52ce6560a275f,3M-CPSEED,sub-06,early_100ms,shifted,-50.0
+cec0ce0369448ceb93,3M-CPSEED,sub-06,intact,agree,0.0
+ebc0804ec4c5ee8e7d,3M-CPSEED,sub-06,early_one,shifted,-1.0
+bfa007a15cdeabc6a3,3M-CPSEED,sub-06,early_100ms,shifted,-50.0
+559a0bb25a1e6a5d16,3M-CPSEED,sub-06,origin_reset,shifted,250.0
+589e32d8414ac9274b,3M-CPSEED,sub-07,late_100ms,shifted,50.0
+51a291c2da06834982,3M-CPSEED,sub-07,changed_value,unmatched,
+6bbd344f352d7287d3,3M-CPSEED,sub-07,late_100ms,shifted,50.0
+874cb9659405fc97d2,3M-CPSEED,sub-07,outside,out_of_range,
+212e37a0b7bda58854,3M-CPSEED,sub-07,changed_value,unmatched,
+cefb82cad1c166bc1e,3M-CPSEED,sub-07,intact,agree,0.0
+d61916a95355b55a36,3M-CPSEED,sub-07,boundary,boundary_crossing,
+2516107c703bef0e4a,3M-CPSEED,sub-07,early_100ms,shifted,-50.0
+2b612d52c0cc2a11e0,3M-CPSEED,sub-07,early_one,shifted,-1.0
+557de37319bb57e2ec,3M-CPSEED,sub-07,outside,out_of_range,
+76a93c90e74a19899c,3M-CPSEED,sub-07,intact,agree,0.0
+d00d0d5954e6e660ff,3M-CPSEED,sub-07,early_100ms,shifted,-50.0
+e7ca5012d9253eece3,3M-CPSEED,sub-07,origin_reset,shifted,250.0
+69823579ba7d068c8a,3M-CPSEED,sub-07,duplicate,ambiguous,
+dcad3de197e6cc3209,3M-CPSEED,sub-07,origin_reset,shifted,250.0
+85ce52f84c0d717c05,3M-CPSEED,sub-07,late_100ms,shifted,50.0
+e16f2c547749ea9b37,3M-CPSEED,sub-07,early_one,shifted,-1.0
+72cc878ee74dd2dbdf,3M-CPSEED,sub-07,duplicate,ambiguous,
+690ed387b7a336b58a,3M-CPSEED,sub-07,early_100ms,shifted,-50.0
+f0c0434af582e1f411,3M-CPSEED,sub-07,early_one,shifted,-1.0
+63199e1ac6aee797de,3M-CPSEED,sub-07,late_one,shifted,1.0
+edc7be346c93e2b4f9,3M-CPSEED,sub-07,outside,out_of_range,
+f3835b7c02197ac515,3M-CPSEED,sub-07,intact,agree,0.0
+b372ca36525dfb8501,3M-CPSEED,sub-07,late_one,shifted,1.0
+3aa6752d828c5aca7b,3M-CPSEED,sub-07,duplicate,ambiguous,
+4ca5daccd729239fd4,3M-CPSEED,sub-07,boundary,boundary_crossing,
+a53fa808a136c96a84,3M-CPSEED,sub-07,origin_reset,shifted,250.0
+79154fae62ed37ada1,3M-CPSEED,sub-07,late_one,shifted,1.0
+28cd1466eb853868e9,3M-CPSEED,sub-07,changed_value,unmatched,
+15f6b1875c9d70b8f1,3M-CPSEED,sub-07,boundary,boundary_crossing,
+63af054e34f1e975be,3M-CPSEED,sub-08,early_one,shifted,-1.0
+3f48cd2bf4a25860de,3M-CPSEED,sub-08,late_100ms,shifted,50.0
+86c6fd66c34942f758,3M-CPSEED,sub-08,late_100ms,shifted,50.0
+568277b6312b2a8788,3M-CPSEED,sub-08,early_100ms,shifted,-50.0
+62736c176c2fdc75d3,3M-CPSEED,sub-08,late_one,shifted,1.0
+a6ba435fff12e471d5,3M-CPSEED,sub-08,early_one,shifted,-1.0
+ae1ea9df55534316bb,3M-CPSEED,sub-08,boundary,boundary_crossing,
+eb49240172549c41d2,3M-CPSEED,sub-08,changed_value,unmatched,
+3f6d2e91df145facc9,3M-CPSEED,sub-08,origin_reset,shifted,250.0
+03db3831b412a37a1b,3M-CPSEED,sub-08,duplicate,ambiguous,
+a401298d8d216493e6,3M-CPSEED,sub-08,outside,out_of_range,
+6453115c68d3e17ae2,3M-CPSEED,sub-08,outside,out_of_range,
+4d9d5a22b443332c66,3M-CPSEED,sub-08,late_one,shifted,1.0
+568bcc46ca1f0b9bf4,3M-CPSEED,sub-08,early_100ms,shifted,-50.0
+640ca6c6d9f10589e7,3M-CPSEED,sub-08,origin_reset,shifted,250.0
+8aad6416257c1a209b,3M-CPSEED,sub-08,intact,agree,0.0
+dee6efb38aa1e70782,3M-CPSEED,sub-08,changed_value,unmatched,
+7ca98771d95faeb3dc,3M-CPSEED,sub-08,early_one,shifted,-1.0
+77cbe8ce68172c0fed,3M-CPSEED,sub-08,boundary,boundary_crossing,
+2e8569f7e632d7db6a,3M-CPSEED,sub-08,boundary,boundary_crossing,
+1ebd04aecadeafaf1d,3M-CPSEED,sub-08,late_one,shifted,1.0
+e5215cda96f730f69a,3M-CPSEED,sub-08,outside,out_of_range,
+00393889d11b346538,3M-CPSEED,sub-08,intact,agree,0.0
+c28f65f40d7af2aca2,3M-CPSEED,sub-08,duplicate,ambiguous,
+e55cb55a16e9ca5996,3M-CPSEED,sub-08,late_100ms,shifted,50.0
+336683e99f15911c58,3M-CPSEED,sub-08,intact,agree,0.0
+6d30ecb5d95a455d8a,3M-CPSEED,sub-08,origin_reset,shifted,250.0
+3240c28a6ad623e81d,3M-CPSEED,sub-08,duplicate,ambiguous,
+bfe8d26b4c2c8c98a2,3M-CPSEED,sub-08,changed_value,unmatched,
+965f897104c6779393,3M-CPSEED,sub-08,early_100ms,shifted,-50.0
+431feefa24a00025df,3M-CPSEED,sub-09,outside,out_of_range,
+f1cbb22501dc60e256,3M-CPSEED,sub-09,boundary,boundary_crossing,
+47a291c161fdb25bf4,3M-CPSEED,sub-09,late_100ms,shifted,50.0
+f3ab04c62260b03449,3M-CPSEED,sub-09,early_one,shifted,-1.0
+95b1bfab50a26dcffd,3M-CPSEED,sub-09,late_one,shifted,1.0
+52ef5d5dca071bc1ce,3M-CPSEED,sub-09,origin_reset,shifted,250.0
+80c588fc075d28796d,3M-CPSEED,sub-09,origin_reset,shifted,250.0
+fd61208f4b5b5dcb47,3M-CPSEED,sub-09,duplicate,ambiguous,
+ead1785894c2bd44ec,3M-CPSEED,sub-09,outside,out_of_range,
+5c892c6b021ae4b1db,3M-CPSEED,sub-09,late_100ms,shifted,50.0
+c8329098454e67edc3,3M-CPSEED,sub-09,late_one,shifted,1.0
+3835dbf4452436dba5,3M-CPSEED,sub-09,outside,out_of_range,
+c17e21f2aa1cf5b882,3M-CPSEED,sub-09,late_100ms,shifted,50.0
+c03be72e574d7a39d6,3M-CPSEED,sub-09,changed_value,unmatched,
+988d46720e289f5e64,3M-CPSEED,sub-09,early_one,shifted,-1.0
+094efc6a847370539a,3M-CPSEED,sub-09,boundary,boundary_crossing,
+ace8e9bdd0d02f81a1,3M-CPSEED,sub-09,early_100ms,shifted,-50.0
+ea640ebe66c8cd7e86,3M-CPSEED,sub-09,early_100ms,shifted,-50.0
+3729d8d3b071ea9b2e,3M-CPSEED,sub-09,intact,agree,0.0
+78ffca957709294655,3M-CPSEED,sub-09,late_one,shifted,1.0
+d008d469b73ad07290,3M-CPSEED,sub-09,intact,agree,0.0
+f59f22cd9fe1bc0cab,3M-CPSEED,sub-09,duplicate,ambiguous,
+b94e1c91a12b5251b5,3M-CPSEED,sub-09,changed_value,unmatched,
+7e198539b6b72f2705,3M-CPSEED,sub-09,boundary,boundary_crossing,
+fac0aef26cc57ac802,3M-CPSEED,sub-09,intact,agree,0.0
+ff545beb2dff1b0642,3M-CPSEED,sub-09,early_one,shifted,-1.0
+dd07e856da42ad92f2,3M-CPSEED,sub-09,duplicate,ambiguous,
+989647b15ad0454cd1,3M-CPSEED,sub-09,changed_value,unmatched,
+2344a16dc42de7fc1d,3M-CPSEED,sub-09,early_100ms,shifted,-50.0
+b13bd892953538e91a,3M-CPSEED,sub-09,origin_reset,shifted,250.0
+f924a65d4445c32d68,3M-CPSEED,sub-10,late_one,shifted,1.0
+66f6ec96f92b5b4fe4,3M-CPSEED,sub-10,late_100ms,shifted,50.0
+a0ebf1fe46742395e6,3M-CPSEED,sub-10,intact,agree,0.0
+aa1a1e7f91c33bbb03,3M-CPSEED,sub-10,origin_reset,shifted,250.0
+7e264c6214a1a07646,3M-CPSEED,sub-10,origin_reset,shifted,250.0
+123745dbc9dd6d8b7b,3M-CPSEED,sub-10,boundary,boundary_crossing,
+667d11812bc7c49233,3M-CPSEED,sub-10,changed_value,unmatched,
+e1d9579bdc01e3d4bc,3M-CPSEED,sub-10,early_one,shifted,-1.0
+a1ce667f56b2ffc89b,3M-CPSEED,sub-10,late_100ms,shifted,50.0
+9201dbeb3974a68338,3M-CPSEED,sub-10,origin_reset,shifted,250.0
+e0fdd3351d94bc8fe3,3M-CPSEED,sub-10,boundary,boundary_crossing,
+4f90f4cc71ffad172c,3M-CPSEED,sub-10,outside,out_of_range,
+2fae60e6364d9938f7,3M-CPSEED,sub-10,early_one,shifted,-1.0
+b996ef457074dd6584,3M-CPSEED,sub-10,changed_value,unmatched,
+a6ff4dc53fbe399606,3M-CPSEED,sub-10,early_one,shifted,-1.0
+795a3c24c0ba4600c3,3M-CPSEED,sub-10,intact,agree,0.0
+0aa29dad202544fbeb,3M-CPSEED,sub-10,early_100ms,shifted,-50.0
+9cd7b1c578a78d9a30,3M-CPSEED,sub-10,late_one,shifted,1.0
+fbc7fcefffa321fbdd,3M-CPSEED,sub-10,outside,out_of_range,
+e7ef003dc028982409,3M-CPSEED,sub-10,intact,agree,0.0
+0a8a6b4206b725f92b,3M-CPSEED,sub-10,late_100ms,shifted,50.0
+11afc9a2d9bfe98b51,3M-CPSEED,sub-10,early_100ms,shifted,-50.0
+86013482318f1457af,3M-CPSEED,sub-10,early_100ms,shifted,-50.0
+f271362f616d4a042c,3M-CPSEED,sub-10,changed_value,unmatched,
+8469d52dd060544980,3M-CPSEED,sub-10,outside,out_of_range,
+0bb17237283e6b7215,3M-CPSEED,sub-10,duplicate,ambiguous,
+fd500b29e46c997394,3M-CPSEED,sub-10,duplicate,ambiguous,
+de579affeefb36495d,3M-CPSEED,sub-10,boundary,boundary_crossing,
+fc76313f85a68e44df,3M-CPSEED,sub-10,duplicate,ambiguous,
+8ba34cd3a3eeeee641,3M-CPSEED,sub-10,late_one,shifted,1.0
+b86919b1a823f0723f,3M-CPSEED,sub-11,duplicate,ambiguous,
+9ccf2ffdaefc13762e,3M-CPSEED,sub-11,outside,out_of_range,
+a032e56c859498f9c6,3M-CPSEED,sub-11,early_one,shifted,-1.0
+f1eb3c71ae98214164,3M-CPSEED,sub-11,changed_value,unmatched,
+98f2b440903079b0cd,3M-CPSEED,sub-11,boundary,boundary_crossing,
+e2011096f79cbc6cd6,3M-CPSEED,sub-11,late_100ms,shifted,50.0
+bf350c9befa536eaec,3M-CPSEED,sub-11,duplicate,ambiguous,
+98244fb67449f08f43,3M-CPSEED,sub-11,origin_reset,shifted,250.0
+e11b96340de8cce763,3M-CPSEED,sub-11,late_one,shifted,1.0
+59917ceeb421b5920f,3M-CPSEED,sub-11,boundary,boundary_crossing,
+4315fa0728f25b7f61,3M-CPSEED,sub-11,early_100ms,shifted,-50.0
+26ea08bb66fc189ea2,3M-CPSEED,sub-11,late_one,shifted,1.0
+5b7cb1720238d23b01,3M-CPSEED,sub-11,intact,agree,0.0
+475975e35620634435,3M-CPSEED,sub-11,changed_value,unmatched,
+af154fce52d1ef85ad,3M-CPSEED,sub-11,late_100ms,shifted,50.0
+a8c0fddf1fe31e1387,3M-CPSEED,sub-11,late_100ms,shifted,50.0
+cd9178410c4137f8bf,3M-CPSEED,sub-11,changed_value,unmatched,
+d8592010e0c370a091,3M-CPSEED,sub-11,late_one,shifted,1.0
+62bb123527b5e1d45b,3M-CPSEED,sub-11,outside,out_of_range,
+5377964fdcd0936c87,3M-CPSEED,sub-11,early_one,shifted,-1.0
+245683cc9dd9d11c82,3M-CPSEED,sub-11,early_one,shifted,-1.0
+12b89818bc1412e02b,3M-CPSEED,sub-11,origin_reset,shifted,250.0
+500f65f5a734c6cf0d,3M-CPSEED,sub-11,intact,agree,0.0
+f4db4e11ae022df0ff,3M-CPSEED,sub-11,outside,out_of_range,
+85042b472bc309b48f,3M-CPSEED,sub-11,boundary,boundary_crossing,
+abcf0464b180d0f8e9,3M-CPSEED,sub-11,early_100ms,shifted,-50.0
+e4ba75f58f67381a3f,3M-CPSEED,sub-11,duplicate,ambiguous,
+6ceb44411ed772e4cb,3M-CPSEED,sub-11,early_100ms,shifted,-50.0
+918288a816558f157d,3M-CPSEED,sub-11,origin_reset,shifted,250.0
+2d9ba22fba51e1112a,3M-CPSEED,sub-11,intact,agree,0.0
+113676676426ed8e74,3M-CPSEED,sub-12,outside,out_of_range,
+1b09de82161eb5fb7d,3M-CPSEED,sub-12,origin_reset,shifted,250.0
+753df9fa4522d69417,3M-CPSEED,sub-12,origin_reset,shifted,250.0
+91c33629dfbd3663cd,3M-CPSEED,sub-12,early_100ms,shifted,-50.0
+f0584f1c769fdde752,3M-CPSEED,sub-12,changed_value,unmatched,
+0d37552af84fd1f55b,3M-CPSEED,sub-12,early_one,shifted,-1.0
+7cde43a6597e58139f,3M-CPSEED,sub-12,intact,agree,0.0
+b0c6316d93d0a98262,3M-CPSEED,sub-12,duplicate,ambiguous,
+3ef7cba35befcb8ed3,3M-CPSEED,sub-12,boundary,boundary_crossing,
+8e16208fdd8821239e,3M-CPSEED,sub-12,boundary,boundary_crossing,
+dc54ad1435769c4242,3M-CPSEED,sub-12,changed_value,unmatched,
+59ef1e8d0712270e98,3M-CPSEED,sub-12,duplicate,ambiguous,
+a77bc482e2270bc0db,3M-CPSEED,sub-12,duplicate,ambiguous,
+ec5fd1ddf18f831157,3M-CPSEED,sub-12,early_100ms,shifted,-50.0
+9a281690e129aa52e4,3M-CPSEED,sub-12,late_one,shifted,1.0
+1f052d4a59aceafb18,3M-CPSEED,sub-12,intact,agree,0.0
+c8ee133c389e2d6330,3M-CPSEED,sub-12,early_one,shifted,-1.0
+871ccf844285d0cb2a,3M-CPSEED,sub-12,early_100ms,shifted,-50.0
+f767e9c6e6bf443490,3M-CPSEED,sub-12,outside,out_of_range,
+9bb2204a83aaf70577,3M-CPSEED,sub-12,early_one,shifted,-1.0
+46dee0a17c9d9f6c72,3M-CPSEED,sub-12,late_100ms,shifted,50.0
+f6a87b94a250a09e7c,3M-CPSEED,sub-12,intact,agree,0.0
+70a5a6ef5049fd06d6,3M-CPSEED,sub-12,late_one,shifted,1.0
+04a04948dc015de8e0,3M-CPSEED,sub-12,origin_reset,shifted,250.0
+59e2fd041341a6e41a,3M-CPSEED,sub-12,late_100ms,shifted,50.0
+7100897fe0ce519928,3M-CPSEED,sub-12,changed_value,unmatched,
+a398d26879fab1a81a,3M-CPSEED,sub-12,boundary,boundary_crossing,
+6b2d27c6c195c3bf1c,3M-CPSEED,sub-12,late_one,shifted,1.0
+e01d041a55cfc3262a,3M-CPSEED,sub-12,outside,out_of_range,
+cac55bfe2ed48f0003,3M-CPSEED,sub-12,late_100ms,shifted,50.0
+f72709acaa907f075c,3M-CPSEED,sub-13,late_one,shifted,1.0
+ed02703999a2cdfb40,3M-CPSEED,sub-13,changed_value,unmatched,
+fc26123f8b6abfdf9d,3M-CPSEED,sub-13,boundary,boundary_crossing,
+e292e2650463f68182,3M-CPSEED,sub-13,duplicate,ambiguous,
+ff97eb247d5df4b20b,3M-CPSEED,sub-13,early_one,shifted,-1.0
+e93a06f4b847ab329b,3M-CPSEED,sub-13,origin_reset,shifted,250.0
+aed7e224ea1a04c4b8,3M-CPSEED,sub-13,late_100ms,shifted,50.0
+d8c94e7559f504615c,3M-CPSEED,sub-13,late_100ms,shifted,50.0
+9f54433239aed0a9f6,3M-CPSEED,sub-13,late_one,shifted,1.0
+af987b15353e6749ae,3M-CPSEED,sub-13,early_one,shifted,-1.0
+f2d368bc75fc24f6a5,3M-CPSEED,sub-13,early_100ms,shifted,-50.0
+184a4f9ee48549f0d3,3M-CPSEED,sub-13,outside,out_of_range,
+25bba4d28a9534d46b,3M-CPSEED,sub-13,changed_value,unmatched,
+0e6e1e8aeee96666a6,3M-CPSEED,sub-13,duplicate,ambiguous,
+f4dda12426e45ec7a7,3M-CPSEED,sub-13,boundary,boundary_crossing,
+e945279b18e38c64e7,3M-CPSEED,sub-13,late_100ms,shifted,50.0
+265c17a038075b6e18,3M-CPSEED,sub-13,intact,agree,0.0
+4a98f9282661408c6c,3M-CPSEED,sub-13,early_one,shifted,-1.0
+deb3fa7018063eeb07,3M-CPSEED,sub-13,early_100ms,shifted,-50.0
+c1e5f9588b67825dc4,3M-CPSEED,sub-13,boundary,boundary_crossing,
+96da4eccf3b600cb8e,3M-CPSEED,sub-13,intact,agree,0.0
+02c437c36a1819211e,3M-CPSEED,sub-13,outside,out_of_range,
+596e26c634f7d7ef33,3M-CPSEED,sub-13,early_100ms,shifted,-50.0
+f2c15b6fecb22db392,3M-CPSEED,sub-13,outside,out_of_range,
+8a940529a7e8513b7d,3M-CPSEED,sub-13,late_one,shifted,1.0
+81e7dfa2fb95610acf,3M-CPSEED,sub-13,intact,agree,0.0
+9d86ab07a031c66183,3M-CPSEED,sub-13,changed_value,unmatched,
+ee77ea68f82f37e8bd,3M-CPSEED,sub-13,origin_reset,shifted,250.0
+8b949fc597180252dd,3M-CPSEED,sub-13,origin_reset,shifted,250.0
+f8aac9828d54c4c7d0,3M-CPSEED,sub-13,duplicate,ambiguous,
+6f5f68534e93698a37,3M-CPSEED,sub-14,outside,out_of_range,
+b1c1f20fee56e12214,3M-CPSEED,sub-14,boundary,boundary_crossing,
+2c9ebb5c9682576e53,3M-CPSEED,sub-14,late_one,shifted,1.0
+bda4e2ae60d0b3953e,3M-CPSEED,sub-14,late_one,shifted,1.0
+e82a9eb27faefa4121,3M-CPSEED,sub-14,early_100ms,shifted,-50.0
+e56f37379ec939040f,3M-CPSEED,sub-14,changed_value,unmatched,
+6e718fcd8258765b7f,3M-CPSEED,sub-14,late_one,shifted,1.0
+b81b23cd64e42de780,3M-CPSEED,sub-14,late_100ms,shifted,50.0
+2a90c41a82381fa957,3M-CPSEED,sub-14,outside,out_of_range,
+600df73e7aefd38d0d,3M-CPSEED,sub-14,early_one,shifted,-1.0
+78c36325add5784ed3,3M-CPSEED,sub-14,duplicate,ambiguous,
+395653c1c20aea3015,3M-CPSEED,sub-14,late_100ms,shifted,50.0
+3b0ec6f02426b01c8a,3M-CPSEED,sub-14,origin_reset,shifted,250.0
+baf364dd940555c245,3M-CPSEED,sub-14,early_one,shifted,-1.0
+d59f62da9e24a69261,3M-CPSEED,sub-14,boundary,boundary_crossing,
+969d9d24e30e817b84,3M-CPSEED,sub-14,boundary,boundary_crossing,
+dffa40b7a6182808a5,3M-CPSEED,sub-14,changed_value,unmatched,
+5ab9d98e3bcb8ce323,3M-CPSEED,sub-14,changed_value,unmatched,
+48a8f2771370ce25a1,3M-CPSEED,sub-14,early_one,shifted,-1.0
+e2b53af2754518b44a,3M-CPSEED,sub-14,intact,agree,0.0
+6b769c7dc12aa958ee,3M-CPSEED,sub-14,duplicate,ambiguous,
+b647dd5306cb6c7a4c,3M-CPSEED,sub-14,origin_reset,shifted,250.0
+710678886788e20f07,3M-CPSEED,sub-14,early_100ms,shifted,-50.0
+287c3232580bb367f9,3M-CPSEED,sub-14,outside,out_of_range,
+b561c7f5f478a77a6e,3M-CPSEED,sub-14,origin_reset,shifted,250.0
+c039fd3db126af938e,3M-CPSEED,sub-14,late_100ms,shifted,50.0
+a6c021edae77a65588,3M-CPSEED,sub-14,intact,agree,0.0
+3076cd723f08ef6bf4,3M-CPSEED,sub-14,early_100ms,shifted,-50.0
+c0cd0ca55c5ffa6079,3M-CPSEED,sub-14,intact,agree,0.0
+044e13373ffddca47c,3M-CPSEED,sub-14,duplicate,ambiguous,
+c18de20f60607baf96,3M-CPSEED,sub-16,outside,out_of_range,
+b7d03e746a8fabc92c,3M-CPSEED,sub-16,origin_reset,shifted,500.0
+8ead347582c3de0120,3M-CPSEED,sub-16,origin_reset,shifted,500.0
+020f61519e93669fae,3M-CPSEED,sub-16,boundary,boundary_crossing,
+19b822702597f0db18,3M-CPSEED,sub-16,early_100ms,shifted,-100.0
+f044df14c0da6a4eaf,3M-CPSEED,sub-16,early_100ms,shifted,-100.0
+745048e2b2be3c9d29,3M-CPSEED,sub-16,late_one,shifted,1.0
+e45cb5974a170ecc0b,3M-CPSEED,sub-16,origin_reset,shifted,500.0
+2beec0e61956d78c86,3M-CPSEED,sub-16,duplicate,ambiguous,
+e52bf68175d5a299fd,3M-CPSEED,sub-16,early_100ms,shifted,-100.0
+a7d70283de751e543c,3M-CPSEED,sub-16,intact,agree,0.0
+57095be168654de023,3M-CPSEED,sub-16,changed_value,unmatched,
+ab56bfb023c6606bf0,3M-CPSEED,sub-16,late_one,shifted,1.0
+4a20ec4f373965bf91,3M-CPSEED,sub-16,early_one,shifted,-1.0
+938712598dc23e4a93,3M-CPSEED,sub-16,intact,agree,0.0
+22b33daf6b30ef6bbe,3M-CPSEED,sub-16,boundary,boundary_crossing,
+d0a47a16b82e95d0b5,3M-CPSEED,sub-16,late_one,shifted,1.0
+425f156526107c671e,3M-CPSEED,sub-16,early_one,shifted,-1.0
+02ad03aada2b5a633b,3M-CPSEED,sub-16,outside,out_of_range,
+86ed5388559345a5c3,3M-CPSEED,sub-16,duplicate,ambiguous,
+77378f3ab1f021b08b,3M-CPSEED,sub-16,changed_value,unmatched,
+94ff9c645f5c8bf19e,3M-CPSEED,sub-16,early_one,shifted,-1.0
+e582c88f23099df0f0,3M-CPSEED,sub-16,late_100ms,shifted,100.0
+cdaaa6a4f7b86f0373,3M-CPSEED,sub-16,intact,agree,0.0
+99de4e2bfa124d58c1,3M-CPSEED,sub-16,outside,out_of_range,
+4d7d35fc69ab30a785,3M-CPSEED,sub-16,boundary,boundary_crossing,
+9e6020a2ff663083e4,3M-CPSEED,sub-16,late_100ms,shifted,100.0
+1edb337c9d2e1cd528,3M-CPSEED,sub-16,late_100ms,shifted,100.0
+85165c165981eb151b,3M-CPSEED,sub-16,changed_value,unmatched,
+28af1e511a34522901,3M-CPSEED,sub-16,duplicate,ambiguous,
+d0742a58a576ac3ab5,3M-CPSEED,sub-17,late_100ms,shifted,100.0
+70cd194fc6d667d55e,3M-CPSEED,sub-17,changed_value,unmatched,
+fd36d9259e1ef4067f,3M-CPSEED,sub-17,changed_value,unmatched,
+8f0fbe85d6afaf3cbd,3M-CPSEED,sub-17,duplicate,ambiguous,
+1982dcae605fa7a318,3M-CPSEED,sub-17,late_one,shifted,1.0
+cb585417c0c803d2b9,3M-CPSEED,sub-17,early_one,shifted,-1.0
+a0ed2883060d6678ef,3M-CPSEED,sub-17,outside,out_of_range,
+483cbf40a703a0cb3e,3M-CPSEED,sub-17,early_one,shifted,-1.0
+2251f975cc06a973ae,3M-CPSEED,sub-17,late_100ms,shifted,100.0
+2cd45e137e3f1e33f9,3M-CPSEED,sub-17,late_one,shifted,1.0
+1624e87a1ce65895e1,3M-CPSEED,sub-17,changed_value,unmatched,
+14172d1766adfca041,3M-CPSEED,sub-17,early_100ms,shifted,-100.0
+5581e3ed36a5bab90e,3M-CPSEED,sub-17,early_100ms,shifted,-100.0
+a22076fe1f7a0fb8dc,3M-CPSEED,sub-17,duplicate,ambiguous,
+3361f53946aa3a7aa9,3M-CPSEED,sub-17,intact,agree,0.0
+dfd467d9b6ce8c5192,3M-CPSEED,sub-17,outside,out_of_range,
+f823c2d6802ad531ee,3M-CPSEED,sub-17,early_one,shifted,-1.0
+058c2d62c0d5866c59,3M-CPSEED,sub-17,boundary,boundary_crossing,
+0c217600204dd1e80e,3M-CPSEED,sub-17,boundary,boundary_crossing,
+c85b7ee63eb308e8e1,3M-CPSEED,sub-17,late_one,shifted,1.0
+4060bd889bcdeb5029,3M-CPSEED,sub-17,origin_reset,shifted,500.0
+a6423d42b21ba2d9eb,3M-CPSEED,sub-17,late_100ms,shifted,100.0
+4c4862a290233c4fe6,3M-CPSEED,sub-17,intact,agree,0.0
+8abce0245d4ed22e89,3M-CPSEED,sub-17,boundary,boundary_crossing,
+cab413e5785e0f0970,3M-CPSEED,sub-17,origin_reset,shifted,500.0
+57b452bb483d694201,3M-CPSEED,sub-17,origin_reset,shifted,500.0
+bf99e620c096e3832e,3M-CPSEED,sub-17,early_100ms,shifted,-100.0
+6c84168554818de7f5,3M-CPSEED,sub-17,duplicate,ambiguous,
+86956c70720aa110b2,3M-CPSEED,sub-17,intact,agree,0.0
+549bc02dd498294dd4,3M-CPSEED,sub-17,outside,out_of_range,
+61cf8a3fd9d200435b,3M-CPSEED,sub-18,late_one,shifted,1.0
+893b62b93c5efdc5e2,3M-CPSEED,sub-18,changed_value,unmatched,
+b71c59032723ff7d72,3M-CPSEED,sub-18,boundary,boundary_crossing,
+24aacee5a8d4e33696,3M-CPSEED,sub-18,intact,agree,0.0
+eb38c82526307dcd5b,3M-CPSEED,sub-18,duplicate,ambiguous,
+c0139c716a9953956a,3M-CPSEED,sub-18,origin_reset,shifted,500.0
+ec96e668898e696fd3,3M-CPSEED,sub-18,intact,agree,0.0
+26dda14bc745637287,3M-CPSEED,sub-18,late_one,shifted,1.0
+6f7a282b0e15d4a0bf,3M-CPSEED,sub-18,outside,out_of_range,
+dd29eb05c3269edd54,3M-CPSEED,sub-18,outside,out_of_range,
+b4da9448d39fede819,3M-CPSEED,sub-18,boundary,boundary_crossing,
+cd9c1b0b437a98bef8,3M-CPSEED,sub-18,early_one,shifted,-1.0
+ad1a5d7f4f73aab510,3M-CPSEED,sub-18,early_one,shifted,-1.0
+22a82ae69f785e148e,3M-CPSEED,sub-18,duplicate,ambiguous,
+cec64ebc9e4ffed8f3,3M-CPSEED,sub-18,late_100ms,shifted,100.0
+fea305e9a07595ebe0,3M-CPSEED,sub-18,origin_reset,shifted,500.0
+9670c189627d59c3c1,3M-CPSEED,sub-18,outside,out_of_range,
+c7774c46be05b9b55c,3M-CPSEED,sub-18,changed_value,unmatched,
+99397659db0ba2935e,3M-CPSEED,sub-18,intact,agree,0.0
+b0dea42a9d37f1c0d3,3M-CPSEED,sub-18,early_100ms,shifted,-100.0
+5a2f6c9c1ed39b7781,3M-CPSEED,sub-18,early_100ms,shifted,-100.0
+aeebcbf76ae4f8accb,3M-CPSEED,sub-18,duplicate,ambiguous,
+1e5db23c4220b11662,3M-CPSEED,sub-18,late_one,shifted,1.0
+141304a928af4ee724,3M-CPSEED,sub-18,late_100ms,shifted,100.0
+52616dcbee7d2f8202,3M-CPSEED,sub-18,boundary,boundary_crossing,
+5e06d6acc3b9ebd2fc,3M-CPSEED,sub-18,early_one,shifted,-1.0
+15b267c00b0270e5b9,3M-CPSEED,sub-18,early_100ms,shifted,-100.0
+b7445c89dfce549b8a,3M-CPSEED,sub-18,changed_value,unmatched,
+d84e39167d1995052d,3M-CPSEED,sub-18,late_100ms,shifted,100.0
+3212f4cb88660a98a9,3M-CPSEED,sub-18,origin_reset,shifted,500.0
+832e125df0d1f32c68,3M-CPSEED,sub-19,intact,agree,0.0
+988176164a802af309,3M-CPSEED,sub-19,origin_reset,shifted,500.0
+3c3afafaafce0888e1,3M-CPSEED,sub-19,late_one,shifted,1.0
+23a54d1cfd1db15b41,3M-CPSEED,sub-19,late_100ms,shifted,100.0
+31efdad1476e57f341,3M-CPSEED,sub-19,changed_value,unmatched,
+5abe25e99951821912,3M-CPSEED,sub-19,duplicate,ambiguous,
+5e4341f647cd237f3f,3M-CPSEED,sub-19,duplicate,ambiguous,
+c199d378165f3b9a92,3M-CPSEED,sub-19,intact,agree,0.0
+02a0523d89bbccb508,3M-CPSEED,sub-19,late_100ms,shifted,100.0
+5dd83bbb24aa844874,3M-CPSEED,sub-19,duplicate,ambiguous,
+f6be06e9e7ddae26cf,3M-CPSEED,sub-19,origin_reset,shifted,500.0
+190e8738bd95620bba,3M-CPSEED,sub-19,early_100ms,shifted,-100.0
+f932303cb142fab1e5,3M-CPSEED,sub-19,boundary,boundary_crossing,
+80a52f9e0133b5f708,3M-CPSEED,sub-19,late_100ms,shifted,100.0
+d941c4318e6cf50afb,3M-CPSEED,sub-19,late_one,shifted,1.0
+e9a2ec7a514013ec1e,3M-CPSEED,sub-19,intact,agree,0.0
+5b6045526400eaa894,3M-CPSEED,sub-19,early_one,shifted,-1.0
+8744fd74727af4cd2b,3M-CPSEED,sub-19,origin_reset,shifted,500.0
+7914d047c82af8895f,3M-CPSEED,sub-19,outside,out_of_range,
+c7bd5a5a242cf4a72f,3M-CPSEED,sub-19,early_one,shifted,-1.0
+544c742de9a8783a0a,3M-CPSEED,sub-19,early_100ms,shifted,-100.0
+367ca23a8d4ffe2016,3M-CPSEED,sub-19,boundary,boundary_crossing,
+dc390a18d01bfc7bef,3M-CPSEED,sub-19,changed_value,unmatched,
+0d5b666624e883961e,3M-CPSEED,sub-19,outside,out_of_range,
+098fb35e939da1b84b,3M-CPSEED,sub-19,early_100ms,shifted,-100.0
+d6bbce3b4f3a1a92e7,3M-CPSEED,sub-19,changed_value,unmatched,
+dd5fd835ef15ac9df2,3M-CPSEED,sub-19,boundary,boundary_crossing,
+696198c1bda599d4fb,3M-CPSEED,sub-19,early_one,shifted,-1.0
+b197a1d360866a2b92,3M-CPSEED,sub-19,late_one,shifted,1.0
+a7b4bd9a474fdb0f5c,3M-CPSEED,sub-19,outside,out_of_range,
+b6b28c11528c51e588,3M-CPSEED,sub-20,late_100ms,shifted,100.0
+7f0b9424c9ba8f5a18,3M-CPSEED,sub-20,early_100ms,shifted,-100.0
+5d25d99b9dce9e7a00,3M-CPSEED,sub-20,early_100ms,shifted,-100.0
+2759e6f2e5d0534d76,3M-CPSEED,sub-20,early_one,shifted,-1.0
+6e91d60f63c5f7a815,3M-CPSEED,sub-20,boundary,boundary_crossing,
+090dca8e3b5c196912,3M-CPSEED,sub-20,duplicate,ambiguous,
+6743b098412fd19365,3M-CPSEED,sub-20,late_one,shifted,1.0
+70233e73ba4db18fce,3M-CPSEED,sub-20,changed_value,unmatched,
+1c81a85544c1b27198,3M-CPSEED,sub-20,duplicate,ambiguous,
+d8f8b045f933993e35,3M-CPSEED,sub-20,origin_reset,shifted,500.0
+af7caaf980695f0182,3M-CPSEED,sub-20,early_100ms,shifted,-100.0
+3b14301695fc26a60a,3M-CPSEED,sub-20,late_one,shifted,1.0
+6da778b40b42eb47d9,3M-CPSEED,sub-20,duplicate,ambiguous,
+1c5c49f650726ad85e,3M-CPSEED,sub-20,intact,agree,0.0
+37b5984bf2aeaea832,3M-CPSEED,sub-20,outside,out_of_range,
+4416a0801f69a2e912,3M-CPSEED,sub-20,boundary,boundary_crossing,
+64f105cd4f771658c9,3M-CPSEED,sub-20,intact,agree,0.0
+7ac0ccd902822e4bee,3M-CPSEED,sub-20,boundary,boundary_crossing,
+aa1d82340e0f46f2c9,3M-CPSEED,sub-20,intact,agree,0.0
+45bc121be021211c8a,3M-CPSEED,sub-20,origin_reset,shifted,500.0
+a970c5d2d9b1ad29ef,3M-CPSEED,sub-20,changed_value,unmatched,
+b7e0d3921877b658fb,3M-CPSEED,sub-20,late_one,shifted,1.0
+f8809d3f6fbcb3df93,3M-CPSEED,sub-20,late_100ms,shifted,100.0
+fc6cbcf8fafeaa5099,3M-CPSEED,sub-20,early_one,shifted,-1.0
+5843e124b7e84cab43,3M-CPSEED,sub-20,early_one,shifted,-1.0
+7abd2d61ea0e8179fe,3M-CPSEED,sub-20,late_100ms,shifted,100.0
+01c4f7931165cef320,3M-CPSEED,sub-20,origin_reset,shifted,500.0
+ed3d33e593ae5be20c,3M-CPSEED,sub-20,outside,out_of_range,
+9f23a0833492d889b9,3M-CPSEED,sub-20,changed_value,unmatched,
+bac090f25f86b69bcd,3M-CPSEED,sub-20,outside,out_of_range,
+1ba475b3b0f65442b7,UGR-MINDVOICE,sub-01,early_one,shifted,-1.0
+216dfa5a47e7e4f514,UGR-MINDVOICE,sub-01,changed_value,unmatched,
+87293e04c533eca65e,UGR-MINDVOICE,sub-01,early_100ms,shifted,-100.0
+adb9cfc0a53f380dc0,UGR-MINDVOICE,sub-01,duplicate,ambiguous,
+653c0c1c351b44f1dc,UGR-MINDVOICE,sub-01,changed_value,unmatched,
+b9482f4bf68b7176f9,UGR-MINDVOICE,sub-01,origin_reset,shifted,500.0
+5ce0d6da9e534909f0,UGR-MINDVOICE,sub-01,origin_reset,shifted,500.0
+631efaa67f2988332a,UGR-MINDVOICE,sub-01,outside,out_of_range,
+907cf9d2de115e9ea1,UGR-MINDVOICE,sub-01,changed_value,unmatched,
+a251b4bf6bedddab1e,UGR-MINDVOICE,sub-01,boundary,boundary_crossing,
+a10eb5b760653c9978,UGR-MINDVOICE,sub-01,late_one,shifted,1.0
+7f1a55686029999586,UGR-MINDVOICE,sub-01,late_100ms,shifted,100.0
+1935c980e82c3f907b,UGR-MINDVOICE,sub-01,duplicate,ambiguous,
+7d244cef49b5307738,UGR-MINDVOICE,sub-01,late_one,shifted,1.0
+3467ae51c1c2a3b781,UGR-MINDVOICE,sub-01,late_100ms,shifted,100.0
+e2237a954b563b9783,UGR-MINDVOICE,sub-01,boundary,boundary_crossing,
+d4c8e63b488b3c7f7c,UGR-MINDVOICE,sub-01,early_one,shifted,-1.0
+1276c18f66d4c975f6,UGR-MINDVOICE,sub-01,intact,agree,0.0
+df595e8b3908ab384c,UGR-MINDVOICE,sub-01,late_one,shifted,1.0
+821f677bf5dd33b1ca,UGR-MINDVOICE,sub-01,late_100ms,shifted,100.0
+21a4995bf2faaa5087,UGR-MINDVOICE,sub-01,outside,out_of_range,
+e26158836872d015e4,UGR-MINDVOICE,sub-01,duplicate,ambiguous,
+58309d52d492e200ee,UGR-MINDVOICE,sub-01,outside,out_of_range,
+13bf91117ba929f7ee,UGR-MINDVOICE,sub-01,early_100ms,shifted,-100.0
+7b04e513522fda0433,UGR-MINDVOICE,sub-01,early_100ms,shifted,-100.0
+ac89c31c64893cb063,UGR-MINDVOICE,sub-01,origin_reset,shifted,500.0
+1fbb0e97aeffe93b06,UGR-MINDVOICE,sub-01,intact,agree,0.0
+779e8fd42a98504a4d,UGR-MINDVOICE,sub-01,intact,agree,0.0
+55b7756b1df926dabe,UGR-MINDVOICE,sub-01,boundary,boundary_crossing,
+1c61ada7bb290883fe,UGR-MINDVOICE,sub-01,early_one,shifted,-1.0
+916a1e2c67ef09298b,UGR-MINDVOICE,sub-02,boundary,boundary_crossing,
+173676cef4f5623bff,UGR-MINDVOICE,sub-02,origin_reset,shifted,500.0
+83bc9a3b3dfe93f3fc,UGR-MINDVOICE,sub-02,early_one,shifted,-1.0
+1f298f1942fb750746,UGR-MINDVOICE,sub-02,early_100ms,shifted,-100.0
+5b54ba4d8d9d795e0a,UGR-MINDVOICE,sub-02,outside,out_of_range,
+02dd000ff5e79b0155,UGR-MINDVOICE,sub-02,early_one,shifted,-1.0
+c3ccb6bdce095ec8f0,UGR-MINDVOICE,sub-02,late_100ms,shifted,100.0
+e7c57eae1cece9a4d6,UGR-MINDVOICE,sub-02,early_one,shifted,-1.0
+47079b4278684ffa44,UGR-MINDVOICE,sub-02,origin_reset,shifted,500.0
+cf521c3960785ac38f,UGR-MINDVOICE,sub-02,intact,agree,0.0
+39d2afe96910b4c1d9,UGR-MINDVOICE,sub-02,duplicate,ambiguous,
+5b625cf651b939aaf7,UGR-MINDVOICE,sub-02,changed_value,unmatched,
+ae44cbfcab06c7e0fb,UGR-MINDVOICE,sub-02,outside,out_of_range,
+8102f2d7fd809c7d77,UGR-MINDVOICE,sub-02,boundary,boundary_crossing,
+a9b5ecec77c50a21f3,UGR-MINDVOICE,sub-02,early_100ms,shifted,-100.0
+bc4faee94252545b5e,UGR-MINDVOICE,sub-02,late_100ms,shifted,100.0
+745ca4b4c3de537ab1,UGR-MINDVOICE,sub-02,origin_reset,shifted,500.0
+3db513566abd2ab596,UGR-MINDVOICE,sub-02,early_100ms,shifted,-100.0
+07b51e0df894d0c502,UGR-MINDVOICE,sub-02,changed_value,unmatched,
+bba229d4011f9d527c,UGR-MINDVOICE,sub-02,intact,agree,0.0
+e2731abef630a7f3b8,UGR-MINDVOICE,sub-02,duplicate,ambiguous,
+00196f818989be7464,UGR-MINDVOICE,sub-02,outside,out_of_range,
+47158a90791d979680,UGR-MINDVOICE,sub-02,changed_value,unmatched,
+fc01adbcd486f1111c,UGR-MINDVOICE,sub-02,late_one,shifted,1.0
+ef3a53bfd0b468a0cc,UGR-MINDVOICE,sub-02,duplicate,ambiguous,
+27b55274039fb84fb6,UGR-MINDVOICE,sub-02,late_100ms,shifted,100.0
+67a5a51f4e85e5e2a8,UGR-MINDVOICE,sub-02,late_one,shifted,1.0
+1d10423734f7a72478,UGR-MINDVOICE,sub-02,intact,agree,0.0
+1f330bde819286bdd1,UGR-MINDVOICE,sub-02,boundary,boundary_crossing,
+a72167c37d5394574f,UGR-MINDVOICE,sub-02,late_one,shifted,1.0
+5b00037d2d8994ebf0,UGR-MINDVOICE,sub-03,origin_reset,shifted,500.0
+c85148aa2ec828e5dc,UGR-MINDVOICE,sub-03,early_100ms,shifted,-100.0
+ffa6e7d96efb2ca169,UGR-MINDVOICE,sub-03,changed_value,unmatched,
+e8e97a2e0132e95187,UGR-MINDVOICE,sub-03,boundary,boundary_crossing,
+39331664fc62aad241,UGR-MINDVOICE,sub-03,boundary,boundary_crossing,
+b7e44438cca5eadc08,UGR-MINDVOICE,sub-03,outside,out_of_range,
+21c0bfc075608eb10a,UGR-MINDVOICE,sub-03,early_one,shifted,-1.0
+e9c0ae33021e64ed74,UGR-MINDVOICE,sub-03,duplicate,ambiguous,
+465abf85164311450c,UGR-MINDVOICE,sub-03,late_100ms,shifted,100.0
+a965f4bc3bc2fb09a1,UGR-MINDVOICE,sub-03,intact,agree,0.0
+e92a228b5fd14e8f15,UGR-MINDVOICE,sub-03,changed_value,unmatched,
+57cee8a8d090bbc403,UGR-MINDVOICE,sub-03,duplicate,ambiguous,
+0125477239accc4dcd,UGR-MINDVOICE,sub-03,origin_reset,shifted,500.0
+e7231814fefe78f729,UGR-MINDVOICE,sub-03,intact,agree,0.0
+c7a9305339ac59ac52,UGR-MINDVOICE,sub-03,boundary,boundary_crossing,
+23fcfab1c2d243081f,UGR-MINDVOICE,sub-03,intact,agree,0.0
+98e764652ca804e172,UGR-MINDVOICE,sub-03,early_one,shifted,-1.0
+33dd096c01a35c9c6e,UGR-MINDVOICE,sub-03,late_100ms,shifted,100.0
+3a258def8ae013c70c,UGR-MINDVOICE,sub-03,late_100ms,shifted,100.0
+f10edaba270b8ae9da,UGR-MINDVOICE,sub-03,late_one,shifted,1.0
+d72b14702925029a01,UGR-MINDVOICE,sub-03,early_100ms,shifted,-100.0
+30858c45f2558c1531,UGR-MINDVOICE,sub-03,late_one,shifted,1.0
+d1943fccdb603a46e7,UGR-MINDVOICE,sub-03,late_one,shifted,1.0
+77eb0759fc00f3da66,UGR-MINDVOICE,sub-03,outside,out_of_range,
+a954cadf9b5ffe8f6f,UGR-MINDVOICE,sub-03,changed_value,unmatched,
+11aa3e2c0155acca3e,UGR-MINDVOICE,sub-03,early_100ms,shifted,-100.0
+991bcbfe93f89a5536,UGR-MINDVOICE,sub-03,origin_reset,shifted,500.0
+f11dc63af016b290cc,UGR-MINDVOICE,sub-03,duplicate,ambiguous,
+6f7ed4eaf3a0dab508,UGR-MINDVOICE,sub-03,outside,out_of_range,
+66a824d3fa02ac6daf,UGR-MINDVOICE,sub-03,early_one,shifted,-1.0
+0a54ce971cdd42696e,UGR-MINDVOICE,sub-04,early_one,shifted,-1.0
+78fa06415bd8e9362c,UGR-MINDVOICE,sub-04,late_100ms,shifted,100.0
+3aaacc48d3fd5d666d,UGR-MINDVOICE,sub-04,boundary,boundary_crossing,
+cf1967475f4795edad,UGR-MINDVOICE,sub-04,early_100ms,shifted,-100.0
+87fb57b1acdf73d137,UGR-MINDVOICE,sub-04,late_100ms,shifted,100.0
+5de9f2fb2bee35332f,UGR-MINDVOICE,sub-04,duplicate,ambiguous,
+231837be6a4d4e1eca,UGR-MINDVOICE,sub-04,boundary,boundary_crossing,
+053f31791ead714039,UGR-MINDVOICE,sub-04,late_one,shifted,1.0
+5373fce719c760f10f,UGR-MINDVOICE,sub-04,intact,agree,0.0
+7926862702c1767ef4,UGR-MINDVOICE,sub-04,late_100ms,shifted,100.0
+c4b2460a9fe2e2373e,UGR-MINDVOICE,sub-04,late_one,shifted,1.0
+e17478bfb3771deb5a,UGR-MINDVOICE,sub-04,changed_value,unmatched,
+4c5cf851ca17a2f11d,UGR-MINDVOICE,sub-04,origin_reset,shifted,500.0
+049db3fbd768c18d4d,UGR-MINDVOICE,sub-04,early_100ms,shifted,-100.0
+e6bf023b59efe2fbe6,UGR-MINDVOICE,sub-04,changed_value,unmatched,
+aa4eb8241bb323fedc,UGR-MINDVOICE,sub-04,outside,out_of_range,
+b34f84471d21d5d8e5,UGR-MINDVOICE,sub-04,duplicate,ambiguous,
+398a6830e177db430b,UGR-MINDVOICE,sub-04,outside,out_of_range,
+3a48585c3c756e6cbe,UGR-MINDVOICE,sub-04,early_one,shifted,-1.0
+f8f34b84938a629819,UGR-MINDVOICE,sub-04,intact,agree,0.0
+da23c716815d7303b5,UGR-MINDVOICE,sub-04,boundary,boundary_crossing,
+75a7e5048da404e617,UGR-MINDVOICE,sub-04,duplicate,ambiguous,
+76f590bc187c405ee0,UGR-MINDVOICE,sub-04,early_100ms,shifted,-100.0
+3f779902a066382759,UGR-MINDVOICE,sub-04,origin_reset,shifted,500.0
+1a4e9cc9cf077ebd8c,UGR-MINDVOICE,sub-04,early_one,shifted,-1.0
+f33f5ef872f45c1738,UGR-MINDVOICE,sub-04,intact,agree,0.0
+8ea702fb6fbfd63f59,UGR-MINDVOICE,sub-04,origin_reset,shifted,500.0
+1683a7d3ef6155b625,UGR-MINDVOICE,sub-04,late_one,shifted,1.0
+ff85a5891f4f3c35c1,UGR-MINDVOICE,sub-04,changed_value,unmatched,
+3d73469489c7d07a52,UGR-MINDVOICE,sub-04,outside,out_of_range,
+02d7da03624966d057,UGR-MINDVOICE,sub-05,origin_reset,shifted,500.0
+0cb393f91772e4a989,UGR-MINDVOICE,sub-05,early_100ms,shifted,-100.0
+1d43eca67aad761fb6,UGR-MINDVOICE,sub-05,boundary,boundary_crossing,
+0d237decfcf4f5ed5f,UGR-MINDVOICE,sub-05,duplicate,ambiguous,
+88df175fda02dcde2d,UGR-MINDVOICE,sub-05,changed_value,unmatched,
+d6c4648b7f7a9091d7,UGR-MINDVOICE,sub-05,intact,agree,0.0
+c4e37e1a7245172e8d,UGR-MINDVOICE,sub-05,origin_reset,shifted,500.0
+7b636f45c225aa295f,UGR-MINDVOICE,sub-05,intact,agree,0.0
+9917356aef028f1e78,UGR-MINDVOICE,sub-05,changed_value,unmatched,
+7e6bfc68095854481c,UGR-MINDVOICE,sub-05,boundary,boundary_crossing,
+d7f3a9266873424f5a,UGR-MINDVOICE,sub-05,early_one,shifted,-1.0
+a7b6ba10ab12431eff,UGR-MINDVOICE,sub-05,duplicate,ambiguous,
+957669b165a4a084d0,UGR-MINDVOICE,sub-05,late_one,shifted,1.0
+3b5b8235ac8581c13f,UGR-MINDVOICE,sub-05,early_one,shifted,-1.0
+8b2de90eb0d2baf68f,UGR-MINDVOICE,sub-05,early_one,shifted,-1.0
+754e3acd98241fea3c,UGR-MINDVOICE,sub-05,late_100ms,shifted,100.0
+22f51e4bd62b036521,UGR-MINDVOICE,sub-05,origin_reset,shifted,500.0
+b84e738d41e1ca0408,UGR-MINDVOICE,sub-05,boundary,boundary_crossing,
+bee7d9efb2b19bd674,UGR-MINDVOICE,sub-05,late_one,shifted,1.0
+6b6547401cf800abd4,UGR-MINDVOICE,sub-05,duplicate,ambiguous,
+31a9d6e4c71d38509d,UGR-MINDVOICE,sub-05,intact,agree,0.0
+3b5cabfec68babfb72,UGR-MINDVOICE,sub-05,early_100ms,shifted,-100.0
+692714a4013d14a22c,UGR-MINDVOICE,sub-05,late_100ms,shifted,100.0
+31903580b313474453,UGR-MINDVOICE,sub-05,late_one,shifted,1.0
+70e654fb4c15d6af59,UGR-MINDVOICE,sub-05,changed_value,unmatched,
+f2620fbb3ee5bb4bb3,UGR-MINDVOICE,sub-05,outside,out_of_range,
+99572d479e74e79889,UGR-MINDVOICE,sub-05,outside,out_of_range,
+a3623db2e27e5b52fe,UGR-MINDVOICE,sub-05,outside,out_of_range,
+78ad34ae317b245348,UGR-MINDVOICE,sub-05,late_100ms,shifted,100.0
+4445be2d14b186ddd1,UGR-MINDVOICE,sub-05,early_100ms,shifted,-100.0
+f7750952b2c49b3557,UGR-MINDVOICE,sub-06,intact,agree,0.0
+1b9c6ab947ee080ba5,UGR-MINDVOICE,sub-06,late_one,shifted,1.0
+b749956409fa3c0728,UGR-MINDVOICE,sub-06,boundary,boundary_crossing,
+038087bc5c46f93c8a,UGR-MINDVOICE,sub-06,origin_reset,shifted,500.0
+791c50d6c3e27fd692,UGR-MINDVOICE,sub-06,late_one,shifted,1.0
+c685f350b71f5d3498,UGR-MINDVOICE,sub-06,changed_value,unmatched,
+4546f747bebda326d5,UGR-MINDVOICE,sub-06,late_100ms,shifted,100.0
+45867d7c923529c53d,UGR-MINDVOICE,sub-06,outside,out_of_range,
+32fcd79fb48e354017,UGR-MINDVOICE,sub-06,early_100ms,shifted,-100.0
+86d53abafc0f4b4689,UGR-MINDVOICE,sub-06,duplicate,ambiguous,
+4620aadcf05452b33b,UGR-MINDVOICE,sub-06,early_one,shifted,-1.0
+b347f6d95eb096c241,UGR-MINDVOICE,sub-06,outside,out_of_range,
+70c014241f37c9f388,UGR-MINDVOICE,sub-06,changed_value,unmatched,
+be65fcf6b04a90be8d,UGR-MINDVOICE,sub-06,duplicate,ambiguous,
+be4222f49879e8152d,UGR-MINDVOICE,sub-06,boundary,boundary_crossing,
+e7c7acdccf128e4dea,UGR-MINDVOICE,sub-06,origin_reset,shifted,500.0
+9c29cb1800af42d07d,UGR-MINDVOICE,sub-06,changed_value,unmatched,
+715e28ba38d63d5eab,UGR-MINDVOICE,sub-06,early_100ms,shifted,-100.0
+97a22bce4d10538037,UGR-MINDVOICE,sub-06,intact,agree,0.0
+0bcd9871110a495be8,UGR-MINDVOICE,sub-06,late_100ms,shifted,100.0
+28135e4c90330128e0,UGR-MINDVOICE,sub-06,early_one,shifted,-1.0
+7c1f1cae751ece477a,UGR-MINDVOICE,sub-06,intact,agree,0.0
+c8bed8aa2578be656b,UGR-MINDVOICE,sub-06,boundary,boundary_crossing,
+1475b4cde85eb57608,UGR-MINDVOICE,sub-06,late_one,shifted,1.0
+328cd2638542da180c,UGR-MINDVOICE,sub-06,early_100ms,shifted,-100.0
+2c1eb48f708f7c3ba4,UGR-MINDVOICE,sub-06,outside,out_of_range,
+5291a604981adf81bd,UGR-MINDVOICE,sub-06,late_100ms,shifted,100.0
+c3452cf03c1ede7713,UGR-MINDVOICE,sub-06,duplicate,ambiguous,
+7500aef6bcb3530f1c,UGR-MINDVOICE,sub-06,early_one,shifted,-1.0
+3f25d44d9def6ef36a,UGR-MINDVOICE,sub-06,origin_reset,shifted,500.0
+4d207df6bbb785f803,UGR-MINDVOICE,sub-07,boundary,boundary_crossing,
+a88cda671b18466407,UGR-MINDVOICE,sub-07,intact,agree,0.0
+2796eb44d8ec583da1,UGR-MINDVOICE,sub-07,late_one,shifted,1.0
+b0d4f8784552a93142,UGR-MINDVOICE,sub-07,origin_reset,shifted,500.0
+e32fa6653989f4dc1f,UGR-MINDVOICE,sub-07,outside,out_of_range,
+cdba3e7f8ae0af7812,UGR-MINDVOICE,sub-07,duplicate,ambiguous,
+309eb4a2deb81d79f1,UGR-MINDVOICE,sub-07,late_100ms,shifted,100.0
+fbf0ed1d705a86b727,UGR-MINDVOICE,sub-07,boundary,boundary_crossing,
+bdb6530a8caab9fe3a,UGR-MINDVOICE,sub-07,outside,out_of_range,
+3ddbe1190fc0f0142b,UGR-MINDVOICE,sub-07,early_one,shifted,-1.0
+3d5a4968e7a9aa4573,UGR-MINDVOICE,sub-07,late_one,shifted,1.0
+3206ef2899c79ac012,UGR-MINDVOICE,sub-07,early_100ms,shifted,-100.0
+30bbd0cd885fc470b5,UGR-MINDVOICE,sub-07,changed_value,unmatched,
+82290883daac5363b1,UGR-MINDVOICE,sub-07,intact,agree,0.0
+d12664d6e6bb712716,UGR-MINDVOICE,sub-07,late_100ms,shifted,100.0
+f7c951fe96acf0d623,UGR-MINDVOICE,sub-07,changed_value,unmatched,
+c6cda2bcf050da72d6,UGR-MINDVOICE,sub-07,intact,agree,0.0
+aca561ab82470d6ec7,UGR-MINDVOICE,sub-07,origin_reset,shifted,500.0
+01e86036a5de56e9f6,UGR-MINDVOICE,sub-07,early_100ms,shifted,-100.0
+60fd0b113a767d950c,UGR-MINDVOICE,sub-07,early_one,shifted,-1.0
+58fe54d24fd21a64ac,UGR-MINDVOICE,sub-07,outside,out_of_range,
+e6e0462268221892b3,UGR-MINDVOICE,sub-07,late_one,shifted,1.0
+2ac12703788094a2d0,UGR-MINDVOICE,sub-07,late_100ms,shifted,100.0
+f855a5868b6e142c9d,UGR-MINDVOICE,sub-07,early_100ms,shifted,-100.0
+59d0d7cb37b231f16e,UGR-MINDVOICE,sub-07,early_one,shifted,-1.0
+bf7b32789cbf1dab56,UGR-MINDVOICE,sub-07,changed_value,unmatched,
+8566321b151b31cb4c,UGR-MINDVOICE,sub-07,duplicate,ambiguous,
+cef1e90a4f1e1dc2c9,UGR-MINDVOICE,sub-07,origin_reset,shifted,500.0
+0b3a147090292dff64,UGR-MINDVOICE,sub-07,boundary,boundary_crossing,
+7f58106b0501635c92,UGR-MINDVOICE,sub-07,duplicate,ambiguous,
+dd9986c70c7739215b,UGR-MINDVOICE,sub-08,changed_value,unmatched,
+c5632df235647883b0,UGR-MINDVOICE,sub-08,boundary,boundary_crossing,
+a5146e474c93ed7076,UGR-MINDVOICE,sub-08,duplicate,ambiguous,
+aea2bfc5a137ec037d,UGR-MINDVOICE,sub-08,early_100ms,shifted,-100.0
+b7836626a8a65aed8c,UGR-MINDVOICE,sub-08,duplicate,ambiguous,
+c7305cdc58f42731cc,UGR-MINDVOICE,sub-08,intact,agree,0.0
+7ecf4e92dbb086ba53,UGR-MINDVOICE,sub-08,boundary,boundary_crossing,
+5a982d83a43021875f,UGR-MINDVOICE,sub-08,changed_value,unmatched,
+d289f5840885343eb6,UGR-MINDVOICE,sub-08,late_100ms,shifted,100.0
+9e04bd75160b18a921,UGR-MINDVOICE,sub-08,late_one,shifted,1.0
+632a19820b28b2c33a,UGR-MINDVOICE,sub-08,late_100ms,shifted,100.0
+7308b760e34035267b,UGR-MINDVOICE,sub-08,early_100ms,shifted,-100.0
+400f1972a504fbadb8,UGR-MINDVOICE,sub-08,origin_reset,shifted,500.0
+5aaec7ac262861d1bc,UGR-MINDVOICE,sub-08,late_one,shifted,1.0
+9ac40c700fb24a18f2,UGR-MINDVOICE,sub-08,outside,out_of_range,
+561dea1c78c694dae6,UGR-MINDVOICE,sub-08,outside,out_of_range,
+993589aadef685dd24,UGR-MINDVOICE,sub-08,changed_value,unmatched,
+1556d64b25190ca27a,UGR-MINDVOICE,sub-08,early_one,shifted,-1.0
+acdac9ee3a7b0964af,UGR-MINDVOICE,sub-08,early_one,shifted,-1.0
+c3ed00cefac78823cd,UGR-MINDVOICE,sub-08,late_one,shifted,1.0
+1f635531bcd490fa47,UGR-MINDVOICE,sub-08,intact,agree,0.0
+d8591ccf4bc750e31e,UGR-MINDVOICE,sub-08,early_one,shifted,-1.0
+6da6ff38a2e3e652ee,UGR-MINDVOICE,sub-08,origin_reset,shifted,500.0
+09c238f30cce058281,UGR-MINDVOICE,sub-08,duplicate,ambiguous,
+1d6ece854092abdbbd,UGR-MINDVOICE,sub-08,late_100ms,shifted,100.0
+5baa26a427e04c62e5,UGR-MINDVOICE,sub-08,boundary,boundary_crossing,
+61332651f94cec7649,UGR-MINDVOICE,sub-08,origin_reset,shifted,500.0
+64164f903abbf979f0,UGR-MINDVOICE,sub-08,outside,out_of_range,
+39f482c2d624961623,UGR-MINDVOICE,sub-08,early_100ms,shifted,-100.0
+1a6a04ed93b388e60c,UGR-MINDVOICE,sub-08,intact,agree,0.0
+6e7479c97540afbea9,UGR-MINDVOICE,sub-09,early_100ms,shifted,-100.0
+d28cfeacf7561b8009,UGR-MINDVOICE,sub-09,intact,agree,0.0
+a209c627e4634eac41,UGR-MINDVOICE,sub-09,origin_reset,shifted,500.0
+5b99764d366c1fc907,UGR-MINDVOICE,sub-09,changed_value,unmatched,
+c7f54e2b1d1b086dc2,UGR-MINDVOICE,sub-09,outside,out_of_range,
+6e16b51377cd6ff4b4,UGR-MINDVOICE,sub-09,late_100ms,shifted,100.0
+0716c293a6e63c29e3,UGR-MINDVOICE,sub-09,intact,agree,0.0
+44b52579d3551636bd,UGR-MINDVOICE,sub-09,origin_reset,shifted,500.0
+fe46ac77545b836c74,UGR-MINDVOICE,sub-09,origin_reset,shifted,500.0
+77976d350cf81265d6,UGR-MINDVOICE,sub-09,early_one,shifted,-1.0
+9d897b2d2eb8c38380,UGR-MINDVOICE,sub-09,late_100ms,shifted,100.0
+de39316e6f85d5b140,UGR-MINDVOICE,sub-09,duplicate,ambiguous,
+6ce7bf7094d477f6f5,UGR-MINDVOICE,sub-09,duplicate,ambiguous,
+c72ecd51f375b92472,UGR-MINDVOICE,sub-09,outside,out_of_range,
+37ab196c349e24eb61,UGR-MINDVOICE,sub-09,intact,agree,0.0
+07acd0b3586745f22b,UGR-MINDVOICE,sub-09,changed_value,unmatched,
+cedb8b22c0377270ae,UGR-MINDVOICE,sub-09,early_100ms,shifted,-100.0
+3c3e3ed434670447dc,UGR-MINDVOICE,sub-09,early_100ms,shifted,-100.0
+10d6ff013dc4129fb8,UGR-MINDVOICE,sub-09,boundary,boundary_crossing,
+1881956653f7df7f89,UGR-MINDVOICE,sub-09,early_one,shifted,-1.0
+2ef5206a0aeffbd185,UGR-MINDVOICE,sub-09,boundary,boundary_crossing,
+fadaa188e80435e3ed,UGR-MINDVOICE,sub-09,late_one,shifted,1.0
+5afac2f63bbbcec863,UGR-MINDVOICE,sub-09,boundary,boundary_crossing,
+1799cf0b49dfeb6858,UGR-MINDVOICE,sub-09,late_100ms,shifted,100.0
+1199f42a35411e4683,UGR-MINDVOICE,sub-09,duplicate,ambiguous,
+139d9aed514b94f61c,UGR-MINDVOICE,sub-09,late_one,shifted,1.0
+2327ef60f6288a3a94,UGR-MINDVOICE,sub-09,late_one,shifted,1.0
+3c736a989ecec41994,UGR-MINDVOICE,sub-09,outside,out_of_range,
+2c8160587e79772a05,UGR-MINDVOICE,sub-09,early_one,shifted,-1.0
+5823f15f0d8c4db3b6,UGR-MINDVOICE,sub-09,changed_value,unmatched,
+15e48ba42f5332d0b3,UGR-MINDVOICE,sub-10,early_one,shifted,-1.0
+387a86b81fb15fad2f,UGR-MINDVOICE,sub-10,origin_reset,shifted,500.0
+b875034819e10f8eab,UGR-MINDVOICE,sub-10,late_100ms,shifted,100.0
+fe603edbda4a07d2c5,UGR-MINDVOICE,sub-10,boundary,boundary_crossing,
+9149a6e612740b24e8,UGR-MINDVOICE,sub-10,early_100ms,shifted,-100.0
+90fd835537b1bb9d8d,UGR-MINDVOICE,sub-10,intact,agree,0.0
+1bf6ee112a2be9477d,UGR-MINDVOICE,sub-10,duplicate,ambiguous,
+490446d3fdbba0c975,UGR-MINDVOICE,sub-10,late_one,shifted,1.0
+934fb8ed33c8effb21,UGR-MINDVOICE,sub-10,late_one,shifted,1.0
+b48a11168f2822894f,UGR-MINDVOICE,sub-10,early_100ms,shifted,-100.0
+f14466e59e285cca81,UGR-MINDVOICE,sub-10,boundary,boundary_crossing,
+de15b38406011c4f77,UGR-MINDVOICE,sub-10,outside,out_of_range,
+e84d24a157ccc89cb2,UGR-MINDVOICE,sub-10,origin_reset,shifted,500.0
+3b69806a25ed4e9f95,UGR-MINDVOICE,sub-10,origin_reset,shifted,500.0
+b2400578ad91043fdf,UGR-MINDVOICE,sub-10,duplicate,ambiguous,
+1ebd331d535698b405,UGR-MINDVOICE,sub-10,intact,agree,0.0
+bb308087aabb320210,UGR-MINDVOICE,sub-10,changed_value,unmatched,
+e6cfb3057e472a37e5,UGR-MINDVOICE,sub-10,late_100ms,shifted,100.0
+2d5bfb9f05529c78f4,UGR-MINDVOICE,sub-10,outside,out_of_range,
+063687ff17203d725a,UGR-MINDVOICE,sub-10,duplicate,ambiguous,
+8dd9a48cd28a11caa3,UGR-MINDVOICE,sub-10,early_one,shifted,-1.0
+770966b5dd78e8519a,UGR-MINDVOICE,sub-10,changed_value,unmatched,
+ce1640adf8f543b9cc,UGR-MINDVOICE,sub-10,outside,out_of_range,
+02c55a8087432c61c0,UGR-MINDVOICE,sub-10,early_one,shifted,-1.0
+711e47391effff7b37,UGR-MINDVOICE,sub-10,early_100ms,shifted,-100.0
+510bfd5e1ae241b8fc,UGR-MINDVOICE,sub-10,changed_value,unmatched,
+db3f659876b49869ab,UGR-MINDVOICE,sub-10,boundary,boundary_crossing,
+0590b55d623aa3a29d,UGR-MINDVOICE,sub-10,intact,agree,0.0
+ac6575c0e0de4bfdf5,UGR-MINDVOICE,sub-10,late_100ms,shifted,100.0
+79e8c59634f1fbfc9c,UGR-MINDVOICE,sub-10,late_one,shifted,1.0
+99414a47ad93fdea83,UGR-MINDVOICE,sub-11,late_one,shifted,1.0
+f776f1bd8bd6006b38,UGR-MINDVOICE,sub-11,early_100ms,shifted,-100.0
+c4337833a5ab803ef7,UGR-MINDVOICE,sub-11,intact,agree,0.0
+22769d094d1856c6a9,UGR-MINDVOICE,sub-11,early_one,shifted,-1.0
+9c2a3dfc794c7b169a,UGR-MINDVOICE,sub-11,early_one,shifted,-1.0
+1e60181353d96bbe26,UGR-MINDVOICE,sub-11,duplicate,ambiguous,
+c6ac502e9df880c6d9,UGR-MINDVOICE,sub-11,boundary,boundary_crossing,
+e67c0e171706d33f87,UGR-MINDVOICE,sub-11,early_100ms,shifted,-100.0
+7d7cb94d9e7447bc3c,UGR-MINDVOICE,sub-11,outside,out_of_range,
+df89e111a962d11ea6,UGR-MINDVOICE,sub-11,changed_value,unmatched,
+017cf1ea935e149b62,UGR-MINDVOICE,sub-11,intact,agree,0.0
+d92bb6aa01d5bc8332,UGR-MINDVOICE,sub-11,changed_value,unmatched,
+d02ed7099f8fc8ac20,UGR-MINDVOICE,sub-11,origin_reset,shifted,500.0
+1426888fed6821dddc,UGR-MINDVOICE,sub-11,early_one,shifted,-1.0
+8d3218ae04312fabc8,UGR-MINDVOICE,sub-11,origin_reset,shifted,500.0
+66b8a10baf159da3e2,UGR-MINDVOICE,sub-11,intact,agree,0.0
+ddf3327231dc1225cd,UGR-MINDVOICE,sub-11,origin_reset,shifted,500.0
+d8218e2b42514204a4,UGR-MINDVOICE,sub-11,outside,out_of_range,
+62618df294e35ad599,UGR-MINDVOICE,sub-11,late_one,shifted,1.0
+d6446444328ee3300c,UGR-MINDVOICE,sub-11,boundary,boundary_crossing,
+4dfd97bc02a338c392,UGR-MINDVOICE,sub-11,late_100ms,shifted,100.0
+0a5f06e2d14032a4ed,UGR-MINDVOICE,sub-11,duplicate,ambiguous,
+0e9e28a932122ccdfb,UGR-MINDVOICE,sub-11,late_100ms,shifted,100.0
+d7e183b1a1c26935fd,UGR-MINDVOICE,sub-11,duplicate,ambiguous,
+ad0c4055539fbbf797,UGR-MINDVOICE,sub-11,early_100ms,shifted,-100.0
+e0ad67d883ceebab7b,UGR-MINDVOICE,sub-11,late_100ms,shifted,100.0
+0aaacad3d961d3cce2,UGR-MINDVOICE,sub-11,late_one,shifted,1.0
+f641b846e565ef0884,UGR-MINDVOICE,sub-11,outside,out_of_range,
+788f2e371b9b411551,UGR-MINDVOICE,sub-11,changed_value,unmatched,
+e8c267ee52130cba15,UGR-MINDVOICE,sub-11,boundary,boundary_crossing,
+308c4cac1e476d989f,UGR-MINDVOICE,sub-12,early_one,shifted,-1.0
+348c5aba304bf3b3b0,UGR-MINDVOICE,sub-12,intact,agree,0.0
+7ba9e84b500bfe0965,UGR-MINDVOICE,sub-12,changed_value,unmatched,
+c685ef2d32506a3f5d,UGR-MINDVOICE,sub-12,late_100ms,shifted,100.0
+9a171943b3243d564e,UGR-MINDVOICE,sub-12,duplicate,ambiguous,
+2acbdb029fb14136d2,UGR-MINDVOICE,sub-12,early_one,shifted,-1.0
+df3b332b159a735e7c,UGR-MINDVOICE,sub-12,origin_reset,shifted,500.0
+9bba4350c61c22ba42,UGR-MINDVOICE,sub-12,late_100ms,shifted,100.0
+e676629430dff05e6a,UGR-MINDVOICE,sub-12,late_100ms,shifted,100.0
+3699d9242a4ef40ae0,UGR-MINDVOICE,sub-12,outside,out_of_range,
+a5b653efb8018f2dc4,UGR-MINDVOICE,sub-12,outside,out_of_range,
+df2b970833d2693242,UGR-MINDVOICE,sub-12,duplicate,ambiguous,
+d8428ddb63c2daa5ca,UGR-MINDVOICE,sub-12,early_100ms,shifted,-100.0
+9c0d8a40145d0e18d5,UGR-MINDVOICE,sub-12,duplicate,ambiguous,
+679f1791a9fd58541f,UGR-MINDVOICE,sub-12,origin_reset,shifted,500.0
+1b925e48266dacf73e,UGR-MINDVOICE,sub-12,late_one,shifted,1.0
+313b70fa2bd7255439,UGR-MINDVOICE,sub-12,early_100ms,shifted,-100.0
+4ef9711e7d4b27a345,UGR-MINDVOICE,sub-12,early_one,shifted,-1.0
+fa1d097327a05b6c8f,UGR-MINDVOICE,sub-12,origin_reset,shifted,500.0
+98484aa046fdd0fa70,UGR-MINDVOICE,sub-12,late_one,shifted,1.0
+fde81793c22db278db,UGR-MINDVOICE,sub-12,intact,agree,0.0
+7429185abc5a146311,UGR-MINDVOICE,sub-12,late_one,shifted,1.0
+40c829801e65ec602e,UGR-MINDVOICE,sub-12,early_100ms,shifted,-100.0
+edd9ae0974e67c948c,UGR-MINDVOICE,sub-12,outside,out_of_range,
+892081075c6511aa74,UGR-MINDVOICE,sub-12,changed_value,unmatched,
+20b384b9007850a5ec,UGR-MINDVOICE,sub-12,boundary,boundary_crossing,
+f230bc7455bf7709b5,UGR-MINDVOICE,sub-12,boundary,boundary_crossing,
+5765aa0f61532b9072,UGR-MINDVOICE,sub-12,boundary,boundary_crossing,
+e741464483c6cc738b,UGR-MINDVOICE,sub-12,changed_value,unmatched,
+30c95124e20a6b2922,UGR-MINDVOICE,sub-12,intact,agree,0.0
+8ba138ee4b2153fe04,UGR-MINDVOICE,sub-13,late_100ms,shifted,100.0
+60aea2c02c5afc5f6e,UGR-MINDVOICE,sub-13,outside,out_of_range,
+c70354798b546054bf,UGR-MINDVOICE,sub-13,late_100ms,shifted,100.0
+f75010daf1e1afff4c,UGR-MINDVOICE,sub-13,late_one,shifted,1.0
+27e0abcc68b32b6109,UGR-MINDVOICE,sub-13,duplicate,ambiguous,
+f1e9b8eaceb8dd1d8b,UGR-MINDVOICE,sub-13,boundary,boundary_crossing,
+d59b1ff4264341215d,UGR-MINDVOICE,sub-13,duplicate,ambiguous,
+45671055eab5caf9a0,UGR-MINDVOICE,sub-13,intact,agree,0.0
+69b7ce094d0f2285ac,UGR-MINDVOICE,sub-13,changed_value,unmatched,
+48bfa2fe87866aa86b,UGR-MINDVOICE,sub-13,intact,agree,0.0
+2f60129bc4e5c72d77,UGR-MINDVOICE,sub-13,early_100ms,shifted,-100.0
+cf8823d41ebfe161bd,UGR-MINDVOICE,sub-13,outside,out_of_range,
+a130416f57dbe2f6af,UGR-MINDVOICE,sub-13,early_one,shifted,-1.0
+c232d74a9748e28e0f,UGR-MINDVOICE,sub-13,origin_reset,shifted,500.0
+0b42c7214bbccd30ca,UGR-MINDVOICE,sub-13,late_100ms,shifted,100.0
+851b7a87016ddab4a9,UGR-MINDVOICE,sub-13,origin_reset,shifted,500.0
+8721cd561ba53c9f2e,UGR-MINDVOICE,sub-13,late_one,shifted,1.0
+845d8fa67e8ca3d1dc,UGR-MINDVOICE,sub-13,changed_value,unmatched,
+7d65ebb54717533a81,UGR-MINDVOICE,sub-13,duplicate,ambiguous,
+d48b8dd9b9bf0fe2d7,UGR-MINDVOICE,sub-13,boundary,boundary_crossing,
+8948a8663195e3a7db,UGR-MINDVOICE,sub-13,early_100ms,shifted,-100.0
+9394f3a1ec41121471,UGR-MINDVOICE,sub-13,early_100ms,shifted,-100.0
+2c1601d2eee5c168c2,UGR-MINDVOICE,sub-13,origin_reset,shifted,500.0
+e753e85252c388f7f6,UGR-MINDVOICE,sub-13,early_one,shifted,-1.0
+c85e1a236219edff91,UGR-MINDVOICE,sub-13,intact,agree,0.0
+b68ab2d3198504b673,UGR-MINDVOICE,sub-13,boundary,boundary_crossing,
+cfdeadd55a78cc9f90,UGR-MINDVOICE,sub-13,changed_value,unmatched,
+67d88309cd136475c9,UGR-MINDVOICE,sub-13,late_one,shifted,1.0
+58a5ad0303a1c450a1,UGR-MINDVOICE,sub-13,early_one,shifted,-1.0
+49be026265b1e84a0a,UGR-MINDVOICE,sub-13,outside,out_of_range,
+882a0d1fff79b60e15,UGR-MINDVOICE,sub-14,boundary,boundary_crossing,
+6d335b07cab1cd229d,UGR-MINDVOICE,sub-14,early_100ms,shifted,-100.0
+0326c421d3d30e5ad2,UGR-MINDVOICE,sub-14,outside,out_of_range,
+970a3bbeac0922d3d9,UGR-MINDVOICE,sub-14,early_one,shifted,-1.0
+77fe99062bda0788c6,UGR-MINDVOICE,sub-14,early_100ms,shifted,-100.0
+1cb554e355373278db,UGR-MINDVOICE,sub-14,changed_value,unmatched,
+1f43db39aaf60ccb77,UGR-MINDVOICE,sub-14,intact,agree,0.0
+933befd00bc81c7407,UGR-MINDVOICE,sub-14,origin_reset,shifted,500.0
+15018f5cef0e9810a0,UGR-MINDVOICE,sub-14,early_one,shifted,-1.0
+aa4408731b788fe042,UGR-MINDVOICE,sub-14,early_one,shifted,-1.0
+5d6075e1c108e9cb0f,UGR-MINDVOICE,sub-14,boundary,boundary_crossing,
+a57d7394404d4b3624,UGR-MINDVOICE,sub-14,changed_value,unmatched,
+5acb60aca50d3268b5,UGR-MINDVOICE,sub-14,late_one,shifted,1.0
+aced2b497c84a56ed5,UGR-MINDVOICE,sub-14,origin_reset,shifted,500.0
+320f68d839a544470f,UGR-MINDVOICE,sub-14,outside,out_of_range,
+7421d57a6f3c8051f0,UGR-MINDVOICE,sub-14,boundary,boundary_crossing,
+8d531b6ce847ad45b6,UGR-MINDVOICE,sub-14,late_one,shifted,1.0
+487d8f91a354d285e9,UGR-MINDVOICE,sub-14,duplicate,ambiguous,
+0e8377928590707216,UGR-MINDVOICE,sub-14,late_100ms,shifted,100.0
+91a4c36a6e4612c580,UGR-MINDVOICE,sub-14,late_100ms,shifted,100.0
+cff68f52cbcd0c784d,UGR-MINDVOICE,sub-14,early_100ms,shifted,-100.0
+0b16881187f218441b,UGR-MINDVOICE,sub-14,outside,out_of_range,
+fceac437d20bd847f4,UGR-MINDVOICE,sub-14,duplicate,ambiguous,
+0dc6f481524678c72d,UGR-MINDVOICE,sub-14,late_100ms,shifted,100.0
+a2ebf28a1c0fa4b291,UGR-MINDVOICE,sub-14,intact,agree,0.0
+276133ca4faeccc687,UGR-MINDVOICE,sub-14,intact,agree,0.0
+71a7d40fd730f688b3,UGR-MINDVOICE,sub-14,duplicate,ambiguous,
+c2d4b274964ca941af,UGR-MINDVOICE,sub-14,changed_value,unmatched,
+f11395e789046ec01c,UGR-MINDVOICE,sub-14,late_one,shifted,1.0
+2a4749b03fc9b556bc,UGR-MINDVOICE,sub-14,origin_reset,shifted,500.0
+a291cb0d99396623f0,UGR-MINDVOICE,sub-15,changed_value,unmatched,
+a95054b6a4fb1aa52f,UGR-MINDVOICE,sub-15,outside,out_of_range,
+82f1168db3f190f5ec,UGR-MINDVOICE,sub-15,outside,out_of_range,
+c32087bbd515480d0a,UGR-MINDVOICE,sub-15,late_100ms,shifted,100.0
+13e7fa1da981e6d687,UGR-MINDVOICE,sub-15,boundary,boundary_crossing,
+5991ee02f25eb21de1,UGR-MINDVOICE,sub-15,early_one,shifted,-1.0
+627f69f158c1b2fc66,UGR-MINDVOICE,sub-15,early_one,shifted,-1.0
+4a2dc768ef1e658b20,UGR-MINDVOICE,sub-15,duplicate,ambiguous,
+1275404732a273df5d,UGR-MINDVOICE,sub-15,changed_value,unmatched,
+a3f2bfe8637fd8092a,UGR-MINDVOICE,sub-15,origin_reset,shifted,500.0
+53ca840a3a706d2060,UGR-MINDVOICE,sub-15,early_100ms,shifted,-100.0
+b3d7c7e7424075d3c7,UGR-MINDVOICE,sub-15,late_one,shifted,1.0
+74ce432a3b6e8da741,UGR-MINDVOICE,sub-15,intact,agree,0.0
+e2c0da0661f91e79a9,UGR-MINDVOICE,sub-15,early_one,shifted,-1.0
+ce0598f3ff13b59cbb,UGR-MINDVOICE,sub-15,late_one,shifted,1.0
+14d5d9399ddc89525e,UGR-MINDVOICE,sub-15,duplicate,ambiguous,
+ad3f066bc84d4c1075,UGR-MINDVOICE,sub-15,early_100ms,shifted,-100.0
+82b87d562d790bd394,UGR-MINDVOICE,sub-15,outside,out_of_range,
+708a7cef62cd2383ee,UGR-MINDVOICE,sub-15,late_one,shifted,1.0
+d3d321adad57916eec,UGR-MINDVOICE,sub-15,boundary,boundary_crossing,
+93012a6be478bce9ee,UGR-MINDVOICE,sub-15,duplicate,ambiguous,
+f0e014be8a1a50ea07,UGR-MINDVOICE,sub-15,late_100ms,shifted,100.0
+276deb731c7dfb9992,UGR-MINDVOICE,sub-15,boundary,boundary_crossing,
+70badb62f3f0724700,UGR-MINDVOICE,sub-15,intact,agree,0.0
+0e3c3a9e967405a324,UGR-MINDVOICE,sub-15,changed_value,unmatched,
+26b6c523668e635216,UGR-MINDVOICE,sub-15,origin_reset,shifted,500.0
+6dfd702007223fa4bd,UGR-MINDVOICE,sub-15,early_100ms,shifted,-100.0
+12b0976e1802df87f9,UGR-MINDVOICE,sub-15,origin_reset,shifted,500.0
+57f3af8137f74d2049,UGR-MINDVOICE,sub-15,late_100ms,shifted,100.0
+5446b1e57d5f05a076,UGR-MINDVOICE,sub-15,intact,agree,0.0
+4131b4bebd466ca72a,Kara One,MM05,early_100ms,shifted,-100.0
+0bdd2e16a899cc8049,Kara One,MM05,outside,out_of_range,
+24b99d275916898b4e,Kara One,MM05,early_100ms,shifted,-100.0
+0fffa7aa855c7a3b2d,Kara One,MM05,origin_reset,shifted,500.0
+99d2b58adcb0dd8063,Kara One,MM05,early_one,shifted,-1.0
+4eae9efc21f697e8d7,Kara One,MM05,origin_reset,shifted,500.0
+4d655b740edd0cac3b,Kara One,MM05,changed_value,unmatched,
+ac0ae820454020e9ac,Kara One,MM05,outside,out_of_range,
+06d47bb1e691a1f51a,Kara One,MM05,changed_value,unmatched,
+b255b64b2132177ae0,Kara One,MM05,late_one,shifted,1.0
+ad9bbf8d032a417c96,Kara One,MM05,boundary,boundary_crossing,
+a8f43729d91a55977d,Kara One,MM05,duplicate,ambiguous,
+d93733a92e4c93f2c7,Kara One,MM05,early_one,shifted,-1.0
+2e293fe674d80206cb,Kara One,MM05,intact,agree,0.0
+9343cf7ac0f05fb1bb,Kara One,MM05,early_one,shifted,-1.0
+a07993ff3c6c258b4c,Kara One,MM05,late_100ms,shifted,100.0
+0cb8cf58d48f6b4106,Kara One,MM05,intact,agree,0.0
+6a7a04c1eacd76ff4b,Kara One,MM05,late_one,shifted,1.0
+eb8de8a7be00a8a5f4,Kara One,MM05,boundary,boundary_crossing,
+8664dcd9ced4ddbd7d,Kara One,MM05,changed_value,unmatched,
+ee88065b2635e387dc,Kara One,MM05,late_100ms,shifted,100.0
+2374f34b7bfc331070,Kara One,MM05,late_one,shifted,1.0
+60a9114c5ab1f4956b,Kara One,MM05,outside,out_of_range,
+3c57a26e349493b99b,Kara One,MM05,late_100ms,shifted,100.0
+abf1039e26d39a197e,Kara One,MM05,early_100ms,shifted,-100.0
+aeb38badf18ad7e2ee,Kara One,MM05,origin_reset,shifted,500.0
+4a327112a0a5eda061,Kara One,MM05,intact,agree,0.0
+befb9bfbeb033715c7,Kara One,MM05,duplicate,ambiguous,
+12e7f0a05123ce6b11,Kara One,MM05,boundary,boundary_crossing,
+b35e633d5bb0455c3c,Kara One,MM05,duplicate,ambiguous,
+53d91c0475f64a4df1,Kara One,MM08,intact,agree,0.0
+083062ed49d9450d4c,Kara One,MM08,origin_reset,shifted,500.0
+3c302b919df507f9fc,Kara One,MM08,late_100ms,shifted,100.0
+e0745e45c66d21eac3,Kara One,MM08,outside,out_of_range,
+2aef138c6016d26ed6,Kara One,MM08,late_one,shifted,1.0
+2f271cf507af872072,Kara One,MM08,early_one,shifted,-1.0
+3eaf3b4c5f615f0b23,Kara One,MM08,early_100ms,shifted,-100.0
+fada11687110db8b9f,Kara One,MM08,early_one,shifted,-1.0
+b98ba5468547a9f1b2,Kara One,MM08,changed_value,unmatched,
+6c3b57fe8ecef57926,Kara One,MM08,late_one,shifted,1.0
+77c43730bf79da4a11,Kara One,MM08,changed_value,unmatched,
+81924ac074d7c39e2b,Kara One,MM08,early_one,shifted,-1.0
+c670d654654489f177,Kara One,MM08,boundary,boundary_crossing,
+58279fce452aca0e2e,Kara One,MM08,duplicate,ambiguous,
+8787a1108ae499a80f,Kara One,MM08,origin_reset,shifted,500.0
+e8af35157cd9b7b2b4,Kara One,MM08,changed_value,unmatched,
+da105ecc679c04f70e,Kara One,MM08,late_100ms,shifted,100.0
+e8bd795c662633c95a,Kara One,MM08,boundary,boundary_crossing,
+89ba3324a81e7da53d,Kara One,MM08,early_100ms,shifted,-100.0
+625177d2081e1d4f35,Kara One,MM08,outside,out_of_range,
+c19adee28e29619606,Kara One,MM08,boundary,boundary_crossing,
+9d7a7a274a7f873ce0,Kara One,MM08,duplicate,ambiguous,
+53ed5dcd94e6024b25,Kara One,MM08,duplicate,ambiguous,
+2bc7984ed3df8fd6cc,Kara One,MM08,intact,agree,0.0
+236582ccc63f7ef4b7,Kara One,MM08,intact,agree,0.0
+922edc83c223abaca6,Kara One,MM08,late_one,shifted,1.0
+5fc1725b097a4d13a8,Kara One,MM08,origin_reset,shifted,500.0
+4a55d5538f3410de3e,Kara One,MM08,outside,out_of_range,
+adbdbfa8a3d98f18c5,Kara One,MM08,early_100ms,shifted,-100.0
+fa86ca33d2494e0e68,Kara One,MM08,late_100ms,shifted,100.0
+ed0fe815ad65f0e213,Kara One,MM09,early_one,shifted,-1.0
+b47c1435d95a8b9a3f,Kara One,MM09,boundary,boundary_crossing,
+53b822ae87d1e8acb5,Kara One,MM09,changed_value,unmatched,
+39cc755e41c9f23a33,Kara One,MM09,duplicate,ambiguous,
+7bb13ca3dfd551b600,Kara One,MM09,early_one,shifted,-1.0
+fea3ff1e3d15fedc09,Kara One,MM09,early_100ms,shifted,-100.0
+4163c2544dd005b9bc,Kara One,MM09,early_100ms,shifted,-100.0
+4198b19d535f8ae5c6,Kara One,MM09,boundary,boundary_crossing,
+f5cf6c463aebc52a26,Kara One,MM09,outside,out_of_range,
+eafee91c1b2ec04a2e,Kara One,MM09,boundary,boundary_crossing,
+847f261754b7edfa12,Kara One,MM09,early_one,shifted,-1.0
+984c5fc2d7ba5daa75,Kara One,MM09,origin_reset,shifted,500.0
+fd9bd89b41db16ec3a,Kara One,MM09,late_one,shifted,1.0
+63b984f4e375da697d,Kara One,MM09,origin_reset,shifted,500.0
+e821348e440cf683ca,Kara One,MM09,early_100ms,shifted,-100.0
+3e3a9864459d5a2076,Kara One,MM09,late_100ms,shifted,100.0
+693c1769a99253670a,Kara One,MM09,duplicate,ambiguous,
+39e6b6503cb5403ae8,Kara One,MM09,changed_value,unmatched,
+09b6ea1b6066ee2f86,Kara One,MM09,duplicate,ambiguous,
+0a0c99e35499f58839,Kara One,MM09,outside,out_of_range,
+b2baf827af0c847f9c,Kara One,MM09,late_one,shifted,1.0
+524ba11a02577315d4,Kara One,MM09,intact,agree,0.0
+6709a2a90c145846ee,Kara One,MM09,intact,agree,0.0
+a9443a066f20408791,Kara One,MM09,intact,agree,0.0
+f70ee34c4bfad3a286,Kara One,MM09,late_100ms,shifted,100.0
+40b0f99c80d53656eb,Kara One,MM09,origin_reset,shifted,500.0
+3419430b48eebca727,Kara One,MM09,changed_value,unmatched,
+b7065f51da93ff6504,Kara One,MM09,late_one,shifted,1.0
+1b96355aa8f201720b,Kara One,MM09,outside,out_of_range,
+2e4527d72f342010d6,Kara One,MM09,late_100ms,shifted,100.0
+05831a69aee5ffe2ce,Kara One,MM10,outside,out_of_range,
+16f71a61d56d7eaa91,Kara One,MM10,duplicate,ambiguous,
+a8bf30f4b7dbaefe4a,Kara One,MM10,boundary,boundary_crossing,
+62474fe5ceb705de2e,Kara One,MM10,origin_reset,shifted,500.0
+897066dc099f001f6d,Kara One,MM10,origin_reset,shifted,500.0
+70f2c3e7416f8777bd,Kara One,MM10,late_100ms,shifted,100.0
+1fa6fdb5d17573c2d6,Kara One,MM10,early_100ms,shifted,-100.0
+e86a6656bdf88618e0,Kara One,MM10,boundary,boundary_crossing,
+46184990c27ead88d5,Kara One,MM10,changed_value,unmatched,
+dc969b687437346ea8,Kara One,MM10,duplicate,ambiguous,
+ccb29596e4a8dd64ef,Kara One,MM10,late_100ms,shifted,100.0
+60ac617b132c76b164,Kara One,MM10,intact,agree,0.0
+d4fd85eef0d33bb71a,Kara One,MM10,early_one,shifted,-1.0
+d7107e22f6471f0b53,Kara One,MM10,duplicate,ambiguous,
+067af1d445f58928aa,Kara One,MM10,origin_reset,shifted,500.0
+cd823f467adb1046ca,Kara One,MM10,early_one,shifted,-1.0
+cbd8a4a7122f45549a,Kara One,MM10,intact,agree,0.0
+a367c663002f807c05,Kara One,MM10,late_one,shifted,1.0
+f3380d2b27e06f9646,Kara One,MM10,outside,out_of_range,
+56dfc6dc76d1a64f8b,Kara One,MM10,late_one,shifted,1.0
+7a5772b99c2588fdba,Kara One,MM10,early_100ms,shifted,-100.0
+f89aee3d640e3198a8,Kara One,MM10,intact,agree,0.0
+7467f6bb27acf7060c,Kara One,MM10,late_one,shifted,1.0
+0870d160c2eafbc08e,Kara One,MM10,changed_value,unmatched,
+88236776ff55638c45,Kara One,MM10,changed_value,unmatched,
+eefd3b751a028cc944,Kara One,MM10,early_100ms,shifted,-100.0
+2b4f0d81c97d28565f,Kara One,MM10,late_100ms,shifted,100.0
+9f7d798ffd3f34914a,Kara One,MM10,boundary,boundary_crossing,
+f6241c4ac2f75de981,Kara One,MM10,outside,out_of_range,
+052593a3f5ba2e588f,Kara One,MM10,early_one,shifted,-1.0
+46cbb83fc04a5c5b03,Kara One,MM11,intact,agree,0.0
+9147a5f0d5b1057cd0,Kara One,MM11,late_one,shifted,1.0
+3c219f3b9c27bba1d4,Kara One,MM11,early_one,shifted,-1.0
+9b52ee220f04142d85,Kara One,MM11,late_100ms,shifted,100.0
+c71854223ec02d011c,Kara One,MM11,changed_value,unmatched,
+3cd190f046062cec45,Kara One,MM11,origin_reset,shifted,500.0
+351e93735532404223,Kara One,MM11,early_one,shifted,-1.0
+0f1f871e16ebc462e7,Kara One,MM11,outside,out_of_range,
+f16bfd8145f05c99ed,Kara One,MM11,boundary,boundary_crossing,
+a437d0ab3a7615125d,Kara One,MM11,late_100ms,shifted,100.0
+89bff3dd8f914120c6,Kara One,MM11,early_one,shifted,-1.0
+cd4e72af13820f9006,Kara One,MM11,outside,out_of_range,
+3d69afbbb02a1c00ae,Kara One,MM11,intact,agree,0.0
+b1d6023ae4807eeb63,Kara One,MM11,late_100ms,shifted,100.0
+cef74bf7352f9254b1,Kara One,MM11,changed_value,unmatched,
+8814aef4600eb54570,Kara One,MM11,origin_reset,shifted,500.0
+45537f176e527f3c95,Kara One,MM11,origin_reset,shifted,500.0
+a5a2aaa620d82676a4,Kara One,MM11,duplicate,ambiguous,
+7c7c7db0bbcc123fe5,Kara One,MM11,boundary,boundary_crossing,
+2117611eb2b64c0faf,Kara One,MM11,changed_value,unmatched,
+0cddac0139edfce460,Kara One,MM11,early_100ms,shifted,-100.0
+86b69de68e3e87fd4e,Kara One,MM11,duplicate,ambiguous,
+460a06fec90c44dab6,Kara One,MM11,outside,out_of_range,
+90977b9956f5ff5af6,Kara One,MM11,late_one,shifted,1.0
+3d6d2ec797db083f81,Kara One,MM11,intact,agree,0.0
+baed4cfd90aca77ebb,Kara One,MM11,late_one,shifted,1.0
+da8cb19df589783815,Kara One,MM11,duplicate,ambiguous,
+18e94b5cc00579af80,Kara One,MM11,early_100ms,shifted,-100.0
+959e10700b9a10e388,Kara One,MM11,boundary,boundary_crossing,
+df1d70c62e7a52b5fd,Kara One,MM11,early_100ms,shifted,-100.0
+c5573e6902975c6329,Kara One,MM12,early_100ms,shifted,-100.0
+4ae2387e660608d961,Kara One,MM12,late_100ms,shifted,100.0
+c32aceb932fad63141,Kara One,MM12,intact,agree,0.0
+b76d3e4625a7aa857a,Kara One,MM12,duplicate,ambiguous,
+eaac8463f9bf037a61,Kara One,MM12,early_one,shifted,-1.0
+f0d0460023842a135c,Kara One,MM12,boundary,boundary_crossing,
+baff5bec6302e23147,Kara One,MM12,boundary,boundary_crossing,
+876061ec804c4bb58e,Kara One,MM12,outside,out_of_range,
+16ac09dd4d7b3325c8,Kara One,MM12,late_one,shifted,1.0
+f26ba2812d838239bc,Kara One,MM12,intact,agree,0.0
+f21b93d786b2f0524e,Kara One,MM12,boundary,boundary_crossing,
+6cfd6b5d512dc9c4da,Kara One,MM12,duplicate,ambiguous,
+9a5c99cdbda431f25b,Kara One,MM12,origin_reset,shifted,500.0
+409d60bb316fbd1af1,Kara One,MM12,intact,agree,0.0
+b18b80ce36a1bdd6b4,Kara One,MM12,duplicate,ambiguous,
+39192c35172b283bbf,Kara One,MM12,early_one,shifted,-1.0
+c14c82f9992a683abb,Kara One,MM12,early_one,shifted,-1.0
+a21f5ed3c101cfb9ae,Kara One,MM12,changed_value,unmatched,
+09146ed82807369f30,Kara One,MM12,changed_value,unmatched,
+b1c85579d703f5cf24,Kara One,MM12,origin_reset,shifted,500.0
+d9fa06f89a0febcde6,Kara One,MM12,late_100ms,shifted,100.0
+9a605cc1eb6852dd48,Kara One,MM12,early_100ms,shifted,-100.0
+60fea9b9997af65216,Kara One,MM12,changed_value,unmatched,
+131f9f856fe078b9fc,Kara One,MM12,late_100ms,shifted,100.0
+d2cf4137e24597e1e1,Kara One,MM12,outside,out_of_range,
+b1e18466017e7193c4,Kara One,MM12,outside,out_of_range,
+674dd9c4925b9325d6,Kara One,MM12,origin_reset,shifted,500.0
+96f23d052bcb7a0e75,Kara One,MM12,early_100ms,shifted,-100.0
+f922884efadd656316,Kara One,MM12,late_one,shifted,1.0
+2075c3888c52cfa194,Kara One,MM12,late_one,shifted,1.0
+2b0f588a696137e78e,Kara One,MM14,boundary,boundary_crossing,
+5996c576f13592c231,Kara One,MM14,intact,agree,0.0
+6c9343c6b940689cac,Kara One,MM14,duplicate,ambiguous,
+355bf3f429963facfc,Kara One,MM14,early_one,shifted,-1.0
+5e1b7f4a589a4005f4,Kara One,MM14,late_one,shifted,1.0
+454afc7baf82aff77a,Kara One,MM14,boundary,boundary_crossing,
+fe1ada9bb7df634e16,Kara One,MM14,early_100ms,shifted,-100.0
+4581e8a697d8a2631e,Kara One,MM14,boundary,boundary_crossing,
+81fab775f5bdb9a59f,Kara One,MM14,intact,agree,0.0
+25f55b5194affcde3e,Kara One,MM14,late_100ms,shifted,100.0
+8d232fd920d0cd9aa1,Kara One,MM14,late_100ms,shifted,100.0
+cd72375d85bfec4569,Kara One,MM14,outside,out_of_range,
+587f2b6c269ee85755,Kara One,MM14,outside,out_of_range,
+e414167f0250ed475b,Kara One,MM14,origin_reset,shifted,500.0
+f50dc57f533a3f2fab,Kara One,MM14,outside,out_of_range,
+11899bc14bf3923dd9,Kara One,MM14,origin_reset,shifted,500.0
+4dc9c9529e796a8dac,Kara One,MM14,early_100ms,shifted,-100.0
+0089e666a139b2d0db,Kara One,MM14,early_one,shifted,-1.0
+2b54b00d7c2ef68d3a,Kara One,MM14,early_100ms,shifted,-100.0
+322e9c139fc865ace4,Kara One,MM14,changed_value,unmatched,
+d24c990eace98d8365,Kara One,MM14,late_100ms,shifted,100.0
+53246444898a122249,Kara One,MM14,origin_reset,shifted,500.0
+f277db8d51d485556d,Kara One,MM14,late_one,shifted,1.0
+6ca7159239f67f798b,Kara One,MM14,duplicate,ambiguous,
+e3cce14225b087f91a,Kara One,MM14,changed_value,unmatched,
+cc987e032131903275,Kara One,MM14,changed_value,unmatched,
+7c954089c2580aaa52,Kara One,MM14,late_one,shifted,1.0
+ae77ee961adc327e00,Kara One,MM14,early_one,shifted,-1.0
+92d696eedfa4ce6eec,Kara One,MM14,intact,agree,0.0
+756a3600432c5e7909,Kara One,MM14,duplicate,ambiguous,
+1975355192a90f6a20,Kara One,MM15,changed_value,unmatched,
+86cf807b36b53aaf08,Kara One,MM15,late_one,shifted,1.0
+d14981dbed310aa95c,Kara One,MM15,early_one,shifted,-1.0
+1540556f2bc7ae8c3d,Kara One,MM15,early_100ms,shifted,-100.0
+d5a2b534b13c70d890,Kara One,MM15,early_100ms,shifted,-100.0
+88dfbf86ff89d08d46,Kara One,MM15,origin_reset,shifted,500.0
+a513c5279115c1564e,Kara One,MM15,early_one,shifted,-1.0
+8c1d167cd842c39526,Kara One,MM15,origin_reset,shifted,500.0
+7ed7f84e571de061d6,Kara One,MM15,outside,out_of_range,
+c3e313ad94ab6a8b44,Kara One,MM15,early_100ms,shifted,-100.0
+31566a32c19166403d,Kara One,MM15,origin_reset,shifted,500.0
+56ff103479b9ea9523,Kara One,MM15,intact,agree,0.0
+1ceb50435369f2037c,Kara One,MM15,intact,agree,0.0
+8e65b4e8d39300f819,Kara One,MM15,late_100ms,shifted,100.0
+d204dca4faaa3ff0ff,Kara One,MM15,late_100ms,shifted,100.0
+b16e7c99021566f34d,Kara One,MM15,duplicate,ambiguous,
+46efad747f9bbedf3d,Kara One,MM15,outside,out_of_range,
+ea1bdbcc021627eec8,Kara One,MM15,intact,agree,0.0
+dbc70d4a8505426ba9,Kara One,MM15,late_100ms,shifted,100.0
+c2560609e7c88033fc,Kara One,MM15,early_one,shifted,-1.0
+c1af868b6e8915344c,Kara One,MM15,boundary,boundary_crossing,
+ac41c06a0597046cbc,Kara One,MM15,boundary,boundary_crossing,
+13ec39fdb73f48a7d5,Kara One,MM15,changed_value,unmatched,
+763152c160496dbed1,Kara One,MM15,duplicate,ambiguous,
+ccb72ed3e4ac7b1957,Kara One,MM15,changed_value,unmatched,
+617d7367def587b931,Kara One,MM15,boundary,boundary_crossing,
+395b71d3632c370fff,Kara One,MM15,duplicate,ambiguous,
+e8b5435e6b87e677fd,Kara One,MM15,late_one,shifted,1.0
+36a089c97513f4b119,Kara One,MM15,outside,out_of_range,
+1b49711b07e4f571d4,Kara One,MM15,late_one,shifted,1.0
+747a629f075da2abd2,Kara One,MM16,outside,out_of_range,
+7896d6727e8d00b404,Kara One,MM16,intact,agree,0.0
+9305df00de7f3e1790,Kara One,MM16,early_one,shifted,-1.0
+d57bef9d8ecff0c563,Kara One,MM16,changed_value,unmatched,
+d0b638646d064e5171,Kara One,MM16,duplicate,ambiguous,
+a3dce30523ffb8f05e,Kara One,MM16,late_one,shifted,1.0
+c218afbaa3d1a332a0,Kara One,MM16,intact,agree,0.0
+abd34ad8f2e59f1d72,Kara One,MM16,early_100ms,shifted,-100.0
+b1709f4fa1ca90c899,Kara One,MM16,early_one,shifted,-1.0
+004372200bb4b9da08,Kara One,MM16,boundary,boundary_crossing,
+0eef38853a599d7492,Kara One,MM16,late_one,shifted,1.0
+c59b0ca0b3188a00b3,Kara One,MM16,early_one,shifted,-1.0
+997360ad3bba2dbe28,Kara One,MM16,late_one,shifted,1.0
+f1d62d9e9566aab11f,Kara One,MM16,duplicate,ambiguous,
+0ab54cbfbd8b8ff17e,Kara One,MM16,origin_reset,shifted,500.0
+2e49b63720b1c054c6,Kara One,MM16,origin_reset,shifted,500.0
+379ea159faaa793a6d,Kara One,MM16,changed_value,unmatched,
+2c8615351dc6695706,Kara One,MM16,late_100ms,shifted,100.0
+aba80c53a4085bb567,Kara One,MM16,intact,agree,0.0
+ff8aa7a3f3c6029192,Kara One,MM16,duplicate,ambiguous,
+e2a86005591230ef8b,Kara One,MM16,late_100ms,shifted,100.0
+a3b66f03a4bfb87e5b,Kara One,MM16,early_100ms,shifted,-100.0
+a4aef48e09ba98c75e,Kara One,MM16,early_100ms,shifted,-100.0
+406915d29bc305966c,Kara One,MM16,outside,out_of_range,
+3e0f0f62154979794e,Kara One,MM16,late_100ms,shifted,100.0
+44ee9ada5e42742153,Kara One,MM16,boundary,boundary_crossing,
+64c97d5485f4a769f8,Kara One,MM16,origin_reset,shifted,500.0
+9a4ba7fb487e605c64,Kara One,MM16,outside,out_of_range,
+4dbdb5374a3c6e8b8f,Kara One,MM16,changed_value,unmatched,
+fc7b9a4cf49fc00482,Kara One,MM16,boundary,boundary_crossing,
+de239b6a7765f57489,Kara One,MM18,outside,out_of_range,
+2cb514fd81a17a3b55,Kara One,MM18,origin_reset,shifted,500.0
+b39513057cc3bacfee,Kara One,MM18,boundary,boundary_crossing,
+70faf69d13b04ccb5e,Kara One,MM18,changed_value,unmatched,
+ff6786c73b8e3717be,Kara One,MM18,origin_reset,shifted,500.0
+45528fe21d7540fdf2,Kara One,MM18,intact,agree,0.0
+69217d6431001b1a7e,Kara One,MM18,boundary,boundary_crossing,
+95c198beac19799cbc,Kara One,MM18,duplicate,ambiguous,
+888bb3fa07dbdf21c4,Kara One,MM18,changed_value,unmatched,
+a4655b301f39237b59,Kara One,MM18,late_100ms,shifted,100.0
+1513f6680157c6a725,Kara One,MM18,intact,agree,0.0
+33d44b06464bb8c395,Kara One,MM18,early_one,shifted,-1.0
+1d3bdf7b7546d8dab1,Kara One,MM18,outside,out_of_range,
+78a2f865e72ff443e7,Kara One,MM18,outside,out_of_range,
+7170610eec052b2a56,Kara One,MM18,late_100ms,shifted,100.0
+b044ff6f1c80868d9f,Kara One,MM18,early_100ms,shifted,-100.0
+465f1340abb0918ef6,Kara One,MM18,late_100ms,shifted,100.0
+faeea3333d67411867,Kara One,MM18,origin_reset,shifted,500.0
+f155432bc7ab0c822e,Kara One,MM18,late_one,shifted,1.0
+a589b607d3db26474f,Kara One,MM18,duplicate,ambiguous,
+eddbd74b5594a57c01,Kara One,MM18,intact,agree,0.0
+a374aa609dfea0e566,Kara One,MM18,early_one,shifted,-1.0
+51a5ba6d64e9ef52ce,Kara One,MM18,boundary,boundary_crossing,
+f0ac96bbc860de7a76,Kara One,MM18,late_one,shifted,1.0
+3c8e0d1bb9c12ae385,Kara One,MM18,changed_value,unmatched,
+ff82019f190d1a4835,Kara One,MM18,early_one,shifted,-1.0
+a4e1b8fab5a7171a86,Kara One,MM18,duplicate,ambiguous,
+97379909baf322f0cf,Kara One,MM18,late_one,shifted,1.0
+791850ce3be343b011,Kara One,MM18,early_100ms,shifted,-100.0
+ceb27c95701894570d,Kara One,MM18,early_100ms,shifted,-100.0
+97b08cd0f3b3110989,Kara One,MM19,boundary,boundary_crossing,
+a98a45f133f1e7ce71,Kara One,MM19,outside,out_of_range,
+001394baae7cbef89f,Kara One,MM19,late_one,shifted,1.0
+d2c5fd120fe10406fa,Kara One,MM19,late_100ms,shifted,100.0
+0c2dda5a4dbf73b053,Kara One,MM19,late_one,shifted,1.0
+b8565e63754aefbbf9,Kara One,MM19,origin_reset,shifted,500.0
+4b108fd47064ca0d82,Kara One,MM19,early_one,shifted,-1.0
+a39a899845b97cc57c,Kara One,MM19,intact,agree,0.0
+bc31030b44b9196bab,Kara One,MM19,outside,out_of_range,
+a7212b35e76fd70e24,Kara One,MM19,early_100ms,shifted,-100.0
+2da625dbb451af0e59,Kara One,MM19,late_one,shifted,1.0
+e60d21eaac278ff787,Kara One,MM19,changed_value,unmatched,
+0a6a07ede47b523473,Kara One,MM19,intact,agree,0.0
+a9f1a48ef657e2e6dc,Kara One,MM19,late_100ms,shifted,100.0
+d4288e13b2e9bf2e45,Kara One,MM19,duplicate,ambiguous,
+6821ce9313c52560bf,Kara One,MM19,intact,agree,0.0
+0d9338e476dadb68e9,Kara One,MM19,origin_reset,shifted,500.0
+e055d12bd23db0c3e1,Kara One,MM19,early_one,shifted,-1.0
+177de0115b9f7380ad,Kara One,MM19,origin_reset,shifted,500.0
+fcc1404a4191cdd70d,Kara One,MM19,outside,out_of_range,
+7a520d33926f55125e,Kara One,MM19,early_one,shifted,-1.0
+442ad554f93db631ed,Kara One,MM19,early_100ms,shifted,-100.0
+9a8d99099fcd1aa601,Kara One,MM19,duplicate,ambiguous,
+a13404b7416cb249bd,Kara One,MM19,late_100ms,shifted,100.0
+7ff82617edbd3c046f,Kara One,MM19,boundary,boundary_crossing,
+a6651eea30c5cf8a08,Kara One,MM19,changed_value,unmatched,
+b916c2e367cc26b7a2,Kara One,MM19,early_100ms,shifted,-100.0
+15f1e456ffdc421431,Kara One,MM19,changed_value,unmatched,
+60ff099892f393d08d,Kara One,MM19,duplicate,ambiguous,
+7c56696fe22b8768e7,Kara One,MM19,boundary,boundary_crossing,
+bf430ebed41dbe7b51,Kara One,MM20,outside,out_of_range,
+3cc50856a8a524963c,Kara One,MM20,origin_reset,shifted,500.0
+bdc12bb6d251fbfe9f,Kara One,MM20,late_100ms,shifted,100.0
+c1de39f6e2495a3f11,Kara One,MM20,changed_value,unmatched,
+111f743aad594ba9a7,Kara One,MM20,late_one,shifted,1.0
+001947668e9d213005,Kara One,MM20,boundary,boundary_crossing,
+47dc4e4094dbe039cb,Kara One,MM20,early_100ms,shifted,-100.0
+8eb577c2af20f71c2d,Kara One,MM20,outside,out_of_range,
+7fb187130d2642574e,Kara One,MM20,duplicate,ambiguous,
+cd9c9542794bdd15de,Kara One,MM20,intact,agree,0.0
+cff438c4d8217970a0,Kara One,MM20,boundary,boundary_crossing,
+a471dd1b77797a0b0c,Kara One,MM20,intact,agree,0.0
+0da182ca83324a98c2,Kara One,MM20,early_one,shifted,-1.0
+5a5bbfd32e8456e4f2,Kara One,MM20,origin_reset,shifted,500.0
+64965febe850f84d73,Kara One,MM20,outside,out_of_range,
+70e33897c92cb8f899,Kara One,MM20,duplicate,ambiguous,
+dd49ff1ddb190bca0e,Kara One,MM20,duplicate,ambiguous,
+b673c74b2cdd82e7e1,Kara One,MM20,changed_value,unmatched,
+00d039219a6c7f1739,Kara One,MM20,late_100ms,shifted,100.0
+2f89723f777b5da872,Kara One,MM20,early_one,shifted,-1.0
+b8518ee65e3c51249b,Kara One,MM20,late_100ms,shifted,100.0
+df35ac059b4bcfc1b0,Kara One,MM20,late_one,shifted,1.0
+0afb40e48ac32f2ff5,Kara One,MM20,intact,agree,0.0
+14c2dd8c4567525757,Kara One,MM20,origin_reset,shifted,500.0
+a3cfee9d9df3deefb9,Kara One,MM20,early_one,shifted,-1.0
+2c4b22122517f71671,Kara One,MM20,late_one,shifted,1.0
+bff0c1cb363dd0d793,Kara One,MM20,changed_value,unmatched,
+5dd3a3b59c098fefbb,Kara One,MM20,early_100ms,shifted,-100.0
+ae9fd491cc76c8f743,Kara One,MM20,early_100ms,shifted,-100.0
+b007b3f57ba986258f,Kara One,MM20,boundary,boundary_crossing,
+5526b83aa373dbed42,Kara One,MM21,changed_value,unmatched,
+4eb16ba0221df0590d,Kara One,MM21,late_one,shifted,1.0
+a8de3e8844ff0f0da6,Kara One,MM21,early_one,shifted,-1.0
+c7a08157ca61723856,Kara One,MM21,early_100ms,shifted,-100.0
+58b44d0db50df10fad,Kara One,MM21,late_100ms,shifted,100.0
+bdbd5be6dfce375652,Kara One,MM21,late_one,shifted,1.0
+24e82c5f8573786714,Kara One,MM21,origin_reset,shifted,500.0
+940089c8b563a1b21d,Kara One,MM21,early_100ms,shifted,-100.0
+9cebb811e0b1fb6494,Kara One,MM21,changed_value,unmatched,
+b79f9e681e23d828d9,Kara One,MM21,boundary,boundary_crossing,
+cd390dec00a1d7a613,Kara One,MM21,early_100ms,shifted,-100.0
+941d1feb2160d3acdd,Kara One,MM21,origin_reset,shifted,500.0
+a891b7c64184b6cf6b,Kara One,MM21,boundary,boundary_crossing,
+5de015a4c70cfbe5f4,Kara One,MM21,early_one,shifted,-1.0
+92588f52270f698ef9,Kara One,MM21,duplicate,ambiguous,
+fba2c8242dc0b451bc,Kara One,MM21,early_one,shifted,-1.0
+d95c62a6e9977126f5,Kara One,MM21,intact,agree,0.0
+6b8ca8bff04a1046c4,Kara One,MM21,duplicate,ambiguous,
+2ecf6087c5aba347b5,Kara One,MM21,intact,agree,0.0
+2a87b0908afd7faea8,Kara One,MM21,late_100ms,shifted,100.0
+db5bc3a7222a74dcd0,Kara One,MM21,boundary,boundary_crossing,
+bb5b8aa4f1b2435a4f,Kara One,MM21,outside,out_of_range,
+44443b54d6791eb83f,Kara One,MM21,intact,agree,0.0
+6a5806c7c433475d82,Kara One,MM21,late_one,shifted,1.0
+690264afc793ecfe1c,Kara One,MM21,outside,out_of_range,
+8f6b7110833c05d70f,Kara One,MM21,changed_value,unmatched,
+236525e29bc6ce08ff,Kara One,MM21,origin_reset,shifted,500.0
+7b5d792ec7dd721a9b,Kara One,MM21,outside,out_of_range,
+ed0aa83957089888b3,Kara One,MM21,late_100ms,shifted,100.0
+07c3e2beed1c5f1fc0,Kara One,MM21,duplicate,ambiguous,
+f1dea6ae75c57ee42a,Kara One,P02,changed_value,unmatched,
+5f7ef5605989fd2825,Kara One,P02,early_one,shifted,-1.0
+ddfe595f5481b1356d,Kara One,P02,late_100ms,shifted,100.0
+49e49a2d3554404e06,Kara One,P02,changed_value,unmatched,
+740fb84e380ad338eb,Kara One,P02,early_100ms,shifted,-100.0
+24814400bab97e0b17,Kara One,P02,duplicate,ambiguous,
+5148c89e45ccb85b65,Kara One,P02,origin_reset,shifted,500.0
+5e262a8e40e10e8f39,Kara One,P02,duplicate,ambiguous,
+a0b75426a863cd1323,Kara One,P02,early_one,shifted,-1.0
+3858b33d357617899a,Kara One,P02,duplicate,ambiguous,
+31089cd995ecb17690,Kara One,P02,changed_value,unmatched,
+f4a87ce385811b2a82,Kara One,P02,late_one,shifted,1.0
+ac30722573ee7e5c37,Kara One,P02,late_one,shifted,1.0
+790ec4870e4c8731b3,Kara One,P02,boundary,boundary_crossing,
+2f012754900cb243f4,Kara One,P02,early_one,shifted,-1.0
+b6ab9379f4e6ba7011,Kara One,P02,intact,agree,0.0
+1fd6e202603814deeb,Kara One,P02,origin_reset,shifted,500.0
+5d8dd6ade8d2d816ab,Kara One,P02,outside,out_of_range,
+d11be236b07dd44c00,Kara One,P02,early_100ms,shifted,-100.0
+ca5b6d99e1ce008d23,Kara One,P02,boundary,boundary_crossing,
+568555f9d74b0aa0de,Kara One,P02,early_100ms,shifted,-100.0
+ec3738a70429b1384b,Kara One,P02,boundary,boundary_crossing,
+9acc8aea21d16a5604,Kara One,P02,origin_reset,shifted,500.0
+2aa05f28a0ed6704e9,Kara One,P02,outside,out_of_range,
+57af715c72d525870a,Kara One,P02,intact,agree,0.0
+23b1b20308a2c12e27,Kara One,P02,late_100ms,shifted,100.0
+e886054ad9faa6bbb7,Kara One,P02,late_100ms,shifted,100.0
+7c8ab673c53ea50766,Kara One,P02,outside,out_of_range,
+02630ddc269c1baa1a,Kara One,P02,intact,agree,0.0
+1450b370f27bfc5791,Kara One,P02,late_one,shifted,1.0

@@ -1,0 +1,766 @@
+participant,model,condition,n,changed,exposed
+sub-01,OAS,combined,20,11,10
+sub-01,OAS,copies_10,20,7,10
+sub-01,OAS,copies_20,20,13,20
+sub-01,OAS,copies_5,20,7,10
+sub-01,OAS,flips_10,20,3,0
+sub-01,OAS,flips_20,20,3,0
+sub-01,OAS,flips_5,20,1,0
+sub-01,OAS,jitter,20,12,0
+sub-01,OAS,reference,20,0,0
+sub-01,OAS,shift_+100,20,10,0
+sub-01,OAS,shift_+250,20,9,0
+sub-01,OAS,shift_+50,20,7,0
+sub-01,OAS,shift_+500,20,13,0
+sub-01,OAS,shift_-100,20,6,0
+sub-01,OAS,shift_-250,20,10,0
+sub-01,OAS,shift_-50,20,12,0
+sub-01,OAS,shift_-500,20,11,0
+sub-01,alpha+beta,combined,20,7,10
+sub-01,alpha+beta,copies_10,20,9,10
+sub-01,alpha+beta,copies_20,20,11,20
+sub-01,alpha+beta,copies_5,20,9,10
+sub-01,alpha+beta,flips_10,20,8,0
+sub-01,alpha+beta,flips_20,20,9,0
+sub-01,alpha+beta,flips_5,20,7,0
+sub-01,alpha+beta,jitter,20,9,0
+sub-01,alpha+beta,reference,20,0,0
+sub-01,alpha+beta,shift_+100,20,5,0
+sub-01,alpha+beta,shift_+250,20,10,0
+sub-01,alpha+beta,shift_+50,20,6,0
+sub-01,alpha+beta,shift_+500,20,6,0
+sub-01,alpha+beta,shift_-100,20,5,0
+sub-01,alpha+beta,shift_-250,20,7,0
+sub-01,alpha+beta,shift_-50,20,6,0
+sub-01,alpha+beta,shift_-500,20,7,0
+sub-01,log power,combined,20,8,10
+sub-01,log power,copies_10,20,8,10
+sub-01,log power,copies_20,20,14,20
+sub-01,log power,copies_5,20,8,10
+sub-01,log power,flips_10,20,4,0
+sub-01,log power,flips_20,20,10,0
+sub-01,log power,flips_5,20,9,0
+sub-01,log power,jitter,20,4,0
+sub-01,log power,reference,20,0,0
+sub-01,log power,shift_+100,20,6,0
+sub-01,log power,shift_+250,20,8,0
+sub-01,log power,shift_+50,20,3,0
+sub-01,log power,shift_+500,20,8,0
+sub-01,log power,shift_-100,20,4,0
+sub-01,log power,shift_-250,20,6,0
+sub-01,log power,shift_-50,20,3,0
+sub-01,log power,shift_-500,20,7,0
+sub-02,OAS,combined,20,12,10
+sub-02,OAS,copies_10,20,10,10
+sub-02,OAS,copies_20,20,12,20
+sub-02,OAS,copies_5,20,10,10
+sub-02,OAS,flips_10,20,4,0
+sub-02,OAS,flips_20,20,7,0
+sub-02,OAS,flips_5,20,2,0
+sub-02,OAS,jitter,20,12,0
+sub-02,OAS,reference,20,0,0
+sub-02,OAS,shift_+100,20,8,0
+sub-02,OAS,shift_+250,20,5,0
+sub-02,OAS,shift_+50,20,13,0
+sub-02,OAS,shift_+500,20,8,0
+sub-02,OAS,shift_-100,20,9,0
+sub-02,OAS,shift_-250,20,11,0
+sub-02,OAS,shift_-50,20,7,0
+sub-02,OAS,shift_-500,20,10,0
+sub-02,alpha+beta,combined,20,11,10
+sub-02,alpha+beta,copies_10,20,4,10
+sub-02,alpha+beta,copies_20,20,9,20
+sub-02,alpha+beta,copies_5,20,4,10
+sub-02,alpha+beta,flips_10,20,4,0
+sub-02,alpha+beta,flips_20,20,7,0
+sub-02,alpha+beta,flips_5,20,3,0
+sub-02,alpha+beta,jitter,20,6,0
+sub-02,alpha+beta,reference,20,0,0
+sub-02,alpha+beta,shift_+100,20,1,0
+sub-02,alpha+beta,shift_+250,20,9,0
+sub-02,alpha+beta,shift_+50,20,2,0
+sub-02,alpha+beta,shift_+500,20,7,0
+sub-02,alpha+beta,shift_-100,20,5,0
+sub-02,alpha+beta,shift_-250,20,8,0
+sub-02,alpha+beta,shift_-50,20,5,0
+sub-02,alpha+beta,shift_-500,20,6,0
+sub-02,log power,combined,20,9,10
+sub-02,log power,copies_10,20,7,10
+sub-02,log power,copies_20,20,8,20
+sub-02,log power,copies_5,20,7,10
+sub-02,log power,flips_10,20,3,0
+sub-02,log power,flips_20,20,2,0
+sub-02,log power,flips_5,20,1,0
+sub-02,log power,jitter,20,6,0
+sub-02,log power,reference,20,0,0
+sub-02,log power,shift_+100,20,3,0
+sub-02,log power,shift_+250,20,10,0
+sub-02,log power,shift_+50,20,3,0
+sub-02,log power,shift_+500,20,11,0
+sub-02,log power,shift_-100,20,5,0
+sub-02,log power,shift_-250,20,11,0
+sub-02,log power,shift_-50,20,4,0
+sub-02,log power,shift_-500,20,13,0
+sub-03,OAS,combined,20,4,10
+sub-03,OAS,copies_10,20,4,10
+sub-03,OAS,copies_20,20,9,20
+sub-03,OAS,copies_5,20,4,10
+sub-03,OAS,flips_10,20,4,0
+sub-03,OAS,flips_20,20,0,0
+sub-03,OAS,flips_5,20,4,0
+sub-03,OAS,jitter,20,0,0
+sub-03,OAS,reference,20,0,0
+sub-03,OAS,shift_+100,20,0,0
+sub-03,OAS,shift_+250,20,0,0
+sub-03,OAS,shift_+50,20,0,0
+sub-03,OAS,shift_+500,20,0,0
+sub-03,OAS,shift_-100,20,0,0
+sub-03,OAS,shift_-250,20,0,0
+sub-03,OAS,shift_-50,20,0,0
+sub-03,OAS,shift_-500,20,0,0
+sub-03,alpha+beta,combined,20,11,10
+sub-03,alpha+beta,copies_10,20,10,10
+sub-03,alpha+beta,copies_20,20,5,20
+sub-03,alpha+beta,copies_5,20,10,10
+sub-03,alpha+beta,flips_10,20,8,0
+sub-03,alpha+beta,flips_20,20,4,0
+sub-03,alpha+beta,flips_5,20,4,0
+sub-03,alpha+beta,jitter,20,3,0
+sub-03,alpha+beta,reference,20,0,0
+sub-03,alpha+beta,shift_+100,20,2,0
+sub-03,alpha+beta,shift_+250,20,3,0
+sub-03,alpha+beta,shift_+50,20,0,0
+sub-03,alpha+beta,shift_+500,20,3,0
+sub-03,alpha+beta,shift_-100,20,1,0
+sub-03,alpha+beta,shift_-250,20,4,0
+sub-03,alpha+beta,shift_-50,20,1,0
+sub-03,alpha+beta,shift_-500,20,7,0
+sub-03,log power,combined,20,7,10
+sub-03,log power,copies_10,20,6,10
+sub-03,log power,copies_20,20,12,20
+sub-03,log power,copies_5,20,6,10
+sub-03,log power,flips_10,20,5,0
+sub-03,log power,flips_20,20,6,0
+sub-03,log power,flips_5,20,4,0
+sub-03,log power,jitter,20,6,0
+sub-03,log power,reference,20,0,0
+sub-03,log power,shift_+100,20,6,0
+sub-03,log power,shift_+250,20,9,0
+sub-03,log power,shift_+50,20,4,0
+sub-03,log power,shift_+500,20,11,0
+sub-03,log power,shift_-100,20,6,0
+sub-03,log power,shift_-250,20,13,0
+sub-03,log power,shift_-50,20,4,0
+sub-03,log power,shift_-500,20,8,0
+sub-04,OAS,combined,20,15,10
+sub-04,OAS,copies_10,20,14,10
+sub-04,OAS,copies_20,20,18,20
+sub-04,OAS,copies_5,20,14,10
+sub-04,OAS,flips_10,20,4,0
+sub-04,OAS,flips_20,20,4,0
+sub-04,OAS,flips_5,20,2,0
+sub-04,OAS,jitter,20,15,0
+sub-04,OAS,reference,20,0,0
+sub-04,OAS,shift_+100,20,10,0
+sub-04,OAS,shift_+250,20,7,0
+sub-04,OAS,shift_+50,20,11,0
+sub-04,OAS,shift_+500,20,7,0
+sub-04,OAS,shift_-100,20,7,0
+sub-04,OAS,shift_-250,20,9,0
+sub-04,OAS,shift_-50,20,8,0
+sub-04,OAS,shift_-500,20,10,0
+sub-04,alpha+beta,combined,20,7,10
+sub-04,alpha+beta,copies_10,20,4,10
+sub-04,alpha+beta,copies_20,20,8,20
+sub-04,alpha+beta,copies_5,20,4,10
+sub-04,alpha+beta,flips_10,20,5,0
+sub-04,alpha+beta,flips_20,20,2,0
+sub-04,alpha+beta,flips_5,20,4,0
+sub-04,alpha+beta,jitter,20,10,0
+sub-04,alpha+beta,reference,20,0,0
+sub-04,alpha+beta,shift_+100,20,9,0
+sub-04,alpha+beta,shift_+250,20,8,0
+sub-04,alpha+beta,shift_+50,20,6,0
+sub-04,alpha+beta,shift_+500,20,12,0
+sub-04,alpha+beta,shift_-100,20,9,0
+sub-04,alpha+beta,shift_-250,20,12,0
+sub-04,alpha+beta,shift_-50,20,6,0
+sub-04,alpha+beta,shift_-500,20,7,0
+sub-04,log power,combined,20,10,10
+sub-04,log power,copies_10,20,12,10
+sub-04,log power,copies_20,20,16,20
+sub-04,log power,copies_5,20,12,10
+sub-04,log power,flips_10,20,7,0
+sub-04,log power,flips_20,20,10,0
+sub-04,log power,flips_5,20,5,0
+sub-04,log power,jitter,20,1,0
+sub-04,log power,reference,20,0,0
+sub-04,log power,shift_+100,20,2,0
+sub-04,log power,shift_+250,20,3,0
+sub-04,log power,shift_+50,20,2,0
+sub-04,log power,shift_+500,20,5,0
+sub-04,log power,shift_-100,20,7,0
+sub-04,log power,shift_-250,20,10,0
+sub-04,log power,shift_-50,20,4,0
+sub-04,log power,shift_-500,20,10,0
+sub-05,OAS,combined,20,9,10
+sub-05,OAS,copies_10,20,8,10
+sub-05,OAS,copies_20,20,13,20
+sub-05,OAS,copies_5,20,8,10
+sub-05,OAS,flips_10,20,7,0
+sub-05,OAS,flips_20,20,9,0
+sub-05,OAS,flips_5,20,5,0
+sub-05,OAS,jitter,20,9,0
+sub-05,OAS,reference,20,0,0
+sub-05,OAS,shift_+100,20,10,0
+sub-05,OAS,shift_+250,20,8,0
+sub-05,OAS,shift_+50,20,4,0
+sub-05,OAS,shift_+500,20,10,0
+sub-05,OAS,shift_-100,20,7,0
+sub-05,OAS,shift_-250,20,8,0
+sub-05,OAS,shift_-50,20,12,0
+sub-05,OAS,shift_-500,20,8,0
+sub-05,alpha+beta,combined,20,5,10
+sub-05,alpha+beta,copies_10,20,3,10
+sub-05,alpha+beta,copies_20,20,10,20
+sub-05,alpha+beta,copies_5,20,3,10
+sub-05,alpha+beta,flips_10,20,4,0
+sub-05,alpha+beta,flips_20,20,6,0
+sub-05,alpha+beta,flips_5,20,2,0
+sub-05,alpha+beta,jitter,20,7,0
+sub-05,alpha+beta,reference,20,0,0
+sub-05,alpha+beta,shift_+100,20,8,0
+sub-05,alpha+beta,shift_+250,20,8,0
+sub-05,alpha+beta,shift_+50,20,6,0
+sub-05,alpha+beta,shift_+500,20,6,0
+sub-05,alpha+beta,shift_-100,20,7,0
+sub-05,alpha+beta,shift_-250,20,10,0
+sub-05,alpha+beta,shift_-50,20,5,0
+sub-05,alpha+beta,shift_-500,20,11,0
+sub-05,log power,combined,20,8,10
+sub-05,log power,copies_10,20,6,10
+sub-05,log power,copies_20,20,12,20
+sub-05,log power,copies_5,20,6,10
+sub-05,log power,flips_10,20,6,0
+sub-05,log power,flips_20,20,6,0
+sub-05,log power,flips_5,20,4,0
+sub-05,log power,jitter,20,9,0
+sub-05,log power,reference,20,0,0
+sub-05,log power,shift_+100,20,7,0
+sub-05,log power,shift_+250,20,12,0
+sub-05,log power,shift_+50,20,4,0
+sub-05,log power,shift_+500,20,9,0
+sub-05,log power,shift_-100,20,6,0
+sub-05,log power,shift_-250,20,9,0
+sub-05,log power,shift_-50,20,4,0
+sub-05,log power,shift_-500,20,10,0
+sub-06,OAS,combined,20,10,10
+sub-06,OAS,copies_10,20,8,10
+sub-06,OAS,copies_20,20,7,20
+sub-06,OAS,copies_5,20,8,10
+sub-06,OAS,flips_10,20,5,0
+sub-06,OAS,flips_20,20,5,0
+sub-06,OAS,flips_5,20,8,0
+sub-06,OAS,jitter,20,11,0
+sub-06,OAS,reference,20,0,0
+sub-06,OAS,shift_+100,20,10,0
+sub-06,OAS,shift_+250,20,5,0
+sub-06,OAS,shift_+50,20,7,0
+sub-06,OAS,shift_+500,20,9,0
+sub-06,OAS,shift_-100,20,8,0
+sub-06,OAS,shift_-250,20,6,0
+sub-06,OAS,shift_-50,20,9,0
+sub-06,OAS,shift_-500,20,8,0
+sub-06,alpha+beta,combined,20,9,10
+sub-06,alpha+beta,copies_10,20,7,10
+sub-06,alpha+beta,copies_20,20,10,20
+sub-06,alpha+beta,copies_5,20,7,10
+sub-06,alpha+beta,flips_10,20,7,0
+sub-06,alpha+beta,flips_20,20,6,0
+sub-06,alpha+beta,flips_5,20,7,0
+sub-06,alpha+beta,jitter,20,6,0
+sub-06,alpha+beta,reference,20,0,0
+sub-06,alpha+beta,shift_+100,20,10,0
+sub-06,alpha+beta,shift_+250,20,10,0
+sub-06,alpha+beta,shift_+50,20,8,0
+sub-06,alpha+beta,shift_+500,20,13,0
+sub-06,alpha+beta,shift_-100,20,11,0
+sub-06,alpha+beta,shift_-250,20,12,0
+sub-06,alpha+beta,shift_-50,20,6,0
+sub-06,alpha+beta,shift_-500,20,9,0
+sub-06,log power,combined,20,7,10
+sub-06,log power,copies_10,20,7,10
+sub-06,log power,copies_20,20,8,20
+sub-06,log power,copies_5,20,7,10
+sub-06,log power,flips_10,20,7,0
+sub-06,log power,flips_20,20,4,0
+sub-06,log power,flips_5,20,3,0
+sub-06,log power,jitter,20,8,0
+sub-06,log power,reference,20,0,0
+sub-06,log power,shift_+100,20,7,0
+sub-06,log power,shift_+250,20,11,0
+sub-06,log power,shift_+50,20,3,0
+sub-06,log power,shift_+500,20,5,0
+sub-06,log power,shift_-100,20,2,0
+sub-06,log power,shift_-250,20,8,0
+sub-06,log power,shift_-50,20,1,0
+sub-06,log power,shift_-500,20,11,0
+sub-07,OAS,combined,20,11,10
+sub-07,OAS,copies_10,20,7,10
+sub-07,OAS,copies_20,20,10,20
+sub-07,OAS,copies_5,20,7,10
+sub-07,OAS,flips_10,20,6,0
+sub-07,OAS,flips_20,20,7,0
+sub-07,OAS,flips_5,20,4,0
+sub-07,OAS,jitter,20,8,0
+sub-07,OAS,reference,20,0,0
+sub-07,OAS,shift_+100,20,3,0
+sub-07,OAS,shift_+250,20,6,0
+sub-07,OAS,shift_+50,20,3,0
+sub-07,OAS,shift_+500,20,8,0
+sub-07,OAS,shift_-100,20,6,0
+sub-07,OAS,shift_-250,20,4,0
+sub-07,OAS,shift_-50,20,6,0
+sub-07,OAS,shift_-500,20,13,0
+sub-07,alpha+beta,combined,20,9,10
+sub-07,alpha+beta,copies_10,20,7,10
+sub-07,alpha+beta,copies_20,20,8,20
+sub-07,alpha+beta,copies_5,20,7,10
+sub-07,alpha+beta,flips_10,20,4,0
+sub-07,alpha+beta,flips_20,20,6,0
+sub-07,alpha+beta,flips_5,20,4,0
+sub-07,alpha+beta,jitter,20,8,0
+sub-07,alpha+beta,reference,20,0,0
+sub-07,alpha+beta,shift_+100,20,6,0
+sub-07,alpha+beta,shift_+250,20,11,0
+sub-07,alpha+beta,shift_+50,20,7,0
+sub-07,alpha+beta,shift_+500,20,6,0
+sub-07,alpha+beta,shift_-100,20,7,0
+sub-07,alpha+beta,shift_-250,20,10,0
+sub-07,alpha+beta,shift_-50,20,9,0
+sub-07,alpha+beta,shift_-500,20,10,0
+sub-07,log power,combined,20,10,10
+sub-07,log power,copies_10,20,7,10
+sub-07,log power,copies_20,20,9,20
+sub-07,log power,copies_5,20,7,10
+sub-07,log power,flips_10,20,8,0
+sub-07,log power,flips_20,20,8,0
+sub-07,log power,flips_5,20,4,0
+sub-07,log power,jitter,20,8,0
+sub-07,log power,reference,20,0,0
+sub-07,log power,shift_+100,20,6,0
+sub-07,log power,shift_+250,20,6,0
+sub-07,log power,shift_+50,20,0,0
+sub-07,log power,shift_+500,20,8,0
+sub-07,log power,shift_-100,20,4,0
+sub-07,log power,shift_-250,20,8,0
+sub-07,log power,shift_-50,20,2,0
+sub-07,log power,shift_-500,20,11,0
+sub-08,OAS,combined,20,12,10
+sub-08,OAS,copies_10,20,9,10
+sub-08,OAS,copies_20,20,12,20
+sub-08,OAS,copies_5,20,9,10
+sub-08,OAS,flips_10,20,7,0
+sub-08,OAS,flips_20,20,4,0
+sub-08,OAS,flips_5,20,2,0
+sub-08,OAS,jitter,20,11,0
+sub-08,OAS,reference,20,0,0
+sub-08,OAS,shift_+100,20,9,0
+sub-08,OAS,shift_+250,20,9,0
+sub-08,OAS,shift_+50,20,7,0
+sub-08,OAS,shift_+500,20,11,0
+sub-08,OAS,shift_-100,20,10,0
+sub-08,OAS,shift_-250,20,9,0
+sub-08,OAS,shift_-50,20,11,0
+sub-08,OAS,shift_-500,20,16,0
+sub-08,alpha+beta,combined,20,6,10
+sub-08,alpha+beta,copies_10,20,6,10
+sub-08,alpha+beta,copies_20,20,10,20
+sub-08,alpha+beta,copies_5,20,6,10
+sub-08,alpha+beta,flips_10,20,3,0
+sub-08,alpha+beta,flips_20,20,7,0
+sub-08,alpha+beta,flips_5,20,0,0
+sub-08,alpha+beta,jitter,20,7,0
+sub-08,alpha+beta,reference,20,0,0
+sub-08,alpha+beta,shift_+100,20,8,0
+sub-08,alpha+beta,shift_+250,20,8,0
+sub-08,alpha+beta,shift_+50,20,6,0
+sub-08,alpha+beta,shift_+500,20,9,0
+sub-08,alpha+beta,shift_-100,20,6,0
+sub-08,alpha+beta,shift_-250,20,9,0
+sub-08,alpha+beta,shift_-50,20,2,0
+sub-08,alpha+beta,shift_-500,20,9,0
+sub-08,log power,combined,20,12,10
+sub-08,log power,copies_10,20,6,10
+sub-08,log power,copies_20,20,12,20
+sub-08,log power,copies_5,20,6,10
+sub-08,log power,flips_10,20,4,0
+sub-08,log power,flips_20,20,5,0
+sub-08,log power,flips_5,20,1,0
+sub-08,log power,jitter,20,6,0
+sub-08,log power,reference,20,0,0
+sub-08,log power,shift_+100,20,3,0
+sub-08,log power,shift_+250,20,13,0
+sub-08,log power,shift_+50,20,2,0
+sub-08,log power,shift_+500,20,9,0
+sub-08,log power,shift_-100,20,5,0
+sub-08,log power,shift_-250,20,7,0
+sub-08,log power,shift_-50,20,3,0
+sub-08,log power,shift_-500,20,10,0
+sub-09,OAS,combined,20,6,10
+sub-09,OAS,copies_10,20,4,10
+sub-09,OAS,copies_20,20,9,20
+sub-09,OAS,copies_5,20,4,10
+sub-09,OAS,flips_10,20,2,0
+sub-09,OAS,flips_20,20,6,0
+sub-09,OAS,flips_5,20,2,0
+sub-09,OAS,jitter,20,8,0
+sub-09,OAS,reference,20,0,0
+sub-09,OAS,shift_+100,20,8,0
+sub-09,OAS,shift_+250,20,7,0
+sub-09,OAS,shift_+50,20,7,0
+sub-09,OAS,shift_+500,20,9,0
+sub-09,OAS,shift_-100,20,6,0
+sub-09,OAS,shift_-250,20,9,0
+sub-09,OAS,shift_-50,20,10,0
+sub-09,OAS,shift_-500,20,9,0
+sub-09,alpha+beta,combined,20,10,10
+sub-09,alpha+beta,copies_10,20,8,10
+sub-09,alpha+beta,copies_20,20,9,20
+sub-09,alpha+beta,copies_5,20,8,10
+sub-09,alpha+beta,flips_10,20,4,0
+sub-09,alpha+beta,flips_20,20,8,0
+sub-09,alpha+beta,flips_5,20,2,0
+sub-09,alpha+beta,jitter,20,9,0
+sub-09,alpha+beta,reference,20,0,0
+sub-09,alpha+beta,shift_+100,20,8,0
+sub-09,alpha+beta,shift_+250,20,11,0
+sub-09,alpha+beta,shift_+50,20,9,0
+sub-09,alpha+beta,shift_+500,20,7,0
+sub-09,alpha+beta,shift_-100,20,11,0
+sub-09,alpha+beta,shift_-250,20,12,0
+sub-09,alpha+beta,shift_-50,20,6,0
+sub-09,alpha+beta,shift_-500,20,9,0
+sub-09,log power,combined,20,11,10
+sub-09,log power,copies_10,20,12,10
+sub-09,log power,copies_20,20,12,20
+sub-09,log power,copies_5,20,12,10
+sub-09,log power,flips_10,20,4,0
+sub-09,log power,flips_20,20,5,0
+sub-09,log power,flips_5,20,2,0
+sub-09,log power,jitter,20,3,0
+sub-09,log power,reference,20,0,0
+sub-09,log power,shift_+100,20,4,0
+sub-09,log power,shift_+250,20,7,0
+sub-09,log power,shift_+50,20,3,0
+sub-09,log power,shift_+500,20,9,0
+sub-09,log power,shift_-100,20,4,0
+sub-09,log power,shift_-250,20,12,0
+sub-09,log power,shift_-50,20,1,0
+sub-09,log power,shift_-500,20,12,0
+sub-10,OAS,combined,20,12,10
+sub-10,OAS,copies_10,20,8,10
+sub-10,OAS,copies_20,20,10,20
+sub-10,OAS,copies_5,20,8,10
+sub-10,OAS,flips_10,20,10,0
+sub-10,OAS,flips_20,20,12,0
+sub-10,OAS,flips_5,20,5,0
+sub-10,OAS,jitter,20,12,0
+sub-10,OAS,reference,20,0,0
+sub-10,OAS,shift_+100,20,5,0
+sub-10,OAS,shift_+250,20,11,0
+sub-10,OAS,shift_+50,20,5,0
+sub-10,OAS,shift_+500,20,4,0
+sub-10,OAS,shift_-100,20,7,0
+sub-10,OAS,shift_-250,20,8,0
+sub-10,OAS,shift_-50,20,9,0
+sub-10,OAS,shift_-500,20,9,0
+sub-10,alpha+beta,combined,20,9,10
+sub-10,alpha+beta,copies_10,20,6,10
+sub-10,alpha+beta,copies_20,20,12,20
+sub-10,alpha+beta,copies_5,20,6,10
+sub-10,alpha+beta,flips_10,20,3,0
+sub-10,alpha+beta,flips_20,20,6,0
+sub-10,alpha+beta,flips_5,20,3,0
+sub-10,alpha+beta,jitter,20,5,0
+sub-10,alpha+beta,reference,20,0,0
+sub-10,alpha+beta,shift_+100,20,7,0
+sub-10,alpha+beta,shift_+250,20,6,0
+sub-10,alpha+beta,shift_+50,20,8,0
+sub-10,alpha+beta,shift_+500,20,9,0
+sub-10,alpha+beta,shift_-100,20,4,0
+sub-10,alpha+beta,shift_-250,20,9,0
+sub-10,alpha+beta,shift_-50,20,4,0
+sub-10,alpha+beta,shift_-500,20,4,0
+sub-10,log power,combined,20,12,10
+sub-10,log power,copies_10,20,11,10
+sub-10,log power,copies_20,20,12,20
+sub-10,log power,copies_5,20,11,10
+sub-10,log power,flips_10,20,5,0
+sub-10,log power,flips_20,20,7,0
+sub-10,log power,flips_5,20,2,0
+sub-10,log power,jitter,20,8,0
+sub-10,log power,reference,20,0,0
+sub-10,log power,shift_+100,20,3,0
+sub-10,log power,shift_+250,20,12,0
+sub-10,log power,shift_+50,20,1,0
+sub-10,log power,shift_+500,20,12,0
+sub-10,log power,shift_-100,20,2,0
+sub-10,log power,shift_-250,20,7,0
+sub-10,log power,shift_-50,20,1,0
+sub-10,log power,shift_-500,20,8,0
+sub-11,OAS,combined,20,8,10
+sub-11,OAS,copies_10,20,5,10
+sub-11,OAS,copies_20,20,7,20
+sub-11,OAS,copies_5,20,5,10
+sub-11,OAS,flips_10,20,5,0
+sub-11,OAS,flips_20,20,5,0
+sub-11,OAS,flips_5,20,3,0
+sub-11,OAS,jitter,20,11,0
+sub-11,OAS,reference,20,0,0
+sub-11,OAS,shift_+100,20,7,0
+sub-11,OAS,shift_+250,20,10,0
+sub-11,OAS,shift_+50,20,10,0
+sub-11,OAS,shift_+500,20,12,0
+sub-11,OAS,shift_-100,20,11,0
+sub-11,OAS,shift_-250,20,7,0
+sub-11,OAS,shift_-50,20,10,0
+sub-11,OAS,shift_-500,20,10,0
+sub-11,alpha+beta,combined,20,10,10
+sub-11,alpha+beta,copies_10,20,5,10
+sub-11,alpha+beta,copies_20,20,11,20
+sub-11,alpha+beta,copies_5,20,5,10
+sub-11,alpha+beta,flips_10,20,4,0
+sub-11,alpha+beta,flips_20,20,7,0
+sub-11,alpha+beta,flips_5,20,3,0
+sub-11,alpha+beta,jitter,20,10,0
+sub-11,alpha+beta,reference,20,0,0
+sub-11,alpha+beta,shift_+100,20,6,0
+sub-11,alpha+beta,shift_+250,20,5,0
+sub-11,alpha+beta,shift_+50,20,6,0
+sub-11,alpha+beta,shift_+500,20,9,0
+sub-11,alpha+beta,shift_-100,20,8,0
+sub-11,alpha+beta,shift_-250,20,7,0
+sub-11,alpha+beta,shift_-50,20,4,0
+sub-11,alpha+beta,shift_-500,20,7,0
+sub-11,log power,combined,20,7,10
+sub-11,log power,copies_10,20,8,10
+sub-11,log power,copies_20,20,10,20
+sub-11,log power,copies_5,20,8,10
+sub-11,log power,flips_10,20,4,0
+sub-11,log power,flips_20,20,6,0
+sub-11,log power,flips_5,20,4,0
+sub-11,log power,jitter,20,4,0
+sub-11,log power,reference,20,0,0
+sub-11,log power,shift_+100,20,2,0
+sub-11,log power,shift_+250,20,7,0
+sub-11,log power,shift_+50,20,0,0
+sub-11,log power,shift_+500,20,10,0
+sub-11,log power,shift_-100,20,3,0
+sub-11,log power,shift_-250,20,6,0
+sub-11,log power,shift_-50,20,1,0
+sub-11,log power,shift_-500,20,10,0
+sub-12,OAS,combined,20,10,10
+sub-12,OAS,copies_10,20,11,10
+sub-12,OAS,copies_20,20,8,20
+sub-12,OAS,copies_5,20,11,10
+sub-12,OAS,flips_10,20,4,0
+sub-12,OAS,flips_20,20,5,0
+sub-12,OAS,flips_5,20,5,0
+sub-12,OAS,jitter,20,10,0
+sub-12,OAS,reference,20,0,0
+sub-12,OAS,shift_+100,20,11,0
+sub-12,OAS,shift_+250,20,14,0
+sub-12,OAS,shift_+50,20,10,0
+sub-12,OAS,shift_+500,20,11,0
+sub-12,OAS,shift_-100,20,10,0
+sub-12,OAS,shift_-250,20,11,0
+sub-12,OAS,shift_-50,20,7,0
+sub-12,OAS,shift_-500,20,5,0
+sub-12,alpha+beta,combined,20,10,10
+sub-12,alpha+beta,copies_10,20,6,10
+sub-12,alpha+beta,copies_20,20,9,20
+sub-12,alpha+beta,copies_5,20,6,10
+sub-12,alpha+beta,flips_10,20,2,0
+sub-12,alpha+beta,flips_20,20,7,0
+sub-12,alpha+beta,flips_5,20,2,0
+sub-12,alpha+beta,jitter,20,9,0
+sub-12,alpha+beta,reference,20,0,0
+sub-12,alpha+beta,shift_+100,20,6,0
+sub-12,alpha+beta,shift_+250,20,9,0
+sub-12,alpha+beta,shift_+50,20,5,0
+sub-12,alpha+beta,shift_+500,20,4,0
+sub-12,alpha+beta,shift_-100,20,10,0
+sub-12,alpha+beta,shift_-250,20,5,0
+sub-12,alpha+beta,shift_-50,20,4,0
+sub-12,alpha+beta,shift_-500,20,8,0
+sub-12,log power,combined,20,7,10
+sub-12,log power,copies_10,20,4,10
+sub-12,log power,copies_20,20,8,20
+sub-12,log power,copies_5,20,4,10
+sub-12,log power,flips_10,20,3,0
+sub-12,log power,flips_20,20,6,0
+sub-12,log power,flips_5,20,3,0
+sub-12,log power,jitter,20,8,0
+sub-12,log power,reference,20,0,0
+sub-12,log power,shift_+100,20,7,0
+sub-12,log power,shift_+250,20,8,0
+sub-12,log power,shift_+50,20,5,0
+sub-12,log power,shift_+500,20,10,0
+sub-12,log power,shift_-100,20,5,0
+sub-12,log power,shift_-250,20,9,0
+sub-12,log power,shift_-50,20,4,0
+sub-12,log power,shift_-500,20,10,0
+sub-13,OAS,combined,20,11,10
+sub-13,OAS,copies_10,20,4,10
+sub-13,OAS,copies_20,20,7,20
+sub-13,OAS,copies_5,20,4,10
+sub-13,OAS,flips_10,20,3,0
+sub-13,OAS,flips_20,20,8,0
+sub-13,OAS,flips_5,20,2,0
+sub-13,OAS,jitter,20,12,0
+sub-13,OAS,reference,20,0,0
+sub-13,OAS,shift_+100,20,3,0
+sub-13,OAS,shift_+250,20,9,0
+sub-13,OAS,shift_+50,20,15,0
+sub-13,OAS,shift_+500,20,7,0
+sub-13,OAS,shift_-100,20,11,0
+sub-13,OAS,shift_-250,20,6,0
+sub-13,OAS,shift_-50,20,6,0
+sub-13,OAS,shift_-500,20,6,0
+sub-13,alpha+beta,combined,20,4,10
+sub-13,alpha+beta,copies_10,20,3,10
+sub-13,alpha+beta,copies_20,20,5,20
+sub-13,alpha+beta,copies_5,20,3,10
+sub-13,alpha+beta,flips_10,20,4,0
+sub-13,alpha+beta,flips_20,20,6,0
+sub-13,alpha+beta,flips_5,20,2,0
+sub-13,alpha+beta,jitter,20,9,0
+sub-13,alpha+beta,reference,20,0,0
+sub-13,alpha+beta,shift_+100,20,7,0
+sub-13,alpha+beta,shift_+250,20,6,0
+sub-13,alpha+beta,shift_+50,20,7,0
+sub-13,alpha+beta,shift_+500,20,11,0
+sub-13,alpha+beta,shift_-100,20,5,0
+sub-13,alpha+beta,shift_-250,20,6,0
+sub-13,alpha+beta,shift_-50,20,7,0
+sub-13,alpha+beta,shift_-500,20,7,0
+sub-13,log power,combined,20,10,10
+sub-13,log power,copies_10,20,8,10
+sub-13,log power,copies_20,20,8,20
+sub-13,log power,copies_5,20,8,10
+sub-13,log power,flips_10,20,5,0
+sub-13,log power,flips_20,20,11,0
+sub-13,log power,flips_5,20,3,0
+sub-13,log power,jitter,20,8,0
+sub-13,log power,reference,20,0,0
+sub-13,log power,shift_+100,20,7,0
+sub-13,log power,shift_+250,20,11,0
+sub-13,log power,shift_+50,20,3,0
+sub-13,log power,shift_+500,20,7,0
+sub-13,log power,shift_-100,20,2,0
+sub-13,log power,shift_-250,20,6,0
+sub-13,log power,shift_-50,20,2,0
+sub-13,log power,shift_-500,20,6,0
+sub-14,OAS,combined,20,6,10
+sub-14,OAS,copies_10,20,4,10
+sub-14,OAS,copies_20,20,8,20
+sub-14,OAS,copies_5,20,4,10
+sub-14,OAS,flips_10,20,2,0
+sub-14,OAS,flips_20,20,4,0
+sub-14,OAS,flips_5,20,4,0
+sub-14,OAS,jitter,20,12,0
+sub-14,OAS,reference,20,0,0
+sub-14,OAS,shift_+100,20,7,0
+sub-14,OAS,shift_+250,20,4,0
+sub-14,OAS,shift_+50,20,8,0
+sub-14,OAS,shift_+500,20,10,0
+sub-14,OAS,shift_-100,20,7,0
+sub-14,OAS,shift_-250,20,5,0
+sub-14,OAS,shift_-50,20,8,0
+sub-14,OAS,shift_-500,20,6,0
+sub-14,alpha+beta,combined,20,12,10
+sub-14,alpha+beta,copies_10,20,8,10
+sub-14,alpha+beta,copies_20,20,13,20
+sub-14,alpha+beta,copies_5,20,8,10
+sub-14,alpha+beta,flips_10,20,5,0
+sub-14,alpha+beta,flips_20,20,5,0
+sub-14,alpha+beta,flips_5,20,4,0
+sub-14,alpha+beta,jitter,20,12,0
+sub-14,alpha+beta,reference,20,0,0
+sub-14,alpha+beta,shift_+100,20,7,0
+sub-14,alpha+beta,shift_+250,20,11,0
+sub-14,alpha+beta,shift_+50,20,9,0
+sub-14,alpha+beta,shift_+500,20,6,0
+sub-14,alpha+beta,shift_-100,20,11,0
+sub-14,alpha+beta,shift_-250,20,10,0
+sub-14,alpha+beta,shift_-50,20,10,0
+sub-14,alpha+beta,shift_-500,20,11,0
+sub-14,log power,combined,20,5,10
+sub-14,log power,copies_10,20,6,10
+sub-14,log power,copies_20,20,12,20
+sub-14,log power,copies_5,20,6,10
+sub-14,log power,flips_10,20,4,0
+sub-14,log power,flips_20,20,7,0
+sub-14,log power,flips_5,20,1,0
+sub-14,log power,jitter,20,4,0
+sub-14,log power,reference,20,0,0
+sub-14,log power,shift_+100,20,3,0
+sub-14,log power,shift_+250,20,7,0
+sub-14,log power,shift_+50,20,2,0
+sub-14,log power,shift_+500,20,13,0
+sub-14,log power,shift_-100,20,3,0
+sub-14,log power,shift_-250,20,5,0
+sub-14,log power,shift_-50,20,2,0
+sub-14,log power,shift_-500,20,9,0
+sub-15,OAS,combined,20,7,10
+sub-15,OAS,copies_10,20,0,10
+sub-15,OAS,copies_20,20,0,20
+sub-15,OAS,copies_5,20,0,10
+sub-15,OAS,flips_10,20,1,0
+sub-15,OAS,flips_20,20,1,0
+sub-15,OAS,flips_5,20,1,0
+sub-15,OAS,jitter,20,2,0
+sub-15,OAS,reference,20,0,0
+sub-15,OAS,shift_+100,20,1,0
+sub-15,OAS,shift_+250,20,1,0
+sub-15,OAS,shift_+50,20,0,0
+sub-15,OAS,shift_+500,20,1,0
+sub-15,OAS,shift_-100,20,1,0
+sub-15,OAS,shift_-250,20,1,0
+sub-15,OAS,shift_-50,20,1,0
+sub-15,OAS,shift_-500,20,2,0
+sub-15,alpha+beta,combined,20,12,10
+sub-15,alpha+beta,copies_10,20,5,10
+sub-15,alpha+beta,copies_20,20,15,20
+sub-15,alpha+beta,copies_5,20,5,10
+sub-15,alpha+beta,flips_10,20,6,0
+sub-15,alpha+beta,flips_20,20,7,0
+sub-15,alpha+beta,flips_5,20,8,0
+sub-15,alpha+beta,jitter,20,3,0
+sub-15,alpha+beta,reference,20,0,0
+sub-15,alpha+beta,shift_+100,20,4,0
+sub-15,alpha+beta,shift_+250,20,4,0
+sub-15,alpha+beta,shift_+50,20,2,0
+sub-15,alpha+beta,shift_+500,20,2,0
+sub-15,alpha+beta,shift_-100,20,2,0
+sub-15,alpha+beta,shift_-250,20,3,0
+sub-15,alpha+beta,shift_-50,20,5,0
+sub-15,alpha+beta,shift_-500,20,4,0
+sub-15,log power,combined,20,14,10
+sub-15,log power,copies_10,20,10,10
+sub-15,log power,copies_20,20,9,20
+sub-15,log power,copies_5,20,10,10
+sub-15,log power,flips_10,20,5,0
+sub-15,log power,flips_20,20,6,0
+sub-15,log power,flips_5,20,3,0
+sub-15,log power,jitter,20,12,0
+sub-15,log power,reference,20,0,0
+sub-15,log power,shift_+100,20,6,0
+sub-15,log power,shift_+250,20,8,0
+sub-15,log power,shift_+50,20,5,0
+sub-15,log power,shift_+500,20,8,0
+sub-15,log power,shift_-100,20,4,0
+sub-15,log power,shift_-250,20,6,0
+sub-15,log power,shift_-50,20,2,0
+sub-15,log power,shift_-500,20,8,0

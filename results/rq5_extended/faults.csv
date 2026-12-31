@@ -1,0 +1,121 @@
+suite,method,kind,expected,n,faults,alerts,intact,false_alarms,locatable,localized,duplicates,abstained,decisions_correct,shifted_inputs,known_offsets_recovered,blind,blind_alerts,any_alarm
+basic,MNE + equality,boundary,boundary_crossing,144,144,144,0,0,0,,0,,,0,,0,0,144
+basic,MNE + equality,changed_value,unmatched,144,144,144,0,0,0,,0,,,0,,0,0,144
+basic,MNE + equality,duplicate,ambiguous,144,0,0,0,0,0,,144,,,0,,0,0,0
+basic,MNE + equality,early_100ms,shifted,144,144,144,0,0,144,,0,,,144,,0,0,144
+basic,MNE + equality,early_one,shifted,144,144,144,0,0,144,,0,,,144,,0,0,144
+basic,MNE + equality,intact,agree,144,0,0,144,0,0,,0,,,0,,0,0,0
+basic,MNE + equality,late_100ms,shifted,144,144,144,0,0,144,,0,,,144,,0,0,144
+basic,MNE + equality,late_one,shifted,144,144,144,0,0,144,,0,,,144,,0,0,144
+basic,MNE + equality,origin_reset,shifted,144,144,144,0,0,144,,0,,,144,,0,0,144
+basic,MNE + equality,outside,out_of_range,144,144,144,0,0,0,,0,,,0,,0,0,144
+basic,MNE + search,boundary,boundary_crossing,144,144,144,0,0,0,0.0,0,0.0,144.0,0,0.0,0,0,144
+basic,MNE + search,changed_value,unmatched,144,144,144,0,0,0,0.0,0,0.0,144.0,0,0.0,0,0,144
+basic,MNE + search,duplicate,ambiguous,144,0,0,0,0,0,0.0,144,144.0,144.0,0,0.0,0,0,0
+basic,MNE + search,early_100ms,shifted,144,144,144,0,0,144,144.0,0,0.0,144.0,144,144.0,0,0,144
+basic,MNE + search,early_one,shifted,144,144,144,0,0,144,144.0,0,0.0,144.0,144,144.0,0,0,144
+basic,MNE + search,intact,agree,144,0,0,144,0,0,0.0,0,0.0,144.0,0,0.0,0,0,0
+basic,MNE + search,late_100ms,shifted,144,144,144,0,0,144,144.0,0,0.0,144.0,144,144.0,0,0,144
+basic,MNE + search,late_one,shifted,144,144,144,0,0,144,144.0,0,0.0,144.0,144,144.0,0,0,144
+basic,MNE + search,origin_reset,shifted,144,144,144,0,0,144,144.0,0,0.0,144.0,144,144.0,0,0,144
+basic,MNE + search,outside,out_of_range,144,144,144,0,0,0,0.0,0,0.0,144.0,0,0.0,0,0,144
+basic,Neo + equality,boundary,boundary_crossing,144,144,144,0,0,0,,0,,,0,,0,0,144
+basic,Neo + equality,changed_value,unmatched,144,144,144,0,0,0,,0,,,0,,0,0,144
+basic,Neo + equality,duplicate,ambiguous,144,0,0,0,0,0,,144,,,0,,0,0,0
+basic,Neo + equality,early_100ms,shifted,144,144,144,0,0,144,,0,,,144,,0,0,144
+basic,Neo + equality,early_one,shifted,144,144,144,0,0,144,,0,,,144,,0,0,144
+basic,Neo + equality,intact,agree,144,0,0,144,0,0,,0,,,0,,0,0,0
+basic,Neo + equality,late_100ms,shifted,144,144,144,0,0,144,,0,,,144,,0,0,144
+basic,Neo + equality,late_one,shifted,144,144,144,0,0,144,,0,,,144,,0,0,144
+basic,Neo + equality,origin_reset,shifted,144,144,144,0,0,144,,0,,,144,,0,0,144
+basic,Neo + equality,outside,out_of_range,144,144,144,0,0,0,,0,,,0,,0,0,144
+basic,Neo + search,boundary,boundary_crossing,144,144,144,0,0,0,0.0,0,0.0,144.0,0,0.0,0,0,144
+basic,Neo + search,changed_value,unmatched,144,144,144,0,0,0,0.0,0,0.0,144.0,0,0.0,0,0,144
+basic,Neo + search,duplicate,ambiguous,144,0,0,0,0,0,0.0,144,144.0,144.0,0,0.0,0,0,0
+basic,Neo + search,early_100ms,shifted,144,144,144,0,0,144,144.0,0,0.0,144.0,144,144.0,0,0,144
+basic,Neo + search,early_one,shifted,144,144,144,0,0,144,144.0,0,0.0,144.0,144,144.0,0,0,144
+basic,Neo + search,intact,agree,144,0,0,144,0,0,0.0,0,0.0,144.0,0,0.0,0,0,0
+basic,Neo + search,late_100ms,shifted,144,144,144,0,0,144,144.0,0,0.0,144.0,144,144.0,0,0,144
+basic,Neo + search,late_one,shifted,144,144,144,0,0,144,144.0,0,0.0,144.0,144,144.0,0,0,144
+basic,Neo + search,origin_reset,shifted,144,144,144,0,0,144,144.0,0,0.0,144.0,144,144.0,0,0,144
+basic,Neo + search,outside,out_of_range,144,144,144,0,0,0,0.0,0,0.0,144.0,0,0.0,0,0,144
+basic,PhonoEEG-Verify,boundary,boundary_crossing,144,144,144,0,0,0,0.0,0,0.0,144.0,0,0.0,0,0,144
+basic,PhonoEEG-Verify,changed_value,unmatched,144,144,144,0,0,0,0.0,0,0.0,144.0,0,0.0,0,0,144
+basic,PhonoEEG-Verify,duplicate,ambiguous,144,0,0,0,0,0,0.0,144,144.0,144.0,0,0.0,0,0,0
+basic,PhonoEEG-Verify,early_100ms,shifted,144,144,144,0,0,144,144.0,0,0.0,144.0,144,144.0,0,0,144
+basic,PhonoEEG-Verify,early_one,shifted,144,144,144,0,0,144,144.0,0,0.0,144.0,144,144.0,0,0,144
+basic,PhonoEEG-Verify,intact,agree,144,0,0,144,0,0,0.0,0,0.0,144.0,0,0.0,0,0,0
+basic,PhonoEEG-Verify,late_100ms,shifted,144,144,144,0,0,144,144.0,0,0.0,144.0,144,144.0,0,0,144
+basic,PhonoEEG-Verify,late_one,shifted,144,144,144,0,0,144,144.0,0,0.0,144.0,144,144.0,0,0,144
+basic,PhonoEEG-Verify,origin_reset,shifted,144,144,144,0,0,144,144.0,0,0.0,144.0,144,144.0,0,0,144
+basic,PhonoEEG-Verify,outside,out_of_range,144,144,144,0,0,0,0.0,0,0.0,144.0,0,0.0,0,0,144
+stress,MNE + equality,boundary_shift,boundary_crossing,144,144,144,0,0,0,,0,,,144,,0,0,144
+stress,MNE + equality,channels,unmatched,144,144,144,0,0,0,,0,,,144,,0,0,144
+stress,MNE + equality,drift,shifted,144,144,144,0,0,144,,0,,,144,,0,0,144
+stress,MNE + equality,duplicate_shift,ambiguous,144,0,0,0,0,0,,144,,,144,,0,0,144
+stress,MNE + equality,filtered,unmatched,144,144,144,0,0,0,,0,,,144,,0,0,144
+stress,MNE + equality,gain,unmatched,144,144,144,0,0,0,,0,,,144,,0,0,144
+stress,MNE + equality,hidden_jump,shifted,144,144,144,0,0,144,,0,,,144,,0,0,144
+stress,MNE + equality,lost_sample,unmatched,144,144,144,0,0,0,,0,,,144,,0,0,144
+stress,MNE + equality,nonfinite,unmatched,144,144,144,0,0,0,,0,,,144,,0,0,144
+stress,MNE + equality,repeated_sample,unmatched,144,144,144,0,0,0,,0,,,144,,0,0,144
+stress,MNE + equality,rereference,unmatched,144,144,144,0,0,0,,0,,,144,,0,0,144
+stress,MNE + equality,reset_drift,shifted,144,144,144,0,0,144,,0,,,144,,0,0,144
+stress,MNE + equality,shared_clock,agree,144,0,0,0,0,0,,0,,,144,,144,0,0
+stress,MNE + equality,shorter,agree,144,0,0,0,0,0,,0,,,0,,144,0,0
+stress,MNE + search,boundary_shift,boundary_crossing,144,144,144,0,0,0,0.0,0,0.0,144.0,144,0.0,0,0,144
+stress,MNE + search,channels,unmatched,144,144,144,0,0,0,0.0,0,0.0,144.0,144,0.0,0,0,144
+stress,MNE + search,drift,shifted,144,144,144,0,0,144,144.0,0,0.0,144.0,144,144.0,0,0,144
+stress,MNE + search,duplicate_shift,ambiguous,144,0,0,0,0,0,0.0,144,144.0,144.0,144,0.0,0,0,0
+stress,MNE + search,filtered,unmatched,144,144,144,0,0,0,0.0,0,0.0,144.0,144,0.0,0,0,144
+stress,MNE + search,gain,unmatched,144,144,144,0,0,0,0.0,0,0.0,144.0,144,0.0,0,0,144
+stress,MNE + search,hidden_jump,shifted,144,144,144,0,0,144,144.0,0,0.0,144.0,144,144.0,0,0,144
+stress,MNE + search,lost_sample,unmatched,144,144,144,0,0,0,0.0,0,0.0,144.0,144,0.0,0,0,144
+stress,MNE + search,nonfinite,unmatched,144,144,144,0,0,0,0.0,0,0.0,144.0,144,0.0,0,0,144
+stress,MNE + search,repeated_sample,unmatched,144,144,144,0,0,0,0.0,0,0.0,144.0,144,0.0,0,0,144
+stress,MNE + search,rereference,unmatched,144,144,144,0,0,0,0.0,0,0.0,144.0,144,0.0,0,0,144
+stress,MNE + search,reset_drift,shifted,144,144,144,0,0,144,144.0,0,0.0,144.0,144,144.0,0,0,144
+stress,MNE + search,shared_clock,agree,144,0,0,0,0,0,0.0,0,0.0,144.0,144,0.0,144,0,0
+stress,MNE + search,shorter,agree,144,0,0,0,0,0,0.0,0,0.0,144.0,0,0.0,144,0,0
+stress,Neo + equality,boundary_shift,boundary_crossing,144,144,144,0,0,0,,0,,,144,,0,0,144
+stress,Neo + equality,channels,unmatched,144,144,144,0,0,0,,0,,,144,,0,0,144
+stress,Neo + equality,drift,shifted,144,144,144,0,0,144,,0,,,144,,0,0,144
+stress,Neo + equality,duplicate_shift,ambiguous,144,0,0,0,0,0,,144,,,144,,0,0,144
+stress,Neo + equality,filtered,unmatched,144,144,144,0,0,0,,0,,,144,,0,0,144
+stress,Neo + equality,gain,unmatched,144,144,144,0,0,0,,0,,,144,,0,0,144
+stress,Neo + equality,hidden_jump,shifted,144,144,144,0,0,144,,0,,,144,,0,0,144
+stress,Neo + equality,lost_sample,unmatched,144,144,144,0,0,0,,0,,,144,,0,0,144
+stress,Neo + equality,nonfinite,unmatched,144,144,144,0,0,0,,0,,,144,,0,0,144
+stress,Neo + equality,repeated_sample,unmatched,144,144,144,0,0,0,,0,,,144,,0,0,144
+stress,Neo + equality,rereference,unmatched,144,144,144,0,0,0,,0,,,144,,0,0,144
+stress,Neo + equality,reset_drift,shifted,144,144,144,0,0,144,,0,,,144,,0,0,144
+stress,Neo + equality,shared_clock,agree,144,0,0,0,0,0,,0,,,144,,144,0,0
+stress,Neo + equality,shorter,agree,144,0,0,0,0,0,,0,,,0,,144,0,0
+stress,Neo + search,boundary_shift,boundary_crossing,144,144,144,0,0,0,0.0,0,0.0,144.0,144,0.0,0,0,144
+stress,Neo + search,channels,unmatched,144,144,144,0,0,0,0.0,0,0.0,144.0,144,0.0,0,0,144
+stress,Neo + search,drift,shifted,144,144,144,0,0,144,144.0,0,0.0,144.0,144,144.0,0,0,144
+stress,Neo + search,duplicate_shift,ambiguous,144,0,0,0,0,0,0.0,144,144.0,144.0,144,0.0,0,0,0
+stress,Neo + search,filtered,unmatched,144,144,144,0,0,0,0.0,0,0.0,144.0,144,0.0,0,0,144
+stress,Neo + search,gain,unmatched,144,144,144,0,0,0,0.0,0,0.0,144.0,144,0.0,0,0,144
+stress,Neo + search,hidden_jump,shifted,144,144,144,0,0,144,144.0,0,0.0,144.0,144,144.0,0,0,144
+stress,Neo + search,lost_sample,unmatched,144,144,144,0,0,0,0.0,0,0.0,144.0,144,0.0,0,0,144
+stress,Neo + search,nonfinite,unmatched,144,144,144,0,0,0,0.0,0,0.0,144.0,144,0.0,0,0,144
+stress,Neo + search,repeated_sample,unmatched,144,144,144,0,0,0,0.0,0,0.0,144.0,144,0.0,0,0,144
+stress,Neo + search,rereference,unmatched,144,144,144,0,0,0,0.0,0,0.0,144.0,144,0.0,0,0,144
+stress,Neo + search,reset_drift,shifted,144,144,144,0,0,144,144.0,0,0.0,144.0,144,144.0,0,0,144
+stress,Neo + search,shared_clock,agree,144,0,0,0,0,0,0.0,0,0.0,144.0,144,0.0,144,0,0
+stress,Neo + search,shorter,agree,144,0,0,0,0,0,0.0,0,0.0,144.0,0,0.0,144,0,0
+stress,PhonoEEG-Verify,boundary_shift,boundary_crossing,144,144,144,0,0,0,0.0,0,0.0,144.0,144,0.0,0,0,144
+stress,PhonoEEG-Verify,channels,unmatched,144,144,144,0,0,0,0.0,0,0.0,144.0,144,0.0,0,0,144
+stress,PhonoEEG-Verify,drift,shifted,144,144,144,0,0,144,144.0,0,0.0,144.0,144,144.0,0,0,144
+stress,PhonoEEG-Verify,duplicate_shift,ambiguous,144,0,0,0,0,0,0.0,144,144.0,144.0,144,0.0,0,0,0
+stress,PhonoEEG-Verify,filtered,unmatched,144,144,144,0,0,0,0.0,0,0.0,144.0,144,0.0,0,0,144
+stress,PhonoEEG-Verify,gain,unmatched,144,144,144,0,0,0,0.0,0,0.0,144.0,144,0.0,0,0,144
+stress,PhonoEEG-Verify,hidden_jump,shifted,144,144,144,0,0,144,144.0,0,0.0,144.0,144,144.0,0,0,144
+stress,PhonoEEG-Verify,lost_sample,unmatched,144,144,144,0,0,0,0.0,0,0.0,144.0,144,0.0,0,0,144
+stress,PhonoEEG-Verify,nonfinite,unmatched,144,144,144,0,0,0,0.0,0,0.0,144.0,144,0.0,0,0,144
+stress,PhonoEEG-Verify,repeated_sample,unmatched,144,144,144,0,0,0,0.0,0,0.0,144.0,144,0.0,0,0,144
+stress,PhonoEEG-Verify,rereference,unmatched,144,144,144,0,0,0,0.0,0,0.0,144.0,144,0.0,0,0,144
+stress,PhonoEEG-Verify,reset_drift,shifted,144,144,144,0,0,144,144.0,0,0.0,144.0,144,144.0,0,0,144
+stress,PhonoEEG-Verify,shared_clock,agree,144,0,0,0,0,0,0.0,0,0.0,144.0,144,0.0,144,0,0
+stress,PhonoEEG-Verify,shorter,agree,144,0,0,0,0,0,0.0,0,0.0,144.0,0,0.0,144,0,0

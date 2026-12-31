@@ -1,0 +1,4 @@
+-r requirements.txt
+mne==1.11.0
+neo==0.14.6
+quantities==0.17.0

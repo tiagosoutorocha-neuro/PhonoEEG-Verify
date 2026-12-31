@@ -1,0 +1,15 @@
+dataset,participant,reason,epochs,prompts
+Kara One,MM05,included,165,165
+Kara One,MM08,unresolved prompt order or count,131,137
+Kara One,MM09,included,132,132
+Kara One,MM10,unresolved prompt order or count,132,134
+Kara One,MM11,unresolved prompt order or count,132,135
+Kara One,MM12,included,132,132
+Kara One,MM14,unresolved prompt order or count,132,133
+Kara One,MM15,unresolved prompt order or count,132,133
+Kara One,MM16,included,132,132
+Kara One,MM18,unresolved prompt order or count,132,134
+Kara One,MM19,unresolved prompt order or count,132,134
+Kara One,MM20,included,132,132
+Kara One,MM21,unresolved prompt order or count,132,133
+Kara One,P02,included,165,165

@@ -1,0 +1,481 @@
+dataset,participant,suite,method,n,faults,alerts,intact,false_alarms,locatable,localized,duplicates,abstained,decisions_correct,shifted_inputs,known_offsets_recovered,blind,blind_alerts,any_alarm
+3M-CPSEED,sub-01,basic,MNE + equality,30,24,24,3,0,15,,3,,,15,,0,0,24
+3M-CPSEED,sub-01,basic,MNE + search,30,24,24,3,0,15,15.0,3,3.0,30.0,15,15.0,0,0,24
+3M-CPSEED,sub-01,basic,Neo + equality,30,24,24,3,0,15,,3,,,15,,0,0,24
+3M-CPSEED,sub-01,basic,Neo + search,30,24,24,3,0,15,15.0,3,3.0,30.0,15,15.0,0,0,24
+3M-CPSEED,sub-01,basic,PhonoEEG-Verify,30,24,24,3,0,15,15.0,3,3.0,30.0,15,15.0,0,0,24
+3M-CPSEED,sub-01,stress,MNE + equality,42,33,33,0,0,9,,3,,,39,,6,0,36
+3M-CPSEED,sub-01,stress,MNE + search,42,33,33,0,0,9,9.0,3,3.0,42.0,39,9.0,6,0,33
+3M-CPSEED,sub-01,stress,Neo + equality,42,33,33,0,0,9,,3,,,39,,6,0,36
+3M-CPSEED,sub-01,stress,Neo + search,42,33,33,0,0,9,9.0,3,3.0,42.0,39,9.0,6,0,33
+3M-CPSEED,sub-01,stress,PhonoEEG-Verify,42,33,33,0,0,9,9.0,3,3.0,42.0,39,9.0,6,0,33
+3M-CPSEED,sub-02,basic,MNE + equality,30,24,24,3,0,15,,3,,,15,,0,0,24
+3M-CPSEED,sub-02,basic,MNE + search,30,24,24,3,0,15,15.0,3,3.0,30.0,15,15.0,0,0,24
+3M-CPSEED,sub-02,basic,Neo + equality,30,24,24,3,0,15,,3,,,15,,0,0,24
+3M-CPSEED,sub-02,basic,Neo + search,30,24,24,3,0,15,15.0,3,3.0,30.0,15,15.0,0,0,24
+3M-CPSEED,sub-02,basic,PhonoEEG-Verify,30,24,24,3,0,15,15.0,3,3.0,30.0,15,15.0,0,0,24
+3M-CPSEED,sub-02,stress,MNE + equality,42,33,33,0,0,9,,3,,,39,,6,0,36
+3M-CPSEED,sub-02,stress,MNE + search,42,33,33,0,0,9,9.0,3,3.0,42.0,39,9.0,6,0,33
+3M-CPSEED,sub-02,stress,Neo + equality,42,33,33,0,0,9,,3,,,39,,6,0,36
+3M-CPSEED,sub-02,stress,Neo + search,42,33,33,0,0,9,9.0,3,3.0,42.0,39,9.0,6,0,33
+3M-CPSEED,sub-02,stress,PhonoEEG-Verify,42,33,33,0,0,9,9.0,3,3.0,42.0,39,9.0,6,0,33
+3M-CPSEED,sub-03,basic,MNE + equality,30,24,24,3,0,15,,3,,,15,,0,0,24
+3M-CPSEED,sub-03,basic,MNE + search,30,24,24,3,0,15,15.0,3,3.0,30.0,15,15.0,0,0,24
+3M-CPSEED,sub-03,basic,Neo + equality,30,24,24,3,0,15,,3,,,15,,0,0,24
+3M-CPSEED,sub-03,basic,Neo + search,30,24,24,3,0,15,15.0,3,3.0,30.0,15,15.0,0,0,24
+3M-CPSEED,sub-03,basic,PhonoEEG-Verify,30,24,24,3,0,15,15.0,3,3.0,30.0,15,15.0,0,0,24
+3M-CPSEED,sub-03,stress,MNE + equality,42,33,33,0,0,9,,3,,,39,,6,0,36
+3M-CPSEED,sub-03,stress,MNE + search,42,33,33,0,0,9,9.0,3,3.0,42.0,39,9.0,6,0,33
+3M-CPSEED,sub-03,stress,Neo + equality,42,33,33,0,0,9,,3,,,39,,6,0,36
+3M-CPSEED,sub-03,stress,Neo + search,42,33,33,0,0,9,9.0,3,3.0,42.0,39,9.0,6,0,33
+3M-CPSEED,sub-03,stress,PhonoEEG-Verify,42,33,33,0,0,9,9.0,3,3.0,42.0,39,9.0,6,0,33
+3M-CPSEED,sub-04,basic,MNE + equality,30,24,24,3,0,15,,3,,,15,,0,0,24
+3M-CPSEED,sub-04,basic,MNE + search,30,24,24,3,0,15,15.0,3,3.0,30.0,15,15.0,0,0,24
+3M-CPSEED,sub-04,basic,Neo + equality,30,24,24,3,0,15,,3,,,15,,0,0,24
+3M-CPSEED,sub-04,basic,Neo + search,30,24,24,3,0,15,15.0,3,3.0,30.0,15,15.0,0,0,24
+3M-CPSEED,sub-04,basic,PhonoEEG-Verify,30,24,24,3,0,15,15.0,3,3.0,30.0,15,15.0,0,0,24
+3M-CPSEED,sub-04,stress,MNE + equality,42,33,33,0,0,9,,3,,,39,,6,0,36
+3M-CPSEED,sub-04,stress,MNE + search,42,33,33,0,0,9,9.0,3,3.0,42.0,39,9.0,6,0,33
+3M-CPSEED,sub-04,stress,Neo + equality,42,33,33,0,0,9,,3,,,39,,6,0,36
+3M-CPSEED,sub-04,stress,Neo + search,42,33,33,0,0,9,9.0,3,3.0,42.0,39,9.0,6,0,33
+3M-CPSEED,sub-04,stress,PhonoEEG-Verify,42,33,33,0,0,9,9.0,3,3.0,42.0,39,9.0,6,0,33
+3M-CPSEED,sub-05,basic,MNE + equality,30,24,24,3,0,15,,3,,,15,,0,0,24
+3M-CPSEED,sub-05,basic,MNE + search,30,24,24,3,0,15,15.0,3,3.0,30.0,15,15.0,0,0,24
+3M-CPSEED,sub-05,basic,Neo + equality,30,24,24,3,0,15,,3,,,15,,0,0,24
+3M-CPSEED,sub-05,basic,Neo + search,30,24,24,3,0,15,15.0,3,3.0,30.0,15,15.0,0,0,24
+3M-CPSEED,sub-05,basic,PhonoEEG-Verify,30,24,24,3,0,15,15.0,3,3.0,30.0,15,15.0,0,0,24
+3M-CPSEED,sub-05,stress,MNE + equality,42,33,33,0,0,9,,3,,,39,,6,0,36
+3M-CPSEED,sub-05,stress,MNE + search,42,33,33,0,0,9,9.0,3,3.0,42.0,39,9.0,6,0,33
+3M-CPSEED,sub-05,stress,Neo + equality,42,33,33,0,0,9,,3,,,39,,6,0,36
+3M-CPSEED,sub-05,stress,Neo + search,42,33,33,0,0,9,9.0,3,3.0,42.0,39,9.0,6,0,33
+3M-CPSEED,sub-05,stress,PhonoEEG-Verify,42,33,33,0,0,9,9.0,3,3.0,42.0,39,9.0,6,0,33
+3M-CPSEED,sub-06,basic,MNE + equality,30,24,24,3,0,15,,3,,,15,,0,0,24
+3M-CPSEED,sub-06,basic,MNE + search,30,24,24,3,0,15,15.0,3,3.0,30.0,15,15.0,0,0,24
+3M-CPSEED,sub-06,basic,Neo + equality,30,24,24,3,0,15,,3,,,15,,0,0,24
+3M-CPSEED,sub-06,basic,Neo + search,30,24,24,3,0,15,15.0,3,3.0,30.0,15,15.0,0,0,24
+3M-CPSEED,sub-06,basic,PhonoEEG-Verify,30,24,24,3,0,15,15.0,3,3.0,30.0,15,15.0,0,0,24
+3M-CPSEED,sub-06,stress,MNE + equality,42,33,33,0,0,9,,3,,,39,,6,0,36
+3M-CPSEED,sub-06,stress,MNE + search,42,33,33,0,0,9,9.0,3,3.0,42.0,39,9.0,6,0,33
+3M-CPSEED,sub-06,stress,Neo + equality,42,33,33,0,0,9,,3,,,39,,6,0,36
+3M-CPSEED,sub-06,stress,Neo + search,42,33,33,0,0,9,9.0,3,3.0,42.0,39,9.0,6,0,33
+3M-CPSEED,sub-06,stress,PhonoEEG-Verify,42,33,33,0,0,9,9.0,3,3.0,42.0,39,9.0,6,0,33
+3M-CPSEED,sub-07,basic,MNE + equality,30,24,24,3,0,15,,3,,,15,,0,0,24
+3M-CPSEED,sub-07,basic,MNE + search,30,24,24,3,0,15,15.0,3,3.0,30.0,15,15.0,0,0,24
+3M-CPSEED,sub-07,basic,Neo + equality,30,24,24,3,0,15,,3,,,15,,0,0,24
+3M-CPSEED,sub-07,basic,Neo + search,30,24,24,3,0,15,15.0,3,3.0,30.0,15,15.0,0,0,24
+3M-CPSEED,sub-07,basic,PhonoEEG-Verify,30,24,24,3,0,15,15.0,3,3.0,30.0,15,15.0,0,0,24
+3M-CPSEED,sub-07,stress,MNE + equality,42,33,33,0,0,9,,3,,,39,,6,0,36
+3M-CPSEED,sub-07,stress,MNE + search,42,33,33,0,0,9,9.0,3,3.0,42.0,39,9.0,6,0,33
+3M-CPSEED,sub-07,stress,Neo + equality,42,33,33,0,0,9,,3,,,39,,6,0,36
+3M-CPSEED,sub-07,stress,Neo + search,42,33,33,0,0,9,9.0,3,3.0,42.0,39,9.0,6,0,33
+3M-CPSEED,sub-07,stress,PhonoEEG-Verify,42,33,33,0,0,9,9.0,3,3.0,42.0,39,9.0,6,0,33
+3M-CPSEED,sub-08,basic,MNE + equality,30,24,24,3,0,15,,3,,,15,,0,0,24
+3M-CPSEED,sub-08,basic,MNE + search,30,24,24,3,0,15,15.0,3,3.0,30.0,15,15.0,0,0,24
+3M-CPSEED,sub-08,basic,Neo + equality,30,24,24,3,0,15,,3,,,15,,0,0,24
+3M-CPSEED,sub-08,basic,Neo + search,30,24,24,3,0,15,15.0,3,3.0,30.0,15,15.0,0,0,24
+3M-CPSEED,sub-08,basic,PhonoEEG-Verify,30,24,24,3,0,15,15.0,3,3.0,30.0,15,15.0,0,0,24
+3M-CPSEED,sub-08,stress,MNE + equality,42,33,33,0,0,9,,3,,,39,,6,0,36
+3M-CPSEED,sub-08,stress,MNE + search,42,33,33,0,0,9,9.0,3,3.0,42.0,39,9.0,6,0,33
+3M-CPSEED,sub-08,stress,Neo + equality,42,33,33,0,0,9,,3,,,39,,6,0,36
+3M-CPSEED,sub-08,stress,Neo + search,42,33,33,0,0,9,9.0,3,3.0,42.0,39,9.0,6,0,33
+3M-CPSEED,sub-08,stress,PhonoEEG-Verify,42,33,33,0,0,9,9.0,3,3.0,42.0,39,9.0,6,0,33
+3M-CPSEED,sub-09,basic,MNE + equality,30,24,24,3,0,15,,3,,,15,,0,0,24
+3M-CPSEED,sub-09,basic,MNE + search,30,24,24,3,0,15,15.0,3,3.0,30.0,15,15.0,0,0,24
+3M-CPSEED,sub-09,basic,Neo + equality,30,24,24,3,0,15,,3,,,15,,0,0,24
+3M-CPSEED,sub-09,basic,Neo + search,30,24,24,3,0,15,15.0,3,3.0,30.0,15,15.0,0,0,24
+3M-CPSEED,sub-09,basic,PhonoEEG-Verify,30,24,24,3,0,15,15.0,3,3.0,30.0,15,15.0,0,0,24
+3M-CPSEED,sub-09,stress,MNE + equality,42,33,33,0,0,9,,3,,,39,,6,0,36
+3M-CPSEED,sub-09,stress,MNE + search,42,33,33,0,0,9,9.0,3,3.0,42.0,39,9.0,6,0,33
+3M-CPSEED,sub-09,stress,Neo + equality,42,33,33,0,0,9,,3,,,39,,6,0,36
+3M-CPSEED,sub-09,stress,Neo + search,42,33,33,0,0,9,9.0,3,3.0,42.0,39,9.0,6,0,33
+3M-CPSEED,sub-09,stress,PhonoEEG-Verify,42,33,33,0,0,9,9.0,3,3.0,42.0,39,9.0,6,0,33
+3M-CPSEED,sub-10,basic,MNE + equality,30,24,24,3,0,15,,3,,,15,,0,0,24
+3M-CPSEED,sub-10,basic,MNE + search,30,24,24,3,0,15,15.0,3,3.0,30.0,15,15.0,0,0,24
+3M-CPSEED,sub-10,basic,Neo + equality,30,24,24,3,0,15,,3,,,15,,0,0,24
+3M-CPSEED,sub-10,basic,Neo + search,30,24,24,3,0,15,15.0,3,3.0,30.0,15,15.0,0,0,24
+3M-CPSEED,sub-10,basic,PhonoEEG-Verify,30,24,24,3,0,15,15.0,3,3.0,30.0,15,15.0,0,0,24
+3M-CPSEED,sub-10,stress,MNE + equality,42,33,33,0,0,9,,3,,,39,,6,0,36
+3M-CPSEED,sub-10,stress,MNE + search,42,33,33,0,0,9,9.0,3,3.0,42.0,39,9.0,6,0,33
+3M-CPSEED,sub-10,stress,Neo + equality,42,33,33,0,0,9,,3,,,39,,6,0,36
+3M-CPSEED,sub-10,stress,Neo + search,42,33,33,0,0,9,9.0,3,3.0,42.0,39,9.0,6,0,33
+3M-CPSEED,sub-10,stress,PhonoEEG-Verify,42,33,33,0,0,9,9.0,3,3.0,42.0,39,9.0,6,0,33
+3M-CPSEED,sub-11,basic,MNE + equality,30,24,24,3,0,15,,3,,,15,,0,0,24
+3M-CPSEED,sub-11,basic,MNE + search,30,24,24,3,0,15,15.0,3,3.0,30.0,15,15.0,0,0,24
+3M-CPSEED,sub-11,basic,Neo + equality,30,24,24,3,0,15,,3,,,15,,0,0,24
+3M-CPSEED,sub-11,basic,Neo + search,30,24,24,3,0,15,15.0,3,3.0,30.0,15,15.0,0,0,24
+3M-CPSEED,sub-11,basic,PhonoEEG-Verify,30,24,24,3,0,15,15.0,3,3.0,30.0,15,15.0,0,0,24
+3M-CPSEED,sub-11,stress,MNE + equality,42,33,33,0,0,9,,3,,,39,,6,0,36
+3M-CPSEED,sub-11,stress,MNE + search,42,33,33,0,0,9,9.0,3,3.0,42.0,39,9.0,6,0,33
+3M-CPSEED,sub-11,stress,Neo + equality,42,33,33,0,0,9,,3,,,39,,6,0,36
+3M-CPSEED,sub-11,stress,Neo + search,42,33,33,0,0,9,9.0,3,3.0,42.0,39,9.0,6,0,33
+3M-CPSEED,sub-11,stress,PhonoEEG-Verify,42,33,33,0,0,9,9.0,3,3.0,42.0,39,9.0,6,0,33
+3M-CPSEED,sub-12,basic,MNE + equality,30,24,24,3,0,15,,3,,,15,,0,0,24
+3M-CPSEED,sub-12,basic,MNE + search,30,24,24,3,0,15,15.0,3,3.0,30.0,15,15.0,0,0,24
+3M-CPSEED,sub-12,basic,Neo + equality,30,24,24,3,0,15,,3,,,15,,0,0,24
+3M-CPSEED,sub-12,basic,Neo + search,30,24,24,3,0,15,15.0,3,3.0,30.0,15,15.0,0,0,24
+3M-CPSEED,sub-12,basic,PhonoEEG-Verify,30,24,24,3,0,15,15.0,3,3.0,30.0,15,15.0,0,0,24
+3M-CPSEED,sub-12,stress,MNE + equality,42,33,33,0,0,9,,3,,,39,,6,0,36
+3M-CPSEED,sub-12,stress,MNE + search,42,33,33,0,0,9,9.0,3,3.0,42.0,39,9.0,6,0,33
+3M-CPSEED,sub-12,stress,Neo + equality,42,33,33,0,0,9,,3,,,39,,6,0,36
+3M-CPSEED,sub-12,stress,Neo + search,42,33,33,0,0,9,9.0,3,3.0,42.0,39,9.0,6,0,33
+3M-CPSEED,sub-12,stress,PhonoEEG-Verify,42,33,33,0,0,9,9.0,3,3.0,42.0,39,9.0,6,0,33
+3M-CPSEED,sub-13,basic,MNE + equality,30,24,24,3,0,15,,3,,,15,,0,0,24
+3M-CPSEED,sub-13,basic,MNE + search,30,24,24,3,0,15,15.0,3,3.0,30.0,15,15.0,0,0,24
+3M-CPSEED,sub-13,basic,Neo + equality,30,24,24,3,0,15,,3,,,15,,0,0,24
+3M-CPSEED,sub-13,basic,Neo + search,30,24,24,3,0,15,15.0,3,3.0,30.0,15,15.0,0,0,24
+3M-CPSEED,sub-13,basic,PhonoEEG-Verify,30,24,24,3,0,15,15.0,3,3.0,30.0,15,15.0,0,0,24
+3M-CPSEED,sub-13,stress,MNE + equality,42,33,33,0,0,9,,3,,,39,,6,0,36
+3M-CPSEED,sub-13,stress,MNE + search,42,33,33,0,0,9,9.0,3,3.0,42.0,39,9.0,6,0,33
+3M-CPSEED,sub-13,stress,Neo + equality,42,33,33,0,0,9,,3,,,39,,6,0,36
+3M-CPSEED,sub-13,stress,Neo + search,42,33,33,0,0,9,9.0,3,3.0,42.0,39,9.0,6,0,33
+3M-CPSEED,sub-13,stress,PhonoEEG-Verify,42,33,33,0,0,9,9.0,3,3.0,42.0,39,9.0,6,0,33
+3M-CPSEED,sub-14,basic,MNE + equality,30,24,24,3,0,15,,3,,,15,,0,0,24
+3M-CPSEED,sub-14,basic,MNE + search,30,24,24,3,0,15,15.0,3,3.0,30.0,15,15.0,0,0,24
+3M-CPSEED,sub-14,basic,Neo + equality,30,24,24,3,0,15,,3,,,15,,0,0,24
+3M-CPSEED,sub-14,basic,Neo + search,30,24,24,3,0,15,15.0,3,3.0,30.0,15,15.0,0,0,24
+3M-CPSEED,sub-14,basic,PhonoEEG-Verify,30,24,24,3,0,15,15.0,3,3.0,30.0,15,15.0,0,0,24
+3M-CPSEED,sub-14,stress,MNE + equality,42,33,33,0,0,9,,3,,,39,,6,0,36
+3M-CPSEED,sub-14,stress,MNE + search,42,33,33,0,0,9,9.0,3,3.0,42.0,39,9.0,6,0,33
+3M-CPSEED,sub-14,stress,Neo + equality,42,33,33,0,0,9,,3,,,39,,6,0,36
+3M-CPSEED,sub-14,stress,Neo + search,42,33,33,0,0,9,9.0,3,3.0,42.0,39,9.0,6,0,33
+3M-CPSEED,sub-14,stress,PhonoEEG-Verify,42,33,33,0,0,9,9.0,3,3.0,42.0,39,9.0,6,0,33
+3M-CPSEED,sub-16,basic,MNE + equality,30,24,24,3,0,15,,3,,,15,,0,0,24
+3M-CPSEED,sub-16,basic,MNE + search,30,24,24,3,0,15,15.0,3,3.0,30.0,15,15.0,0,0,24
+3M-CPSEED,sub-16,basic,Neo + equality,30,24,24,3,0,15,,3,,,15,,0,0,24
+3M-CPSEED,sub-16,basic,Neo + search,30,24,24,3,0,15,15.0,3,3.0,30.0,15,15.0,0,0,24
+3M-CPSEED,sub-16,basic,PhonoEEG-Verify,30,24,24,3,0,15,15.0,3,3.0,30.0,15,15.0,0,0,24
+3M-CPSEED,sub-16,stress,MNE + equality,42,33,33,0,0,9,,3,,,39,,6,0,36
+3M-CPSEED,sub-16,stress,MNE + search,42,33,33,0,0,9,9.0,3,3.0,42.0,39,9.0,6,0,33
+3M-CPSEED,sub-16,stress,Neo + equality,42,33,33,0,0,9,,3,,,39,,6,0,36
+3M-CPSEED,sub-16,stress,Neo + search,42,33,33,0,0,9,9.0,3,3.0,42.0,39,9.0,6,0,33
+3M-CPSEED,sub-16,stress,PhonoEEG-Verify,42,33,33,0,0,9,9.0,3,3.0,42.0,39,9.0,6,0,33
+3M-CPSEED,sub-17,basic,MNE + equality,30,24,24,3,0,15,,3,,,15,,0,0,24
+3M-CPSEED,sub-17,basic,MNE + search,30,24,24,3,0,15,15.0,3,3.0,30.0,15,15.0,0,0,24
+3M-CPSEED,sub-17,basic,Neo + equality,30,24,24,3,0,15,,3,,,15,,0,0,24
+3M-CPSEED,sub-17,basic,Neo + search,30,24,24,3,0,15,15.0,3,3.0,30.0,15,15.0,0,0,24
+3M-CPSEED,sub-17,basic,PhonoEEG-Verify,30,24,24,3,0,15,15.0,3,3.0,30.0,15,15.0,0,0,24
+3M-CPSEED,sub-17,stress,MNE + equality,42,33,33,0,0,9,,3,,,39,,6,0,36
+3M-CPSEED,sub-17,stress,MNE + search,42,33,33,0,0,9,9.0,3,3.0,42.0,39,9.0,6,0,33
+3M-CPSEED,sub-17,stress,Neo + equality,42,33,33,0,0,9,,3,,,39,,6,0,36
+3M-CPSEED,sub-17,stress,Neo + search,42,33,33,0,0,9,9.0,3,3.0,42.0,39,9.0,6,0,33
+3M-CPSEED,sub-17,stress,PhonoEEG-Verify,42,33,33,0,0,9,9.0,3,3.0,42.0,39,9.0,6,0,33
+3M-CPSEED,sub-18,basic,MNE + equality,30,24,24,3,0,15,,3,,,15,,0,0,24
+3M-CPSEED,sub-18,basic,MNE + search,30,24,24,3,0,15,15.0,3,3.0,30.0,15,15.0,0,0,24
+3M-CPSEED,sub-18,basic,Neo + equality,30,24,24,3,0,15,,3,,,15,,0,0,24
+3M-CPSEED,sub-18,basic,Neo + search,30,24,24,3,0,15,15.0,3,3.0,30.0,15,15.0,0,0,24
+3M-CPSEED,sub-18,basic,PhonoEEG-Verify,30,24,24,3,0,15,15.0,3,3.0,30.0,15,15.0,0,0,24
+3M-CPSEED,sub-18,stress,MNE + equality,42,33,33,0,0,9,,3,,,39,,6,0,36
+3M-CPSEED,sub-18,stress,MNE + search,42,33,33,0,0,9,9.0,3,3.0,42.0,39,9.0,6,0,33
+3M-CPSEED,sub-18,stress,Neo + equality,42,33,33,0,0,9,,3,,,39,,6,0,36
+3M-CPSEED,sub-18,stress,Neo + search,42,33,33,0,0,9,9.0,3,3.0,42.0,39,9.0,6,0,33
+3M-CPSEED,sub-18,stress,PhonoEEG-Verify,42,33,33,0,0,9,9.0,3,3.0,42.0,39,9.0,6,0,33
+3M-CPSEED,sub-19,basic,MNE + equality,30,24,24,3,0,15,,3,,,15,,0,0,24
+3M-CPSEED,sub-19,basic,MNE + search,30,24,24,3,0,15,15.0,3,3.0,30.0,15,15.0,0,0,24
+3M-CPSEED,sub-19,basic,Neo + equality,30,24,24,3,0,15,,3,,,15,,0,0,24
+3M-CPSEED,sub-19,basic,Neo + search,30,24,24,3,0,15,15.0,3,3.0,30.0,15,15.0,0,0,24
+3M-CPSEED,sub-19,basic,PhonoEEG-Verify,30,24,24,3,0,15,15.0,3,3.0,30.0,15,15.0,0,0,24
+3M-CPSEED,sub-19,stress,MNE + equality,42,33,33,0,0,9,,3,,,39,,6,0,36
+3M-CPSEED,sub-19,stress,MNE + search,42,33,33,0,0,9,9.0,3,3.0,42.0,39,9.0,6,0,33
+3M-CPSEED,sub-19,stress,Neo + equality,42,33,33,0,0,9,,3,,,39,,6,0,36
+3M-CPSEED,sub-19,stress,Neo + search,42,33,33,0,0,9,9.0,3,3.0,42.0,39,9.0,6,0,33
+3M-CPSEED,sub-19,stress,PhonoEEG-Verify,42,33,33,0,0,9,9.0,3,3.0,42.0,39,9.0,6,0,33
+3M-CPSEED,sub-20,basic,MNE + equality,30,24,24,3,0,15,,3,,,15,,0,0,24
+3M-CPSEED,sub-20,basic,MNE + search,30,24,24,3,0,15,15.0,3,3.0,30.0,15,15.0,0,0,24
+3M-CPSEED,sub-20,basic,Neo + equality,30,24,24,3,0,15,,3,,,15,,0,0,24
+3M-CPSEED,sub-20,basic,Neo + search,30,24,24,3,0,15,15.0,3,3.0,30.0,15,15.0,0,0,24
+3M-CPSEED,sub-20,basic,PhonoEEG-Verify,30,24,24,3,0,15,15.0,3,3.0,30.0,15,15.0,0,0,24
+3M-CPSEED,sub-20,stress,MNE + equality,42,33,33,0,0,9,,3,,,39,,6,0,36
+3M-CPSEED,sub-20,stress,MNE + search,42,33,33,0,0,9,9.0,3,3.0,42.0,39,9.0,6,0,33
+3M-CPSEED,sub-20,stress,Neo + equality,42,33,33,0,0,9,,3,,,39,,6,0,36
+3M-CPSEED,sub-20,stress,Neo + search,42,33,33,0,0,9,9.0,3,3.0,42.0,39,9.0,6,0,33
+3M-CPSEED,sub-20,stress,PhonoEEG-Verify,42,33,33,0,0,9,9.0,3,3.0,42.0,39,9.0,6,0,33
+Kara One,MM05,basic,MNE + equality,30,24,24,3,0,15,,3,,,15,,0,0,24
+Kara One,MM05,basic,MNE + search,30,24,24,3,0,15,15.0,3,3.0,30.0,15,15.0,0,0,24
+Kara One,MM05,basic,Neo + equality,30,24,24,3,0,15,,3,,,15,,0,0,24
+Kara One,MM05,basic,Neo + search,30,24,24,3,0,15,15.0,3,3.0,30.0,15,15.0,0,0,24
+Kara One,MM05,basic,PhonoEEG-Verify,30,24,24,3,0,15,15.0,3,3.0,30.0,15,15.0,0,0,24
+Kara One,MM05,stress,MNE + equality,42,33,33,0,0,9,,3,,,39,,6,0,36
+Kara One,MM05,stress,MNE + search,42,33,33,0,0,9,9.0,3,3.0,42.0,39,9.0,6,0,33
+Kara One,MM05,stress,Neo + equality,42,33,33,0,0,9,,3,,,39,,6,0,36
+Kara One,MM05,stress,Neo + search,42,33,33,0,0,9,9.0,3,3.0,42.0,39,9.0,6,0,33
+Kara One,MM05,stress,PhonoEEG-Verify,42,33,33,0,0,9,9.0,3,3.0,42.0,39,9.0,6,0,33
+Kara One,MM08,basic,MNE + equality,30,24,24,3,0,15,,3,,,15,,0,0,24
+Kara One,MM08,basic,MNE + search,30,24,24,3,0,15,15.0,3,3.0,30.0,15,15.0,0,0,24
+Kara One,MM08,basic,Neo + equality,30,24,24,3,0,15,,3,,,15,,0,0,24
+Kara One,MM08,basic,Neo + search,30,24,24,3,0,15,15.0,3,3.0,30.0,15,15.0,0,0,24
+Kara One,MM08,basic,PhonoEEG-Verify,30,24,24,3,0,15,15.0,3,3.0,30.0,15,15.0,0,0,24
+Kara One,MM08,stress,MNE + equality,42,33,33,0,0,9,,3,,,39,,6,0,36
+Kara One,MM08,stress,MNE + search,42,33,33,0,0,9,9.0,3,3.0,42.0,39,9.0,6,0,33
+Kara One,MM08,stress,Neo + equality,42,33,33,0,0,9,,3,,,39,,6,0,36
+Kara One,MM08,stress,Neo + search,42,33,33,0,0,9,9.0,3,3.0,42.0,39,9.0,6,0,33
+Kara One,MM08,stress,PhonoEEG-Verify,42,33,33,0,0,9,9.0,3,3.0,42.0,39,9.0,6,0,33
+Kara One,MM09,basic,MNE + equality,30,24,24,3,0,15,,3,,,15,,0,0,24
+Kara One,MM09,basic,MNE + search,30,24,24,3,0,15,15.0,3,3.0,30.0,15,15.0,0,0,24
+Kara One,MM09,basic,Neo + equality,30,24,24,3,0,15,,3,,,15,,0,0,24
+Kara One,MM09,basic,Neo + search,30,24,24,3,0,15,15.0,3,3.0,30.0,15,15.0,0,0,24
+Kara One,MM09,basic,PhonoEEG-Verify,30,24,24,3,0,15,15.0,3,3.0,30.0,15,15.0,0,0,24
+Kara One,MM09,stress,MNE + equality,42,33,33,0,0,9,,3,,,39,,6,0,36
+Kara One,MM09,stress,MNE + search,42,33,33,0,0,9,9.0,3,3.0,42.0,39,9.0,6,0,33
+Kara One,MM09,stress,Neo + equality,42,33,33,0,0,9,,3,,,39,,6,0,36
+Kara One,MM09,stress,Neo + search,42,33,33,0,0,9,9.0,3,3.0,42.0,39,9.0,6,0,33
+Kara One,MM09,stress,PhonoEEG-Verify,42,33,33,0,0,9,9.0,3,3.0,42.0,39,9.0,6,0,33
+Kara One,MM10,basic,MNE + equality,30,24,24,3,0,15,,3,,,15,,0,0,24
+Kara One,MM10,basic,MNE + search,30,24,24,3,0,15,15.0,3,3.0,30.0,15,15.0,0,0,24
+Kara One,MM10,basic,Neo + equality,30,24,24,3,0,15,,3,,,15,,0,0,24
+Kara One,MM10,basic,Neo + search,30,24,24,3,0,15,15.0,3,3.0,30.0,15,15.0,0,0,24
+Kara One,MM10,basic,PhonoEEG-Verify,30,24,24,3,0,15,15.0,3,3.0,30.0,15,15.0,0,0,24
+Kara One,MM10,stress,MNE + equality,42,33,33,0,0,9,,3,,,39,,6,0,36
+Kara One,MM10,stress,MNE + search,42,33,33,0,0,9,9.0,3,3.0,42.0,39,9.0,6,0,33
+Kara One,MM10,stress,Neo + equality,42,33,33,0,0,9,,3,,,39,,6,0,36
+Kara One,MM10,stress,Neo + search,42,33,33,0,0,9,9.0,3,3.0,42.0,39,9.0,6,0,33
+Kara One,MM10,stress,PhonoEEG-Verify,42,33,33,0,0,9,9.0,3,3.0,42.0,39,9.0,6,0,33
+Kara One,MM11,basic,MNE + equality,30,24,24,3,0,15,,3,,,15,,0,0,24
+Kara One,MM11,basic,MNE + search,30,24,24,3,0,15,15.0,3,3.0,30.0,15,15.0,0,0,24
+Kara One,MM11,basic,Neo + equality,30,24,24,3,0,15,,3,,,15,,0,0,24
+Kara One,MM11,basic,Neo + search,30,24,24,3,0,15,15.0,3,3.0,30.0,15,15.0,0,0,24
+Kara One,MM11,basic,PhonoEEG-Verify,30,24,24,3,0,15,15.0,3,3.0,30.0,15,15.0,0,0,24
+Kara One,MM11,stress,MNE + equality,42,33,33,0,0,9,,3,,,39,,6,0,36
+Kara One,MM11,stress,MNE + search,42,33,33,0,0,9,9.0,3,3.0,42.0,39,9.0,6,0,33
+Kara One,MM11,stress,Neo + equality,42,33,33,0,0,9,,3,,,39,,6,0,36
+Kara One,MM11,stress,Neo + search,42,33,33,0,0,9,9.0,3,3.0,42.0,39,9.0,6,0,33
+Kara One,MM11,stress,PhonoEEG-Verify,42,33,33,0,0,9,9.0,3,3.0,42.0,39,9.0,6,0,33
+Kara One,MM12,basic,MNE + equality,30,24,24,3,0,15,,3,,,15,,0,0,24
+Kara One,MM12,basic,MNE + search,30,24,24,3,0,15,15.0,3,3.0,30.0,15,15.0,0,0,24
+Kara One,MM12,basic,Neo + equality,30,24,24,3,0,15,,3,,,15,,0,0,24
+Kara One,MM12,basic,Neo + search,30,24,24,3,0,15,15.0,3,3.0,30.0,15,15.0,0,0,24
+Kara One,MM12,basic,PhonoEEG-Verify,30,24,24,3,0,15,15.0,3,3.0,30.0,15,15.0,0,0,24
+Kara One,MM12,stress,MNE + equality,42,33,33,0,0,9,,3,,,39,,6,0,36
+Kara One,MM12,stress,MNE + search,42,33,33,0,0,9,9.0,3,3.0,42.0,39,9.0,6,0,33
+Kara One,MM12,stress,Neo + equality,42,33,33,0,0,9,,3,,,39,,6,0,36
+Kara One,MM12,stress,Neo + search,42,33,33,0,0,9,9.0,3,3.0,42.0,39,9.0,6,0,33
+Kara One,MM12,stress,PhonoEEG-Verify,42,33,33,0,0,9,9.0,3,3.0,42.0,39,9.0,6,0,33
+Kara One,MM14,basic,MNE + equality,30,24,24,3,0,15,,3,,,15,,0,0,24
+Kara One,MM14,basic,MNE + search,30,24,24,3,0,15,15.0,3,3.0,30.0,15,15.0,0,0,24
+Kara One,MM14,basic,Neo + equality,30,24,24,3,0,15,,3,,,15,,0,0,24
+Kara One,MM14,basic,Neo + search,30,24,24,3,0,15,15.0,3,3.0,30.0,15,15.0,0,0,24
+Kara One,MM14,basic,PhonoEEG-Verify,30,24,24,3,0,15,15.0,3,3.0,30.0,15,15.0,0,0,24
+Kara One,MM14,stress,MNE + equality,42,33,33,0,0,9,,3,,,39,,6,0,36
+Kara One,MM14,stress,MNE + search,42,33,33,0,0,9,9.0,3,3.0,42.0,39,9.0,6,0,33
+Kara One,MM14,stress,Neo + equality,42,33,33,0,0,9,,3,,,39,,6,0,36
+Kara One,MM14,stress,Neo + search,42,33,33,0,0,9,9.0,3,3.0,42.0,39,9.0,6,0,33
+Kara One,MM14,stress,PhonoEEG-Verify,42,33,33,0,0,9,9.0,3,3.0,42.0,39,9.0,6,0,33
+Kara One,MM15,basic,MNE + equality,30,24,24,3,0,15,,3,,,15,,0,0,24
+Kara One,MM15,basic,MNE + search,30,24,24,3,0,15,15.0,3,3.0,30.0,15,15.0,0,0,24
+Kara One,MM15,basic,Neo + equality,30,24,24,3,0,15,,3,,,15,,0,0,24
+Kara One,MM15,basic,Neo + search,30,24,24,3,0,15,15.0,3,3.0,30.0,15,15.0,0,0,24
+Kara One,MM15,basic,PhonoEEG-Verify,30,24,24,3,0,15,15.0,3,3.0,30.0,15,15.0,0,0,24
+Kara One,MM15,stress,MNE + equality,42,33,33,0,0,9,,3,,,39,,6,0,36
+Kara One,MM15,stress,MNE + search,42,33,33,0,0,9,9.0,3,3.0,42.0,39,9.0,6,0,33
+Kara One,MM15,stress,Neo + equality,42,33,33,0,0,9,,3,,,39,,6,0,36
+Kara One,MM15,stress,Neo + search,42,33,33,0,0,9,9.0,3,3.0,42.0,39,9.0,6,0,33
+Kara One,MM15,stress,PhonoEEG-Verify,42,33,33,0,0,9,9.0,3,3.0,42.0,39,9.0,6,0,33
+Kara One,MM16,basic,MNE + equality,30,24,24,3,0,15,,3,,,15,,0,0,24
+Kara One,MM16,basic,MNE + search,30,24,24,3,0,15,15.0,3,3.0,30.0,15,15.0,0,0,24
+Kara One,MM16,basic,Neo + equality,30,24,24,3,0,15,,3,,,15,,0,0,24
+Kara One,MM16,basic,Neo + search,30,24,24,3,0,15,15.0,3,3.0,30.0,15,15.0,0,0,24
+Kara One,MM16,basic,PhonoEEG-Verify,30,24,24,3,0,15,15.0,3,3.0,30.0,15,15.0,0,0,24
+Kara One,MM16,stress,MNE + equality,42,33,33,0,0,9,,3,,,39,,6,0,36
+Kara One,MM16,stress,MNE + search,42,33,33,0,0,9,9.0,3,3.0,42.0,39,9.0,6,0,33
+Kara One,MM16,stress,Neo + equality,42,33,33,0,0,9,,3,,,39,,6,0,36
+Kara One,MM16,stress,Neo + search,42,33,33,0,0,9,9.0,3,3.0,42.0,39,9.0,6,0,33
+Kara One,MM16,stress,PhonoEEG-Verify,42,33,33,0,0,9,9.0,3,3.0,42.0,39,9.0,6,0,33
+Kara One,MM18,basic,MNE + equality,30,24,24,3,0,15,,3,,,15,,0,0,24
+Kara One,MM18,basic,MNE + search,30,24,24,3,0,15,15.0,3,3.0,30.0,15,15.0,0,0,24
+Kara One,MM18,basic,Neo + equality,30,24,24,3,0,15,,3,,,15,,0,0,24
+Kara One,MM18,basic,Neo + search,30,24,24,3,0,15,15.0,3,3.0,30.0,15,15.0,0,0,24
+Kara One,MM18,basic,PhonoEEG-Verify,30,24,24,3,0,15,15.0,3,3.0,30.0,15,15.0,0,0,24
+Kara One,MM18,stress,MNE + equality,42,33,33,0,0,9,,3,,,39,,6,0,36
+Kara One,MM18,stress,MNE + search,42,33,33,0,0,9,9.0,3,3.0,42.0,39,9.0,6,0,33
+Kara One,MM18,stress,Neo + equality,42,33,33,0,0,9,,3,,,39,,6,0,36
+Kara One,MM18,stress,Neo + search,42,33,33,0,0,9,9.0,3,3.0,42.0,39,9.0,6,0,33
+Kara One,MM18,stress,PhonoEEG-Verify,42,33,33,0,0,9,9.0,3,3.0,42.0,39,9.0,6,0,33
+Kara One,MM19,basic,MNE + equality,30,24,24,3,0,15,,3,,,15,,0,0,24
+Kara One,MM19,basic,MNE + search,30,24,24,3,0,15,15.0,3,3.0,30.0,15,15.0,0,0,24
+Kara One,MM19,basic,Neo + equality,30,24,24,3,0,15,,3,,,15,,0,0,24
+Kara One,MM19,basic,Neo + search,30,24,24,3,0,15,15.0,3,3.0,30.0,15,15.0,0,0,24
+Kara One,MM19,basic,PhonoEEG-Verify,30,24,24,3,0,15,15.0,3,3.0,30.0,15,15.0,0,0,24
+Kara One,MM19,stress,MNE + equality,42,33,33,0,0,9,,3,,,39,,6,0,36
+Kara One,MM19,stress,MNE + search,42,33,33,0,0,9,9.0,3,3.0,42.0,39,9.0,6,0,33
+Kara One,MM19,stress,Neo + equality,42,33,33,0,0,9,,3,,,39,,6,0,36
+Kara One,MM19,stress,Neo + search,42,33,33,0,0,9,9.0,3,3.0,42.0,39,9.0,6,0,33
+Kara One,MM19,stress,PhonoEEG-Verify,42,33,33,0,0,9,9.0,3,3.0,42.0,39,9.0,6,0,33
+Kara One,MM20,basic,MNE + equality,30,24,24,3,0,15,,3,,,15,,0,0,24
+Kara One,MM20,basic,MNE + search,30,24,24,3,0,15,15.0,3,3.0,30.0,15,15.0,0,0,24
+Kara One,MM20,basic,Neo + equality,30,24,24,3,0,15,,3,,,15,,0,0,24
+Kara One,MM20,basic,Neo + search,30,24,24,3,0,15,15.0,3,3.0,30.0,15,15.0,0,0,24
+Kara One,MM20,basic,PhonoEEG-Verify,30,24,24,3,0,15,15.0,3,3.0,30.0,15,15.0,0,0,24
+Kara One,MM20,stress,MNE + equality,42,33,33,0,0,9,,3,,,39,,6,0,36
+Kara One,MM20,stress,MNE + search,42,33,33,0,0,9,9.0,3,3.0,42.0,39,9.0,6,0,33
+Kara One,MM20,stress,Neo + equality,42,33,33,0,0,9,,3,,,39,,6,0,36
+Kara One,MM20,stress,Neo + search,42,33,33,0,0,9,9.0,3,3.0,42.0,39,9.0,6,0,33
+Kara One,MM20,stress,PhonoEEG-Verify,42,33,33,0,0,9,9.0,3,3.0,42.0,39,9.0,6,0,33
+Kara One,MM21,basic,MNE + equality,30,24,24,3,0,15,,3,,,15,,0,0,24
+Kara One,MM21,basic,MNE + search,30,24,24,3,0,15,15.0,3,3.0,30.0,15,15.0,0,0,24
+Kara One,MM21,basic,Neo + equality,30,24,24,3,0,15,,3,,,15,,0,0,24
+Kara One,MM21,basic,Neo + search,30,24,24,3,0,15,15.0,3,3.0,30.0,15,15.0,0,0,24
+Kara One,MM21,basic,PhonoEEG-Verify,30,24,24,3,0,15,15.0,3,3.0,30.0,15,15.0,0,0,24
+Kara One,MM21,stress,MNE + equality,42,33,33,0,0,9,,3,,,39,,6,0,36
+Kara One,MM21,stress,MNE + search,42,33,33,0,0,9,9.0,3,3.0,42.0,39,9.0,6,0,33
+Kara One,MM21,stress,Neo + equality,42,33,33,0,0,9,,3,,,39,,6,0,36
+Kara One,MM21,stress,Neo + search,42,33,33,0,0,9,9.0,3,3.0,42.0,39,9.0,6,0,33
+Kara One,MM21,stress,PhonoEEG-Verify,42,33,33,0,0,9,9.0,3,3.0,42.0,39,9.0,6,0,33
+Kara One,P02,basic,MNE + equality,30,24,24,3,0,15,,3,,,15,,0,0,24
+Kara One,P02,basic,MNE + search,30,24,24,3,0,15,15.0,3,3.0,30.0,15,15.0,0,0,24
+Kara One,P02,basic,Neo + equality,30,24,24,3,0,15,,3,,,15,,0,0,24
+Kara One,P02,basic,Neo + search,30,24,24,3,0,15,15.0,3,3.0,30.0,15,15.0,0,0,24
+Kara One,P02,basic,PhonoEEG-Verify,30,24,24,3,0,15,15.0,3,3.0,30.0,15,15.0,0,0,24
+Kara One,P02,stress,MNE + equality,42,33,33,0,0,9,,3,,,39,,6,0,36
+Kara One,P02,stress,MNE + search,42,33,33,0,0,9,9.0,3,3.0,42.0,39,9.0,6,0,33
+Kara One,P02,stress,Neo + equality,42,33,33,0,0,9,,3,,,39,,6,0,36
+Kara One,P02,stress,Neo + search,42,33,33,0,0,9,9.0,3,3.0,42.0,39,9.0,6,0,33
+Kara One,P02,stress,PhonoEEG-Verify,42,33,33,0,0,9,9.0,3,3.0,42.0,39,9.0,6,0,33
+UGR-MINDVOICE,sub-01,basic,MNE + equality,30,24,24,3,0,15,,3,,,15,,0,0,24
+UGR-MINDVOICE,sub-01,basic,MNE + search,30,24,24,3,0,15,15.0,3,3.0,30.0,15,15.0,0,0,24
+UGR-MINDVOICE,sub-01,basic,Neo + equality,30,24,24,3,0,15,,3,,,15,,0,0,24
+UGR-MINDVOICE,sub-01,basic,Neo + search,30,24,24,3,0,15,15.0,3,3.0,30.0,15,15.0,0,0,24
+UGR-MINDVOICE,sub-01,basic,PhonoEEG-Verify,30,24,24,3,0,15,15.0,3,3.0,30.0,15,15.0,0,0,24
+UGR-MINDVOICE,sub-01,stress,MNE + equality,42,33,33,0,0,9,,3,,,39,,6,0,36
+UGR-MINDVOICE,sub-01,stress,MNE + search,42,33,33,0,0,9,9.0,3,3.0,42.0,39,9.0,6,0,33
+UGR-MINDVOICE,sub-01,stress,Neo + equality,42,33,33,0,0,9,,3,,,39,,6,0,36
+UGR-MINDVOICE,sub-01,stress,Neo + search,42,33,33,0,0,9,9.0,3,3.0,42.0,39,9.0,6,0,33
+UGR-MINDVOICE,sub-01,stress,PhonoEEG-Verify,42,33,33,0,0,9,9.0,3,3.0,42.0,39,9.0,6,0,33
+UGR-MINDVOICE,sub-02,basic,MNE + equality,30,24,24,3,0,15,,3,,,15,,0,0,24
+UGR-MINDVOICE,sub-02,basic,MNE + search,30,24,24,3,0,15,15.0,3,3.0,30.0,15,15.0,0,0,24
+UGR-MINDVOICE,sub-02,basic,Neo + equality,30,24,24,3,0,15,,3,,,15,,0,0,24
+UGR-MINDVOICE,sub-02,basic,Neo + search,30,24,24,3,0,15,15.0,3,3.0,30.0,15,15.0,0,0,24
+UGR-MINDVOICE,sub-02,basic,PhonoEEG-Verify,30,24,24,3,0,15,15.0,3,3.0,30.0,15,15.0,0,0,24
+UGR-MINDVOICE,sub-02,stress,MNE + equality,42,33,33,0,0,9,,3,,,39,,6,0,36
+UGR-MINDVOICE,sub-02,stress,MNE + search,42,33,33,0,0,9,9.0,3,3.0,42.0,39,9.0,6,0,33
+UGR-MINDVOICE,sub-02,stress,Neo + equality,42,33,33,0,0,9,,3,,,39,,6,0,36
+UGR-MINDVOICE,sub-02,stress,Neo + search,42,33,33,0,0,9,9.0,3,3.0,42.0,39,9.0,6,0,33
+UGR-MINDVOICE,sub-02,stress,PhonoEEG-Verify,42,33,33,0,0,9,9.0,3,3.0,42.0,39,9.0,6,0,33
+UGR-MINDVOICE,sub-03,basic,MNE + equality,30,24,24,3,0,15,,3,,,15,,0,0,24
+UGR-MINDVOICE,sub-03,basic,MNE + search,30,24,24,3,0,15,15.0,3,3.0,30.0,15,15.0,0,0,24
+UGR-MINDVOICE,sub-03,basic,Neo + equality,30,24,24,3,0,15,,3,,,15,,0,0,24
+UGR-MINDVOICE,sub-03,basic,Neo + search,30,24,24,3,0,15,15.0,3,3.0,30.0,15,15.0,0,0,24
+UGR-MINDVOICE,sub-03,basic,PhonoEEG-Verify,30,24,24,3,0,15,15.0,3,3.0,30.0,15,15.0,0,0,24
+UGR-MINDVOICE,sub-03,stress,MNE + equality,42,33,33,0,0,9,,3,,,39,,6,0,36
+UGR-MINDVOICE,sub-03,stress,MNE + search,42,33,33,0,0,9,9.0,3,3.0,42.0,39,9.0,6,0,33
+UGR-MINDVOICE,sub-03,stress,Neo + equality,42,33,33,0,0,9,,3,,,39,,6,0,36
+UGR-MINDVOICE,sub-03,stress,Neo + search,42,33,33,0,0,9,9.0,3,3.0,42.0,39,9.0,6,0,33
+UGR-MINDVOICE,sub-03,stress,PhonoEEG-Verify,42,33,33,0,0,9,9.0,3,3.0,42.0,39,9.0,6,0,33
+UGR-MINDVOICE,sub-04,basic,MNE + equality,30,24,24,3,0,15,,3,,,15,,0,0,24
+UGR-MINDVOICE,sub-04,basic,MNE + search,30,24,24,3,0,15,15.0,3,3.0,30.0,15,15.0,0,0,24
+UGR-MINDVOICE,sub-04,basic,Neo + equality,30,24,24,3,0,15,,3,,,15,,0,0,24
+UGR-MINDVOICE,sub-04,basic,Neo + search,30,24,24,3,0,15,15.0,3,3.0,30.0,15,15.0,0,0,24
+UGR-MINDVOICE,sub-04,basic,PhonoEEG-Verify,30,24,24,3,0,15,15.0,3,3.0,30.0,15,15.0,0,0,24
+UGR-MINDVOICE,sub-04,stress,MNE + equality,42,33,33,0,0,9,,3,,,39,,6,0,36
+UGR-MINDVOICE,sub-04,stress,MNE + search,42,33,33,0,0,9,9.0,3,3.0,42.0,39,9.0,6,0,33
+UGR-MINDVOICE,sub-04,stress,Neo + equality,42,33,33,0,0,9,,3,,,39,,6,0,36
+UGR-MINDVOICE,sub-04,stress,Neo + search,42,33,33,0,0,9,9.0,3,3.0,42.0,39,9.0,6,0,33
+UGR-MINDVOICE,sub-04,stress,PhonoEEG-Verify,42,33,33,0,0,9,9.0,3,3.0,42.0,39,9.0,6,0,33
+UGR-MINDVOICE,sub-05,basic,MNE + equality,30,24,24,3,0,15,,3,,,15,,0,0,24
+UGR-MINDVOICE,sub-05,basic,MNE + search,30,24,24,3,0,15,15.0,3,3.0,30.0,15,15.0,0,0,24
+UGR-MINDVOICE,sub-05,basic,Neo + equality,30,24,24,3,0,15,,3,,,15,,0,0,24
+UGR-MINDVOICE,sub-05,basic,Neo + search,30,24,24,3,0,15,15.0,3,3.0,30.0,15,15.0,0,0,24
+UGR-MINDVOICE,sub-05,basic,PhonoEEG-Verify,30,24,24,3,0,15,15.0,3,3.0,30.0,15,15.0,0,0,24
+UGR-MINDVOICE,sub-05,stress,MNE + equality,42,33,33,0,0,9,,3,,,39,,6,0,36
+UGR-MINDVOICE,sub-05,stress,MNE + search,42,33,33,0,0,9,9.0,3,3.0,42.0,39,9.0,6,0,33
+UGR-MINDVOICE,sub-05,stress,Neo + equality,42,33,33,0,0,9,,3,,,39,,6,0,36
+UGR-MINDVOICE,sub-05,stress,Neo + search,42,33,33,0,0,9,9.0,3,3.0,42.0,39,9.0,6,0,33
+UGR-MINDVOICE,sub-05,stress,PhonoEEG-Verify,42,33,33,0,0,9,9.0,3,3.0,42.0,39,9.0,6,0,33
+UGR-MINDVOICE,sub-06,basic,MNE + equality,30,24,24,3,0,15,,3,,,15,,0,0,24
+UGR-MINDVOICE,sub-06,basic,MNE + search,30,24,24,3,0,15,15.0,3,3.0,30.0,15,15.0,0,0,24
+UGR-MINDVOICE,sub-06,basic,Neo + equality,30,24,24,3,0,15,,3,,,15,,0,0,24
+UGR-MINDVOICE,sub-06,basic,Neo + search,30,24,24,3,0,15,15.0,3,3.0,30.0,15,15.0,0,0,24
+UGR-MINDVOICE,sub-06,basic,PhonoEEG-Verify,30,24,24,3,0,15,15.0,3,3.0,30.0,15,15.0,0,0,24
+UGR-MINDVOICE,sub-06,stress,MNE + equality,42,33,33,0,0,9,,3,,,39,,6,0,36
+UGR-MINDVOICE,sub-06,stress,MNE + search,42,33,33,0,0,9,9.0,3,3.0,42.0,39,9.0,6,0,33
+UGR-MINDVOICE,sub-06,stress,Neo + equality,42,33,33,0,0,9,,3,,,39,,6,0,36
+UGR-MINDVOICE,sub-06,stress,Neo + search,42,33,33,0,0,9,9.0,3,3.0,42.0,39,9.0,6,0,33
+UGR-MINDVOICE,sub-06,stress,PhonoEEG-Verify,42,33,33,0,0,9,9.0,3,3.0,42.0,39,9.0,6,0,33
+UGR-MINDVOICE,sub-07,basic,MNE + equality,30,24,24,3,0,15,,3,,,15,,0,0,24
+UGR-MINDVOICE,sub-07,basic,MNE + search,30,24,24,3,0,15,15.0,3,3.0,30.0,15,15.0,0,0,24
+UGR-MINDVOICE,sub-07,basic,Neo + equality,30,24,24,3,0,15,,3,,,15,,0,0,24
+UGR-MINDVOICE,sub-07,basic,Neo + search,30,24,24,3,0,15,15.0,3,3.0,30.0,15,15.0,0,0,24
+UGR-MINDVOICE,sub-07,basic,PhonoEEG-Verify,30,24,24,3,0,15,15.0,3,3.0,30.0,15,15.0,0,0,24
+UGR-MINDVOICE,sub-07,stress,MNE + equality,42,33,33,0,0,9,,3,,,39,,6,0,36
+UGR-MINDVOICE,sub-07,stress,MNE + search,42,33,33,0,0,9,9.0,3,3.0,42.0,39,9.0,6,0,33
+UGR-MINDVOICE,sub-07,stress,Neo + equality,42,33,33,0,0,9,,3,,,39,,6,0,36
+UGR-MINDVOICE,sub-07,stress,Neo + search,42,33,33,0,0,9,9.0,3,3.0,42.0,39,9.0,6,0,33
+UGR-MINDVOICE,sub-07,stress,PhonoEEG-Verify,42,33,33,0,0,9,9.0,3,3.0,42.0,39,9.0,6,0,33
+UGR-MINDVOICE,sub-08,basic,MNE + equality,30,24,24,3,0,15,,3,,,15,,0,0,24
+UGR-MINDVOICE,sub-08,basic,MNE + search,30,24,24,3,0,15,15.0,3,3.0,30.0,15,15.0,0,0,24
+UGR-MINDVOICE,sub-08,basic,Neo + equality,30,24,24,3,0,15,,3,,,15,,0,0,24
+UGR-MINDVOICE,sub-08,basic,Neo + search,30,24,24,3,0,15,15.0,3,3.0,30.0,15,15.0,0,0,24
+UGR-MINDVOICE,sub-08,basic,PhonoEEG-Verify,30,24,24,3,0,15,15.0,3,3.0,30.0,15,15.0,0,0,24
+UGR-MINDVOICE,sub-08,stress,MNE + equality,42,33,33,0,0,9,,3,,,39,,6,0,36
+UGR-MINDVOICE,sub-08,stress,MNE + search,42,33,33,0,0,9,9.0,3,3.0,42.0,39,9.0,6,0,33
+UGR-MINDVOICE,sub-08,stress,Neo + equality,42,33,33,0,0,9,,3,,,39,,6,0,36
+UGR-MINDVOICE,sub-08,stress,Neo + search,42,33,33,0,0,9,9.0,3,3.0,42.0,39,9.0,6,0,33
+UGR-MINDVOICE,sub-08,stress,PhonoEEG-Verify,42,33,33,0,0,9,9.0,3,3.0,42.0,39,9.0,6,0,33
+UGR-MINDVOICE,sub-09,basic,MNE + equality,30,24,24,3,0,15,,3,,,15,,0,0,24
+UGR-MINDVOICE,sub-09,basic,MNE + search,30,24,24,3,0,15,15.0,3,3.0,30.0,15,15.0,0,0,24
+UGR-MINDVOICE,sub-09,basic,Neo + equality,30,24,24,3,0,15,,3,,,15,,0,0,24
+UGR-MINDVOICE,sub-09,basic,Neo + search,30,24,24,3,0,15,15.0,3,3.0,30.0,15,15.0,0,0,24
+UGR-MINDVOICE,sub-09,basic,PhonoEEG-Verify,30,24,24,3,0,15,15.0,3,3.0,30.0,15,15.0,0,0,24
+UGR-MINDVOICE,sub-09,stress,MNE + equality,42,33,33,0,0,9,,3,,,39,,6,0,36
+UGR-MINDVOICE,sub-09,stress,MNE + search,42,33,33,0,0,9,9.0,3,3.0,42.0,39,9.0,6,0,33
+UGR-MINDVOICE,sub-09,stress,Neo + equality,42,33,33,0,0,9,,3,,,39,,6,0,36
+UGR-MINDVOICE,sub-09,stress,Neo + search,42,33,33,0,0,9,9.0,3,3.0,42.0,39,9.0,6,0,33
+UGR-MINDVOICE,sub-09,stress,PhonoEEG-Verify,42,33,33,0,0,9,9.0,3,3.0,42.0,39,9.0,6,0,33
+UGR-MINDVOICE,sub-10,basic,MNE + equality,30,24,24,3,0,15,,3,,,15,,0,0,24
+UGR-MINDVOICE,sub-10,basic,MNE + search,30,24,24,3,0,15,15.0,3,3.0,30.0,15,15.0,0,0,24
+UGR-MINDVOICE,sub-10,basic,Neo + equality,30,24,24,3,0,15,,3,,,15,,0,0,24
+UGR-MINDVOICE,sub-10,basic,Neo + search,30,24,24,3,0,15,15.0,3,3.0,30.0,15,15.0,0,0,24
+UGR-MINDVOICE,sub-10,basic,PhonoEEG-Verify,30,24,24,3,0,15,15.0,3,3.0,30.0,15,15.0,0,0,24
+UGR-MINDVOICE,sub-10,stress,MNE + equality,42,33,33,0,0,9,,3,,,39,,6,0,36
+UGR-MINDVOICE,sub-10,stress,MNE + search,42,33,33,0,0,9,9.0,3,3.0,42.0,39,9.0,6,0,33
+UGR-MINDVOICE,sub-10,stress,Neo + equality,42,33,33,0,0,9,,3,,,39,,6,0,36
+UGR-MINDVOICE,sub-10,stress,Neo + search,42,33,33,0,0,9,9.0,3,3.0,42.0,39,9.0,6,0,33
+UGR-MINDVOICE,sub-10,stress,PhonoEEG-Verify,42,33,33,0,0,9,9.0,3,3.0,42.0,39,9.0,6,0,33
+UGR-MINDVOICE,sub-11,basic,MNE + equality,30,24,24,3,0,15,,3,,,15,,0,0,24
+UGR-MINDVOICE,sub-11,basic,MNE + search,30,24,24,3,0,15,15.0,3,3.0,30.0,15,15.0,0,0,24
+UGR-MINDVOICE,sub-11,basic,Neo + equality,30,24,24,3,0,15,,3,,,15,,0,0,24
+UGR-MINDVOICE,sub-11,basic,Neo + search,30,24,24,3,0,15,15.0,3,3.0,30.0,15,15.0,0,0,24
+UGR-MINDVOICE,sub-11,basic,PhonoEEG-Verify,30,24,24,3,0,15,15.0,3,3.0,30.0,15,15.0,0,0,24
+UGR-MINDVOICE,sub-11,stress,MNE + equality,42,33,33,0,0,9,,3,,,39,,6,0,36
+UGR-MINDVOICE,sub-11,stress,MNE + search,42,33,33,0,0,9,9.0,3,3.0,42.0,39,9.0,6,0,33
+UGR-MINDVOICE,sub-11,stress,Neo + equality,42,33,33,0,0,9,,3,,,39,,6,0,36
+UGR-MINDVOICE,sub-11,stress,Neo + search,42,33,33,0,0,9,9.0,3,3.0,42.0,39,9.0,6,0,33
+UGR-MINDVOICE,sub-11,stress,PhonoEEG-Verify,42,33,33,0,0,9,9.0,3,3.0,42.0,39,9.0,6,0,33
+UGR-MINDVOICE,sub-12,basic,MNE + equality,30,24,24,3,0,15,,3,,,15,,0,0,24
+UGR-MINDVOICE,sub-12,basic,MNE + search,30,24,24,3,0,15,15.0,3,3.0,30.0,15,15.0,0,0,24
+UGR-MINDVOICE,sub-12,basic,Neo + equality,30,24,24,3,0,15,,3,,,15,,0,0,24
+UGR-MINDVOICE,sub-12,basic,Neo + search,30,24,24,3,0,15,15.0,3,3.0,30.0,15,15.0,0,0,24
+UGR-MINDVOICE,sub-12,basic,PhonoEEG-Verify,30,24,24,3,0,15,15.0,3,3.0,30.0,15,15.0,0,0,24
+UGR-MINDVOICE,sub-12,stress,MNE + equality,42,33,33,0,0,9,,3,,,39,,6,0,36
+UGR-MINDVOICE,sub-12,stress,MNE + search,42,33,33,0,0,9,9.0,3,3.0,42.0,39,9.0,6,0,33
+UGR-MINDVOICE,sub-12,stress,Neo + equality,42,33,33,0,0,9,,3,,,39,,6,0,36
+UGR-MINDVOICE,sub-12,stress,Neo + search,42,33,33,0,0,9,9.0,3,3.0,42.0,39,9.0,6,0,33
+UGR-MINDVOICE,sub-12,stress,PhonoEEG-Verify,42,33,33,0,0,9,9.0,3,3.0,42.0,39,9.0,6,0,33
+UGR-MINDVOICE,sub-13,basic,MNE + equality,30,24,24,3,0,15,,3,,,15,,0,0,24
+UGR-MINDVOICE,sub-13,basic,MNE + search,30,24,24,3,0,15,15.0,3,3.0,30.0,15,15.0,0,0,24
+UGR-MINDVOICE,sub-13,basic,Neo + equality,30,24,24,3,0,15,,3,,,15,,0,0,24
+UGR-MINDVOICE,sub-13,basic,Neo + search,30,24,24,3,0,15,15.0,3,3.0,30.0,15,15.0,0,0,24
+UGR-MINDVOICE,sub-13,basic,PhonoEEG-Verify,30,24,24,3,0,15,15.0,3,3.0,30.0,15,15.0,0,0,24
+UGR-MINDVOICE,sub-13,stress,MNE + equality,42,33,33,0,0,9,,3,,,39,,6,0,36
+UGR-MINDVOICE,sub-13,stress,MNE + search,42,33,33,0,0,9,9.0,3,3.0,42.0,39,9.0,6,0,33
+UGR-MINDVOICE,sub-13,stress,Neo + equality,42,33,33,0,0,9,,3,,,39,,6,0,36
+UGR-MINDVOICE,sub-13,stress,Neo + search,42,33,33,0,0,9,9.0,3,3.0,42.0,39,9.0,6,0,33
+UGR-MINDVOICE,sub-13,stress,PhonoEEG-Verify,42,33,33,0,0,9,9.0,3,3.0,42.0,39,9.0,6,0,33
+UGR-MINDVOICE,sub-14,basic,MNE + equality,30,24,24,3,0,15,,3,,,15,,0,0,24
+UGR-MINDVOICE,sub-14,basic,MNE + search,30,24,24,3,0,15,15.0,3,3.0,30.0,15,15.0,0,0,24
+UGR-MINDVOICE,sub-14,basic,Neo + equality,30,24,24,3,0,15,,3,,,15,,0,0,24
+UGR-MINDVOICE,sub-14,basic,Neo + search,30,24,24,3,0,15,15.0,3,3.0,30.0,15,15.0,0,0,24
+UGR-MINDVOICE,sub-14,basic,PhonoEEG-Verify,30,24,24,3,0,15,15.0,3,3.0,30.0,15,15.0,0,0,24
+UGR-MINDVOICE,sub-14,stress,MNE + equality,42,33,33,0,0,9,,3,,,39,,6,0,36
+UGR-MINDVOICE,sub-14,stress,MNE + search,42,33,33,0,0,9,9.0,3,3.0,42.0,39,9.0,6,0,33
+UGR-MINDVOICE,sub-14,stress,Neo + equality,42,33,33,0,0,9,,3,,,39,,6,0,36
+UGR-MINDVOICE,sub-14,stress,Neo + search,42,33,33,0,0,9,9.0,3,3.0,42.0,39,9.0,6,0,33
+UGR-MINDVOICE,sub-14,stress,PhonoEEG-Verify,42,33,33,0,0,9,9.0,3,3.0,42.0,39,9.0,6,0,33
+UGR-MINDVOICE,sub-15,basic,MNE + equality,30,24,24,3,0,15,,3,,,15,,0,0,24
+UGR-MINDVOICE,sub-15,basic,MNE + search,30,24,24,3,0,15,15.0,3,3.0,30.0,15,15.0,0,0,24
+UGR-MINDVOICE,sub-15,basic,Neo + equality,30,24,24,3,0,15,,3,,,15,,0,0,24
+UGR-MINDVOICE,sub-15,basic,Neo + search,30,24,24,3,0,15,15.0,3,3.0,30.0,15,15.0,0,0,24
+UGR-MINDVOICE,sub-15,basic,PhonoEEG-Verify,30,24,24,3,0,15,15.0,3,3.0,30.0,15,15.0,0,0,24
+UGR-MINDVOICE,sub-15,stress,MNE + equality,42,33,33,0,0,9,,3,,,39,,6,0,36
+UGR-MINDVOICE,sub-15,stress,MNE + search,42,33,33,0,0,9,9.0,3,3.0,42.0,39,9.0,6,0,33
+UGR-MINDVOICE,sub-15,stress,Neo + equality,42,33,33,0,0,9,,3,,,39,,6,0,36
+UGR-MINDVOICE,sub-15,stress,Neo + search,42,33,33,0,0,9,9.0,3,3.0,42.0,39,9.0,6,0,33
+UGR-MINDVOICE,sub-15,stress,PhonoEEG-Verify,42,33,33,0,0,9,9.0,3,3.0,42.0,39,9.0,6,0,33

@@ -1,0 +1,102 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>EEG epoch audit</title><style>body{font:16px/1.5 Arial,sans-serif;color:#183549;margin:4vw}h1{line-height:1.1}section{overflow:auto}table{border-collapse:collapse;font-size:14px}th,td{padding:.6rem;text-align:left;border-bottom:1px solid #cad5dd}th{background:#125865;color:white}tr:nth-child(even){background:#edf6f6}td:last-child{min-width:16rem}p{max-width:85ch}</style>
+<h1>EEG epoch audit</h1><h2>5 of 6 epochs need review</h2><p>agree 2 · shifted 1 · ambiguous 1 · unmatched 1 · boundary_crossing 1</p>
+<p>Split conflicts (rows) 2 · Clock conflicts 1 · Provisional origins 3</p>
+<p>Offsets equal observed minus declared start. A negative value means an earlier window. An exact match establishes the source only. Confirm event time independently. Keep connected intervals together within each recording. Quarantine unresolved origins even when no overlap was flagged.</p>
+<section><table class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>id</th>
+      <th>status</th>
+      <th>expected_start</th>
+      <th>observed_start</th>
+      <th>offset_samples</th>
+      <th>offset_ms</th>
+      <th>source_group</th>
+      <th>split_conflict</th>
+      <th>conflict</th>
+      <th>action</th>
+      <th>next_check</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>T01</td>
+      <td>agree</td>
+      <td>100</td>
+      <td>100.0</td>
+      <td>0.0</td>
+      <td>0.0</td>
+      <td>0</td>
+      <td>False</td>
+      <td>False</td>
+      <td>Verify event log</td>
+      <td>Unique match at the requested start. Independently verify the event clock.</td>
+    </tr>
+    <tr>
+      <td>T02</td>
+      <td>shifted</td>
+      <td>350</td>
+      <td>300.0</td>
+      <td>-50.0</td>
+      <td>-100.0</td>
+      <td>1</td>
+      <td>True</td>
+      <td>True</td>
+      <td>Regroup before fitting</td>
+      <td>Review the signed offset against acquisition logs and concatenation boundaries.</td>
+    </tr>
+    <tr>
+      <td>T03</td>
+      <td>agree</td>
+      <td>360</td>
+      <td>360.0</td>
+      <td>0.0</td>
+      <td>0.0</td>
+      <td>1</td>
+      <td>True</td>
+      <td>False</td>
+      <td>Regroup before fitting</td>
+      <td>Unique match at the requested start. Independently verify the event clock.</td>
+    </tr>
+    <tr>
+      <td>T04</td>
+      <td>ambiguous</td>
+      <td>600</td>
+      <td></td>
+      <td></td>
+      <td>—</td>
+      <td>2</td>
+      <td>False</td>
+      <td>False</td>
+      <td>Quarantine</td>
+      <td>Keep all copies in one split. Do not choose an origin without independent evidence.</td>
+    </tr>
+    <tr>
+      <td>T05</td>
+      <td>unmatched</td>
+      <td>1100</td>
+      <td></td>
+      <td></td>
+      <td>—</td>
+      <td>3</td>
+      <td>False</td>
+      <td>False</td>
+      <td>Quarantine</td>
+      <td>Compare preprocessing, missing values, units, channel order and representation.</td>
+    </tr>
+    <tr>
+      <td>T06</td>
+      <td>boundary_crossing</td>
+      <td>1300</td>
+      <td></td>
+      <td></td>
+      <td>—</td>
+      <td>4</td>
+      <td>False</td>
+      <td>False</td>
+      <td>Quarantine</td>
+      <td>Quarantine this window and check concatenation boundaries.</td>
+    </tr>
+  </tbody>
+</table></section><p>See evidence.csv for the full record and summary.json for input hashes. A change to metadata never changes the EEG samples.</p></html>

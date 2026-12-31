@@ -1,0 +1,14 @@
+* text=auto
+*.py text eol=lf
+*.md text eol=lf
+*.ipynb text eol=lf
+/results/mseeg/* -text
+/results/rq23/* -text
+/results/rq23_final/* -text
+/results/rq5/* -text
+/docs/rq5_protocol.txt text eol=lf
+/results/rq5_extended/* -text
+*.ps1 text eol=crlf
+/results/final/** -text
+*.gz binary
+/results/mseeg/* whitespace=cr-at-eol

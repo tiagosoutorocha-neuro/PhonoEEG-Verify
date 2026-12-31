@@ -1,0 +1,6 @@
+id,status,expected_start,observed_start,offset_samples,offset_ms,source_group,split_conflict,conflict,action,next_check
+T02,shifted,350,300.0,-50.0,-100.0,1,True,True,Regroup before fitting,Review the signed offset against acquisition logs and concatenation boundaries.
+T03,agree,360,360.0,0.0,0.0,1,True,False,Regroup before fitting,Unique match at the requested start. Independently verify the event clock.
+T04,ambiguous,600,,,,2,False,False,Quarantine,Keep all copies in one split. Do not choose an origin without independent evidence.
+T05,unmatched,1100,,,,3,False,False,Quarantine,"Compare preprocessing, missing values, units, channel order and representation."
+T06,boundary_crossing,1300,,,,4,False,False,Quarantine,Quarantine this window and check concatenation boundaries.

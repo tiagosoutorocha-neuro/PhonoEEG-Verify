@@ -1,0 +1,16 @@
+participant,index,n,invalid,backwards,duplicate_ranges,beyond_end,min_length,max_length
+MM08,clearing_inds,131,0,0,0,0.0,4948,5000
+MM08,thinking_inds,131,0,0,0,0.0,4990,5000
+MM08,speaking_inds,262,0,0,0,0.0,1595,8012
+MM09,clearing_inds,132,0,0,0,,3351,5000
+MM09,thinking_inds,132,0,0,0,,4983,5000
+MM09,speaking_inds,264,0,0,0,,1446,8292
+MM15,clearing_inds,132,0,0,0,,4789,5000
+MM15,thinking_inds,132,0,0,0,,4839,5000
+MM15,speaking_inds,264,0,1,0,,1513,56554
+MM18,clearing_inds,132,0,0,0,0.0,4956,5000
+MM18,thinking_inds,132,0,0,0,0.0,4967,5000
+MM18,speaking_inds,264,0,0,0,0.0,1561,9358
+MM20,clearing_inds,132,0,0,0,,4961,5000
+MM20,thinking_inds,132,0,0,0,,4948,5000
+MM20,speaking_inds,264,0,1,80,,1919,8658

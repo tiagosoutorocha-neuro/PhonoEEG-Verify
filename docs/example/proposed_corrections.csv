@@ -1,0 +1,2 @@
+id,expected_start,verified_start,source,approved,evidence_sha256,reason
+T02,350,300,synthetic acquisition log,yes,1934171a3c21bae1e58187355bba3823c38f910b354d21a6b906929e82ac3ce2,Unique epoch origin corroborated by supplied event record

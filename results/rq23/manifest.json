@@ -1,0 +1,39 @@
+{
+  "run": "0e52350bbf8d5025",
+  "inputs": {
+    "S1/alignment.csv": "15c4a525b178023f8b47963754c7cbd99fd83b3481e2c488c9703c160f3834eb",
+    "S1/V1/splits.csv.gz": "5eef429763af089fd15d8b910786debd1eb5ce91ebcdbf768e71978136981e43",
+    "S1/V1/predictions.csv.gz": "45485936c4af6cc7b653f1bdf845eef5610364229c8cfa8d8db4c481b5ddca2d",
+    "S2/alignment.csv": "4dba68ff59a6fe3c9f3654c705ef83364cd685add35e24b73e00e6fd722d169d",
+    "S2/V1/splits.csv.gz": "3234553c3e70d3b5564146a0142efd64750fbf83d7c34b2d2067a610f35b19c5",
+    "S2/V1/predictions.csv.gz": "ef2e51136eb2a659aff02e42fc467f72e4e23a959d721b5402080df3cc05b33e",
+    "S3/alignment.csv": "14bc6d65350d51f53a1b64df108b3aa4c5bbd35613c3e0b1a9a0d24e5ca97c69",
+    "S3/V1/splits.csv.gz": "ef95a29012a6229d126aa75a4fd5433170b68bad79365609b24f1b2950882c66",
+    "S3/V1/predictions.csv.gz": "3670e3df285bee1d0e184ede37de5883c6d27b00bcdbd97b5972ef17973008bc",
+    "S4/alignment.csv": "89cbf2275a5548e8cdedee7844a140a8ce458066aae66abbe5e37bfdfb715f2c",
+    "S4/V1/splits.csv.gz": "775d11bdaab6fa9e17f8fb5a31260616197b8baaad3f1766e90c5e2897712c8b",
+    "S4/V1/predictions.csv.gz": "bf3bcd822430631afaf1518f4faca63ee13184d98d8082169291fee4eb460fb9",
+    "S5/alignment.csv": "937ad7d75311c995650d0b634c75914c5a41f8011eb6a52e88c7f9e081e8ef13",
+    "S5/V1/splits.csv.gz": "20a3240133a066da43f879991f587c309f7d8e79b3444ff54fca8e18848bef89",
+    "S5/V1/predictions.csv.gz": "9e9fab266bd4c0d650d433c56f5b8392e81b706fb4b6693df6876c9dc8865784",
+    "S7/alignment.csv": "da48fde9c8153cafae5d8232db25ffe195052121a60b00a58c192ecd4fb4b6d6",
+    "S7/V1/splits.csv.gz": "a2c541772f5f258741aef9f4e39dbfd7e45c50ec1624c0f6f8a65376047bf07e",
+    "S7/V1/predictions.csv.gz": "1f4ea29dbc656d54ecda042026fa47d62af6a64d4f1b914be9d1c0bbb72b3b9b",
+    "S8/alignment.csv": "aa9e0f41b489f989d486d5e16de1b07cc9fe236af2641a8b71ff2dae68d74a39",
+    "S8/V1/splits.csv.gz": "caeaf70fc1eb2b397a737bcf2a9a20a273fc416bc12e00014fe6ba92fc5454e6",
+    "S8/V1/predictions.csv.gz": "4440a3d0f2c6cc3db0b6bb0c943b3e9d319795078d1da41454c846d7e9c6b0cd",
+    "S9/alignment.csv": "3a9ced70cc4c3fe78e021446e914ed60f6d938cc686030a09d6654e978b6971d",
+    "S9/V1/splits.csv.gz": "4a0e6a2cffbc58c74fd05444ecbbc76b74e5b2961668350b8247005072f587fa",
+    "S9/V1/predictions.csv.gz": "eb64a045f02ddf2a3fd9292f0704dff7a12108a3c34699de0e781fb40eb3af24",
+    "S10/alignment.csv": "113f91ff2d3f9906839194b3bca92d860aa1df4b4564e58e7d1802561a8d5014",
+    "S10/V1/splits.csv.gz": "2c1437f3c5f42e9288fb5a26c50b5ba73e9354be2d59f1ad9a1fabd17059826b",
+    "S10/V1/predictions.csv.gz": "9ae0bc5ac298281aa3713c49c8a6107ba552e7dbf27966385db8290797073621",
+    "S11/alignment.csv": "5b5d1251b8fddf00a763e892e4131cf1e7864b3633c62a2dd42fee55f2167abd",
+    "S11/V1/splits.csv.gz": "c7f726315243acbcdd996fdc96b75ea98fea9adf178bfed9cb9e544761db7ab2",
+    "S11/V1/predictions.csv.gz": "ab80022257473d53a5ef4afc87a59b2a015ecbb3fab31a140216d6aeb98cd4bc"
+  },
+  "files": {
+    "summary.csv": "b7c1369456a00f58cd34df0fc212fad21a86c676e6de5fca869842507dc94534",
+    "by_subject.csv": "244679eecbc76817db4ba698c1523f448fa18a6c693364385acc89e540a722c8"
+  }
+}

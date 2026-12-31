@@ -1,0 +1,7 @@
+id,start,stop,source_group,origin_basis,group_status,overlap,split,split_conflict
+T01,100,200,0,verified,verified,False,train,False
+T02,300,400,1,verified,verified,True,train,True
+T03,360,460,1,verified,verified,True,test,True
+T04,600,700,2,declared_only,provisional,False,test,False
+T05,1100,1200,3,declared_only,provisional,False,train,False
+T06,1300,1400,4,declared_only,provisional,False,test,False

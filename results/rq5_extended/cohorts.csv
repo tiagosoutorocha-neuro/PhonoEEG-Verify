@@ -1,0 +1,4 @@
+cohort,n,passed,lo,hi,shifts,localized,intact,false_alarms,duplicates,abstained
+repeat,6,6,0.5407418735600995,1.0,90,90.0,18,0,18,18.0
+extension,8,8,0.6305833524471808,1.0,120,120.0,24,0,24,24.0
+all,14,14,0.7683642383498855,1.0,210,210.0,42,0,42,42.0
