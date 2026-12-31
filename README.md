@@ -12,6 +12,8 @@ The software is written in Python, runs locally on a CPU and does not require a 
 
 [Research manuscript](manuscript/article.md) · [Study methods](docs/study.md) · [Example audit report](docs/example/report.html) · [Release notes](CHANGELOG.md)
 
+![PhonoEEG-Verify graphical abstract](docs/figures/graphical_abstract.png)
+
 ## Contents
 
 - [What the study found](#what-the-study-found)
